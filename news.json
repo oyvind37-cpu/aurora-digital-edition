@@ -1,16 +1,96 @@
 {
-  "updated": "2026-12-04T16:26:45Z",
+  "updated": "2026-12-04T23:28:29Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nedgang på Wall Street, nytt fall for Nvidia",
+      "url": "https://www.nrk.no/nyheter/nedgang-pa-wall-street_-nytt-fall-for-nvidia-1.18093468",
+      "summary": "Tek-indeksen Nasdaq hadde falt med 2,4 prosent ved stengetid, mens S&P og Dow Jones svekket seg med henholdsvis 1,5 og 0,8 prosent. Brikkeprodusentene AMD og Broadcom falt 8,0 og 7,9 prosent, mens minnebrikkeselskapet Micron mistet 4,5 prosent i verdi. En av g",
+      "date_label": "05.12.2026",
+      "timestamp": 1796425912
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Tre personer evakuert i Sigerfjord i Nordland",
+      "url": "https://www.nrk.no/nyheter/tre-personer-evakuert-i-sigerfjord-i-nordland-1.18093464",
+      "summary": "Fredag kveld ble politiet i Nordland varslet om at en del av en vegskulder ved Sigerfjordveien hadde sklidd ut. – Vi har evakuert tre personer fra to hus som ligger rett nedenfor, forteller operasjonsleder Yngvar Fredriksen til NRK. Han legger til at de tre pe",
+      "date_label": "04.12.2026",
+      "timestamp": 1796425072
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796423189
+    },
     {
       "source": "NRK Sport",
       "category": "sport",
       "topic": "sport",
-      "title": "Svensk sjokkseier i Polen – Westvold Hansen nummer tre",
-      "url": "https://www.nrk.no/sport/svensk-sjokkseier-i-polen-_-westvold-hansen-nummer-tre-1.18093337",
-      "summary": "Gyda Westvold Hansen mistet ledelsen og endte på 3.-plass i hopprennet i Wisla. Westvold Hansen gjorde overgang fra kombinert til spesialhopp i fjor og hadde en sjetteplass som best før denne sesongen. Hun innledet med to tredjeplasser i Lillehammer, og fredag",
+      "title": "City-sjefen avslører Haaland-samtale: – Den var enkel",
+      "url": "https://www.nrk.no/sport/city-sjefen-avslorer-haaland-samtale_-_-den-var-enkel-1.18093438",
+      "summary": "Manchester City-manager Enzo Maresca tok tidligere denne uken Erling Braut Haaland til side. Sammen snakket de om det store ansvaret den norske superspissen nå bærer på sine skuldre. Det fortalte Maresca da han fredag møtte pressen foran lørdagens kveldskamp m",
       "date_label": "04.12.2026",
-      "timestamp": 1796401109
+      "timestamp": 1796422776
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Calle Halfvarsson får ikke gå i Trondheim",
+      "url": "https://www.nrk.no/sport/calle-halfvarsson-far-ikke-ga-i-trondheim-1.18093450",
+      "summary": "William Poromaa (25) er syk og går glipp av verdenscupen i Granåsen. Sverige får ikke lov til å erstatte ham med Calle Halfvarsson (37). Aftonbladet skriver at det ikke er lov å endre laget etter at det første lagledermøtet har vært. Det var torsdag kveld. Por",
+      "date_label": "04.12.2026",
+      "timestamp": 1796421669
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796421357
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Endelig fikk Heggem sjansen",
+      "url": "https://www.nrk.no/sport/endelig-fikk-heggem-sjansen-1.18093388",
+      "summary": "Torbjørn Heggem fikk sine første minutter for Bologna siden slutten av oktober i fredagens Serie A-kamp mot Roma. Landslagsstopperen ble byttet inn til pause i kampen som til slutt endte med 1-0-seier. Tommaso Pobega scoret for Bologna. Heggem ble i november f",
+      "date_label": "04.12.2026",
+      "timestamp": 1796421155
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796419950
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796418882
     },
     {
       "source": "BBC World",
@@ -20,7 +100,237 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "date_label": "04.12.2026",
-      "timestamp": 1796400579
+      "timestamp": 1796418816
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796418052
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "date_label": "04.12.2026",
+      "timestamp": 1796417686
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+      "date_label": "04.12.2026",
+      "timestamp": 1796417489
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Odermatt suveren – de norske langt bak",
+      "url": "https://www.nrk.no/sport/odermatt-suveren-_-de-norske-langt-bak-1.18093362",
+      "summary": "Marco Odermatt tok en suveren seier i utforrennet i amerikanske Beaver Creek. Sveitseren vant med 45 hundredeler på østerrikske Marco Schwarz. Odermatts landsmann Stefan Rogentin ble nummer tre. Fredrik Møller, som var dagens nest siste ut med startnummer 58, ",
+      "date_label": "04.12.2026",
+      "timestamp": 1796414714
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796414592
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Holmestrand-elever inntar domkirken: – Det blir ikke ordentlig jul uten",
+      "url": "https://www.jarlsbergavis.no/holmestrand-elever-inntar-domkirken-det-blir-ikke-ordentlig-jul-uten/s/80-26-18736",
+      "summary": "Flere ungdommer fra Holmestrand står på scenen når musikklinja ved Greveskogen videregående inviterer til sin tradisjonsrike julekonsert i Tønsberg domkirke.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796414400
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Avgjorde toppkamp fra midtbanen: – En helt utrolig scoring",
+      "url": "https://www.nrk.no/sport/avgjorde-toppkamp-fra-midtbanen_-_-en-helt-utrolig-scoring-1.18093340",
+      "summary": "Zlatko Tripic står med 8 mål og utrolige 24 målgivende pasninger i inneværende sesong. Fredag kveld avgjorde han det tette og sjanserike oppgjøret mot Molde med en klassescoring av de sjeldne. – En helt utrolig scoring. En solid kandidat til årets mål. Den er ",
+      "date_label": "04.12.2026",
+      "timestamp": 1796414128
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nidal Hasan skal skytes i morgen",
+      "url": "https://www.nrk.no/nyheter/nidal-hasan-skal-skytes-i-morgen-1.18093406",
+      "summary": "USAs høyesterett vil ikke stoppe henrettelsen av Nidal Hasan, som etter planen skal skytes i morgen. Det vil bli den første militære henrettelsen i USA siden 1961. Hasan var psykiater ansatt i det amerikanske forsvaret da han 5. november 2009 tok livet av 12 u",
+      "date_label": "04.12.2026",
+      "timestamp": 1796412870
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796412558
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796410939
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Ragne Wiklund tapte hundredelsdrama i «løvens hule» – slått i Heerenveen",
+      "url": "https://www.nrk.no/sport/ragne-wiklund-tapte-hundredelsdrama-i-_lovens-hule_-_-slatt-i-heerenveen-1.18093409",
+      "summary": "Ragne Wiklund måtte se seg slått av hjemmehåpet Merel Conijn på 5000-meteren i Heerenveen fredag. Det skilte dem 18 tusendeler. Oslo-jenta gikk et veldisponert løp, men måtte se seg slått med nærmest minst mulige margin. Hjemmehåpet Conijn la press på Wiklund ",
+      "date_label": "04.12.2026",
+      "timestamp": 1796410308
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796409287
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "John Bolton dømt til seks måneder i fengsel",
+      "url": "https://www.nrk.no/nyheter/john-bolton-domt-til-seks-maneder-i-fengsel-1.18093383",
+      "summary": "Den tidligere nasjonale sikkerhetsrådgiveren John Bolton (78) er dømt til seks måneders soning i fengsel for oppbevaring av hemmeligstemplede dokumenter og for ulovlig å ha sendt informasjon til familiemedlemmer. Bolton var nasjonal sikkerhetsrådgiver i Donald",
+      "date_label": "04.12.2026",
+      "timestamp": 1796409109
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796408760
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796408392
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Race to find new home for town centre post office",
+      "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Post Office says it may take six months to replace a branch within TG Jones, which is due to close.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796407485
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Ny rapport avslører: Bane Nor valgte bort løsningen som kunne spart pendlerne for buss",
+      "url": "https://www.jarlsbergavis.no/ny-rapport-avslorer-bane-nor-valgte-bort-losningen-som-kunne-spart-pendlerne-for-buss/s/80-26-18568",
+      "summary": "Bane Nor ble advart om at det nye signalsystemet kunne gi store forsinkelser. Likevel droppet de en reserveløsning.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796407200
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Verdens økonomiske forum (WEF) utnevner Christine Lagarde til styreleder",
+      "url": "https://www.nrk.no/nyheter/verdens-okonomiske-forum-_wef_-utnevner-christine-lagarde-til-styreleder-1.18093327",
+      "summary": "Det melder Reuters. I oktober ble det kjent at Lagarde går av som sjef for Den europeiske sentralbanken 7. februar. Perioden hennes går egentlig ut i oktober. Norges tidligere utenriksminister Børge Brende gikk i februar av som WEF-sjef etter at det ble kjent ",
+      "date_label": "04.12.2026",
+      "timestamp": 1796405435
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Tom Vidar tildelt frivillighetsprisen: – Jeg har havnet i godt selskap",
+      "url": "https://www.jarlsbergavis.no/tom-vidar-tildelt-frivillighetsprisen-jeg-har-havnet-i-godt-selskap/s/80-26-18712",
+      "summary": "Ildsjelen Tom Vidar Iversen (73) i Holmestrand og Omegn Turistforening ble torsdag tildelt Holmestrand kommunes frivillighetspris for 2026. Et hundretalls personer var til stede i Biorama under markeringen av årets frivillighetsdag.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796404200
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Nå er denne tilgjengelig hele døgnet: – Kan redde liv",
+      "url": "https://www.sandeavis.no/na-er-hjertestarteren-tilgjengelig-hele-dognet-kan-redde-liv/s/80-72-9289",
+      "summary": "Nå håper lederen i LHL at flere tenker på viktigheten av døgnåpen hjertestarter.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796403600
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796403159
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Han blir midlertidig NTF-sjef",
+      "url": "https://www.nrk.no/sport/han-blir-midlertidig-ntf-sjef-1.18093345",
+      "summary": "Pål Breen (57) tiltrer stillingen som konstituert daglig leder i Norsk Toppfotball. Det skjer etter at Jens Haugland nylig sa opp for å bli daglig leder i eliteserieklubben Fredrikstad. Breen har tidligere vært kommersiell leder i NTF, som er klubbenes interes",
+      "date_label": "04.12.2026",
+      "timestamp": 1796403065
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Svensk sjokkseier i Polen – Westvold Hansen nummer tre",
+      "url": "https://www.nrk.no/sport/svensk-sjokkseier-i-polen-_-westvold-hansen-nummer-tre-1.18093337",
+      "summary": "Gyda Westvold Hansen mistet ledelsen og endte på 3.-plass i hopprennet i Wisla. Westvold Hansen gjorde overgang fra kombinert til spesialhopp i fjor og hadde en sjetteplass som best før denne sesongen. Hun innledet med to tredjeplasser i Lillehammer, og fredag",
+      "date_label": "04.12.2026",
+      "timestamp": 1796401109
     },
     {
       "source": "NRK Sport",
@@ -36,21 +346,11 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "How Indonesia's deadly riots unfolded",
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
       "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
       "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
       "date_label": "04.12.2026",
       "timestamp": 1796400032
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "date_label": "04.12.2026",
-      "timestamp": 1796398898
     },
     {
       "source": "BBC Business",
@@ -98,7 +398,7 @@
       "topic": "verden",
       "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
       "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
       "date_label": "04.12.2026",
       "timestamp": 1796395971
     },
@@ -131,6 +431,16 @@
       "summary": "To banestormere utestenges fra norske landskamper fram til henholdsvis 2027 og 2028 etter episoder i nasjonsliga-kampen mot Danmark. Det opplyser forbundet på sine nettsider fredag. De to aktuelle banestormerne tok seg inn på gresset i Parken i København under",
       "date_label": "04.12.2026",
       "timestamp": 1796393498
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "date_label": "04.12.2026",
+      "timestamp": 1796393134
     },
     {
       "source": "NRK Siste",
@@ -171,16 +481,6 @@
       "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
       "date_label": "04.12.2026",
       "timestamp": 1796390760
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
-      "date_label": "04.12.2026",
-      "timestamp": 1796390240
     },
     {
       "source": "NRK Sport",
@@ -251,16 +551,6 @@
       "summary": "Ein tilsett i Ålesund kommune fekk sparken etter fleire år i teneste. No slår Frostating lagmannsrett fast at oppseiinga var gyldig.",
       "date_label": "04.12.2026",
       "timestamp": 1796386313
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "date_label": "04.12.2026",
-      "timestamp": 1796385642
     },
     {
       "source": "BBC Business",
@@ -351,16 +641,6 @@
       "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
       "date_label": "04.12.2026",
       "timestamp": 1796378368
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-      "date_label": "04.12.2026",
-      "timestamp": 1796376940
     },
     {
       "source": "Sande Avis",
@@ -993,9 +1273,9 @@
       "timestamp": 1796310458
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
       "title": "Tech companies issue urgent call for advanced security over AI threat",
       "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
@@ -3721,286 +4001,6 @@
       "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
       "date_label": "30.11.2026",
       "timestamp": 1796064100
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796064042
-    },
-    {
-      "source": "NRK Norge",
-      "category": "norge",
-      "topic": "norge",
-      "title": "TV-nyheter: Får kritikk for bompengeforslag",
-      "url": "https://www.nrk.no/video/https://tv.nrk.no/serie/distriktsnyheter-soerlandet/sesong/202611/episode/DKSL98113026",
-      "summary": "",
-      "date_label": "30.11.2026",
-      "timestamp": 1796063883
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "East Midlands Railway to enter public ownership in May",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796063302
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Meldte om enormt drønn: – Trodde huset skulle rase sammen",
-      "url": "https://www.sandeavis.no/melder-om-enormt-dronn-trodde-huset-skulle-rase-sammen/s/80-57-71989",
-      "summary": "",
-      "date_label": "30.11.2026",
-      "timestamp": 1796062986
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796062983
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Holmestranding fryktet huset skulle «dette ned»: Fagmiljø bekrefter sprengning",
-      "url": "https://www.jarlsbergavis.no/reagerte-pa-kraftig-dronn-det-ristet-sa-jeg-trodde-huset-skulle-dette-ned/s/80-26-17669",
-      "summary": "Mandag klokken 17 ble flere innbyggere i Holmestrand skremt av et kraftig drønn.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796062660
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Heidi Weng friskmeldt etter pustedramaet – stiller i Trondheim",
-      "url": "https://www.nrk.no/sport/heidi-weng-friskmeldt-etter-pustedramaet-_-stiller-i-trondheim-1.18091098",
-      "summary": "Heidi Wengs pusteproblemer i Ruka hindrer henne ikke i å stille i de kommende verdenscuprennene i Trondheim til helgen. Det melder Norges Skiforbund. Weng er del av en stor tropp som mandag fikk klarsignal til rennene som venter i Granåsen, i VM-arenaen fra 19",
-      "date_label": "30.11.2026",
-      "timestamp": 1796062226
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Vil plassere 12 meter høy skulptur på Hakan: – Kan bli et landemerke langs sjøen",
-      "url": "https://www.jarlsbergavis.no/vil-plassere-12-meter-hoy-skulptur-pa-hakan-kan-bli-et-landemerke-langs-sjoen/s/80-26-16455",
-      "summary": "– Plasseringen ut mot fjorden vil gjøre skulpturen synlig fra innseilingen til Holmestrand, sjøfronten og deler av sentrum, sier kulturkonsulent Juni Jacobsen i Holmestrand kommune.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796061600
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Zelenskyj advarer om nye russiske angrep",
-      "url": "https://www.nrk.no/nyheter/zelenskyj-advarer-om-nye-russiske-angrep-1.18091111",
-      "summary": "Russland planlegger å gjennomføre nye angrep mot broer og logistikkmål i Ukraina. Det advarer Ukrainas president Volodymyr Zelenskyj i et innlegg på Telegram mandag kveld, ifølge Reuters. Presidenten sier ukrainske myndigheter har informasjon om at russerne pl",
-      "date_label": "30.11.2026",
-      "timestamp": 1796061535
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Rødt-seier kan stenge flere søndagsbutikker",
-      "url": "https://www.nrk.no/nyheter/rodt-seier-kan-stenge-flere-sondagsbutikker-1.18091101",
-      "summary": "Rødt har fått gjennomslag i statsbudsjettet for å gjennomgå hvilke steder som regnes som «typiske turiststeder», skriver TV 2. Statusen gir i dag 128 kommuner rett til søndagsåpne butikker. Gjennomgangen skal sendes til Stortinget med forslag om tydeligere kri",
-      "date_label": "30.11.2026",
-      "timestamp": 1796061244
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Estland stenger grensen til Russland",
-      "url": "https://www.nrk.no/nyheter/estland-stenger-grensen-til-russland-1.18091099",
-      "summary": "Estland har stengt alle sine grenseoverganger til Russland i minst seks måneder og henviser til nasjonale sikkerhetshensyn, melder AFP. Estiske myndigheter hevder blant annet at Russland står bak sabotasjeforsøk mot Estland den siste tiden. Det betyr at noen a",
-      "date_label": "30.11.2026",
-      "timestamp": 1796059344
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796058762
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Adressa: Ingen hastebehandling for Bolsjunov",
-      "url": "https://www.nrk.no/sport/adressa_-ingen-hastebehandling-for-bolsjunov-1.18091089",
-      "summary": "Den russiske langrennsstjernen Aleksandr Bolsjunovs ankesak i Idrettens voldgiftsrett må følge vanlig gang. Bolsjunov fikk i midten av oktober nektet status som nøytral utøver av Det internasjonale skiforbundet (FIS). I etterkant sendte han inn en anke til Idr",
-      "date_label": "30.11.2026",
-      "timestamp": 1796058633
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Mina (22) fra Hof skal lede helt nytt lokallag med 340 medlemmer: – Jeg er spent",
-      "url": "https://www.jarlsbergavis.no/mina-22-fra-hof-skal-lede-helt-nytt-lokallag-med-340-medlemmer-jeg-er-spent/s/80-26-17507",
-      "summary": "Mina Engen Herland er historiens første leder i Holmestrand og Hof Bondelag.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796058600
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Who are Spain's People's Party and what do they stand for?",
-      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796058492
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Konnerud IL legger Skistad-saken død",
-      "url": "https://www.nrk.no/sport/konnerud-il-legger-skistad-saken-dod-1.18091041",
-      "summary": "Det melder klubben selv på sin egen nettside. Det var i oktober at den norske skistjernen Kristine Stavås Skistad (27) i TV 2 sa at hun hadde blitt utsatt for seksuell trakassering av sin tidligere trener i klubben. Etter utspillet bestemte Konnerud IL seg for",
-      "date_label": "30.11.2026",
-      "timestamp": 1796055823
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Kvinne dømt til fengsel for grov vanskjøtsel av hunder",
-      "url": "https://www.nrk.no/nyheter/kvinne-domt-til-fengsel-for-grov-vanskjotsel-av-hunder-1.18091086",
-      "summary": "Romerike og Glåmdal tingrett dømte kvinnen i 50-årene til 90 dagers ubetinget fengsel for grov overtredelse av dyrevelferdsloven, opplyser Øst politidistrikt i en pressemelding. Retten mente overtredelsen var grov og begått med forsett. Det ble blant annet lag",
-      "date_label": "30.11.2026",
-      "timestamp": 1796055655
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Andøya-tilknyttet romselskap med store rakettplaner",
-      "url": "https://www.nrk.no/nyheter/andoya-tilknyttet-romselskap-med-store-rakettplaner-1.18091066",
-      "summary": "Det tyske romselskapet Isar Aerospace vil bygge en bærerakett for nyttelast opptil 50 tonn. Håpet er at Isar kan gjøre Europa mindre avhengig av amerikanske romselskaper. Selskapets sjef Daniel Metzler kunngjorde planene under åpningen av selskapets produksjon",
-      "date_label": "30.11.2026",
-      "timestamp": 1796055459
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Some Scots in higher council tax bands to get £100 energy payment",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796054648
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796053603
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Julemarked stengt etter mulig sikkerhetstrussel i tyske Trier",
-      "url": "https://www.nrk.no/nyheter/julemarked-stengt-etter-mulig-sikkerhetstrussel-i-tyske-trier-1.18091032",
-      "summary": "Politiet ber folk holde seg unna markedet og sentrum generelt. Politiet opplyser at de fikk indikasjoner på en mulig trussel tidlig på morgenen, og at de har gjennomsøkt en leilighet i bydelen Olewig. Det er foreløpig ikke meldt om noen pågripelser. Politiet h",
-      "date_label": "30.11.2026",
-      "timestamp": 1796053561
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796053326
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Spain's likely new leader looks to his right as coalition looms",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796052997
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796051514
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Vietnam omgjør tusenvis av dødsdommer",
-      "url": "https://www.nrk.no/nyheter/vietnam-omgjor-tusenvis-av-dodsdommer-1.18091026",
-      "summary": "Vietnam har noen av verdens strengeste narkotikalover, og domstolene har rutinemessig idømt dødsstraff i narkotikasaker. En god del av dommene som nå er omgjort, dreier seg da også om narkotikaforbrytelser. Dommene gjøres om til livsvarig fengsel. Nasjonalfors",
-      "date_label": "30.11.2026",
-      "timestamp": 1796049806
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Nye boliger på Solbergjordet solgt for 23,3 mill.: Se alle overdragelsene",
-      "url": "https://www.jarlsbergavis.no/nye-boliger-pa-solbergjordet-solgt-for-23-3-mill-se-alle-overdragelsene/s/80-26-17552",
-      "summary": "I løpet av november måned fant det sted 78 eiendomsoverdragelser i Holmestrand kommune.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796049647
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Staten anker dom om innleieforbud til Høyesterett",
-      "url": "https://www.nrk.no/nyheter/staten-anker-dom-om-innleieforbud-til-hoyesterett-1.18091010",
-      "summary": "Borgarting lagmannsrett kom til at forbudet mot innleie av arbeidskraft i byggebransjen er i strid med EØS-avtalen. Lagmannsretten frikjente staten på flere sentrale punkter. Retten mener de generelle innstrammingene i innleiereglene er innenfor Norges handlin",
-      "date_label": "30.11.2026",
-      "timestamp": 1796049344
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-      "date_label": "30.11.2026",
-      "timestamp": 1796048919
     }
   ]
 }
