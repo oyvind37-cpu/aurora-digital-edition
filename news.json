@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-05T21:36:21Z",
+  "updated": "2026-12-06T02:42:53Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flere såret i russisk angrep på Zaporizjzja",
+      "url": "https://www.nrk.no/nyheter/flere-saret-i-russisk-angrep-pa-zaporizjzja-1.18093774",
+      "summary": "Minst 23 personer, deriblant fire barn, er såret etter et russisk angrep på Zaporizjzja i Ukraina lørdag kveld. Det melder Ivan Fedorov i forsvarsrådet i Zaporizjzja-regionen på Telegram. Flere eneboliger og boligblokker ble skadet i angrepet.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796524046
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Etterlyser tilbudet: – Ønsker å lære barna å gi tilbake",
+      "url": "https://www.sandeavis.no/etterlyser-god-jul-lille-venn-i-sande-onsker-a-lare-barna-a-gi-tilbake/s/80-72-9160",
+      "summary": "Ifølge initiativtakeren til prosjektet er det bare å ta kontakt hvis man ønsker tilbudet tilbake i Sande.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796522400
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796518669
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Surfer angrepet av Hai i Australia",
+      "url": "https://www.nrk.no/nyheter/surfer-angrepet-av-hai-i-australia-1.18093773",
+      "summary": "Søndag angrep en hai en surfer i 20-årene ved Handkerchief Beach i Narooma i Australia. Det ble satt i gang en lete- og redningsaksjon etter 20-åringen. Under søket ble det gjort funn av levninger og en del av surfebrettet som myndighetene antar tilhørte den s",
+      "date_label": "06.12.2026",
+      "timestamp": 1796517805
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796517466
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796515441
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796512191
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "date_label": "05.12.2026",
+      "timestamp": 1796511541
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Haaland-tangerte Rooney-rekord i nedtur",
+      "url": "https://www.nrk.no/sport/haaland-tangerte-rooney-rekord-i-nedtur-1.18093724",
+      "summary": "Erling Braut Haaland scoret da Manchester City spilte 1–1 borte mot Brentford lørdag kveld. Det betyr at det endte likt i Norge-duellen mellom Haaland og Kristoffer Ajer. – Du vet at du møter verdens beste spiss og du vet at han kan skape noe ut av ingenting, ",
+      "date_label": "05.12.2026",
+      "timestamp": 1796507670
+    },
     {
       "source": "BBC World",
       "category": "verden",
@@ -10,7 +100,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "date_label": "05.12.2026",
-      "timestamp": 1796504562
+      "timestamp": 1796507309
     },
     {
       "source": "BBC Technology",
@@ -46,21 +136,11 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "date_label": "05.12.2026",
       "timestamp": 1796503573
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "date_label": "05.12.2026",
-      "timestamp": 1796502655
     },
     {
       "source": "BBC World",
@@ -3921,86 +4001,6 @@
       "summary": "«Alle veit at MDG er et miljøparti. Likevel lar politikerne og vanlige folk seg sjokkere over at partiet ikke vil sette sitt navn på et budsjett som øker klimagassutslippene!»",
       "date_label": "01.12.2026",
       "timestamp": 1796123790
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "City-sjefen forventer unnskyldning etter kaoskampen: – Viktig for hele verden",
-      "url": "https://www.nrk.no/sport/city-sjefen-forventer-unnskyldning-etter-kaoskampen_-_-viktig-for-hele-verden-1.18091364",
-      "summary": "Manchester City-manager Enzo Maresca sier det er viktig for hele fotballmiljøet at dommerne kommer med beklagelse etter kontroversene i gigantkampen mot Arsenal. Tirsdag møtte Erling Braut Haalands sjef til pressekonferanse foran onsdagens ligamøte med Leeds. ",
-      "date_label": "01.12.2026",
-      "timestamp": 1796123426
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Konkurransetilsynet gransker SAS og Norwegian",
-      "url": "https://www.nrk.no/nyheter/konkurransetilsynet-gransker-sas-og-norwegian-1.18091438",
-      "summary": "Konkurransetilsynet undersøker om flyselskapene SAS og Norwegian kan ha svekket konkurransen i luftfartsmarkedet. Tilsynet skal undersøke om SAS og Norwegian kan ha «svekket konkurransen i luftfartsmarkedet gjennom offentlig prissignalisering eller annen form ",
-      "date_label": "01.12.2026",
-      "timestamp": 1796122980
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Gratulerer til Danseløven med en fantastisk forestilling!",
-      "url": "https://www.jarlsbergavis.no/gratulerer-til-danseloven-med-en-fantastisk-forestilling/o/80-26-17819",
-      "summary": "I helgen var det duket for Danseløvens juleforestilling, og historien de valgte å bringe på scenen denne gang, var ingen ringere enn «Nøtteknekkeren».",
-      "date_label": "01.12.2026",
-      "timestamp": 1796122053
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796121998
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796121968
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "E24: Norse har nær 7 milliarder kroner i gjeld",
-      "url": "https://www.nrk.no/nyheter/e24_-norse-har-naer-7-milliarder-kroner-i-gjeld-1.18091409",
-      "summary": "Flyselskapet Norse Atlantic ASA har en enorm utestående gjeld, viser rettsdokumenter tirsdag. Det konkursrammede selskapet har en gjeld på 706,5 millioner dollar, skriver E24, som viser til en kjennelse i Agder tingrett tirsdag etter at selskapet begjærte oppb",
-      "date_label": "01.12.2026",
-      "timestamp": 1796121648
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
-      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
-      "summary": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796121060
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Inflasjonen i eurosonen på 3,7 prosent",
-      "url": "https://www.nrk.no/nyheter/inflasjonen-i-eurosonen-pa-3_7-prosent-1.18091382",
-      "summary": "Inflasjonen i eurosonen sank til 3,7 prosent i november, viser tall fra EUs statistikkbyrå. Nedgangen fra 4,0 prosent i oktober er større enn ventet, og skyldes at energiprisene flater ut. På forhånd hadde økonomer anslått en oppgang på 3,8 prosent, ifølge Fac",
-      "date_label": "01.12.2026",
-      "timestamp": 1796120746
     }
   ]
 }
