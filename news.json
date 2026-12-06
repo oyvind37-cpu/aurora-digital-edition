@@ -1,7 +1,157 @@
 {
-  "updated": "2026-12-06T02:42:53Z",
+  "updated": "2026-12-06T10:57:19Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796554278
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796552263
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Klæbo historisk som tidenes mestvinnende",
+      "url": "https://www.nrk.no/sport/klaebo-historisk-som-tidenes-mestvinnende-1.18093842",
+      "summary": "Tre nordmenn gjorde opp om seieren på skibytte i Granåsen. Der var Klæbo suveren i spurten. Han gjorde null feil gjennom siste sving, og vant med Ree på andreplass og Nyenget på tredjeplass. – Full kontroll, meldte ekspert Aukland etter målgang. Klæbo tok med ",
+      "date_label": "06.12.2026",
+      "timestamp": 1796552162
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Senator Chuck Schumer tar ikke gjenvalg",
+      "url": "https://www.nrk.no/nyheter/senator-chuck-schumer-tar-ikke-gjenvalg-1.18093781",
+      "summary": "Den 76-år gamle demokraten har gitt beskjed om at han ikke stiller til gjenvalg i 2028, melder New York Times. Han ble valgt inn i Senatet i 1998. 1. desember ble han valgt til majoritetsleder for Senatet, og starter i vervet når det nye Senatet trer sammen i ",
+      "date_label": "06.12.2026",
+      "timestamp": 1796552121
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "date_label": "06.12.2026",
+      "timestamp": 1796548088
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Knotten må stå over stafetten",
+      "url": "https://www.nrk.no/sport/knotten-ma-sta-over-stafetten-1.18093796",
+      "summary": "Karoline Knotten går ikke søndagens skiskytterstafett Hochfilzen. Knotten, som kom på andreplass på jaktstarten lørdag, våknet med luftveissymptomer. Hun erstattes av Juni Arnekleiv. – Laget svekkes ikke av at Juni kommer inn. Vi har et kjempebra lag og jeg sk",
+      "date_label": "06.12.2026",
+      "timestamp": 1796544694
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+      "date_label": "06.12.2026",
+      "timestamp": 1796542457
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796542221
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Vaktmesteren som er Holmestrands ukjente kunstner: Håkon kan bruke måneder på ett bilde",
+      "url": "https://www.jarlsbergavis.no/vaktmesteren-som-er-holmestrands-ukjente-kunstner-hakon-kan-bruke-maneder-pa-ett-bilde/f/80-26-17822",
+      "summary": "Til vanlig rykker Håkon Hansen (74) ut som vaktmester på kafeen på Holmestrandtoppen. Men det er også han som har malt bildene som nå henger på veggene. Bak den rolige penselføringen ligger en sterk historie om hvorfor det ble stille fra kunstneren i flere år.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796531400
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "To personer beskutt i Oslo",
+      "url": "https://www.nrk.no/nyheter/to-personer-beskutt-i-oslo--1.18093778",
+      "summary": "To personer har fått skuddskader etter skyting på Ila i Oslo natt til søndag. – De er ikke livstruende skadet, opplyser operasjonsleder Christer Martinsen i Oslo politidistrikt natt til søndag. Det ble først meldt om at en person var beskutt. – Det skal ikke v",
+      "date_label": "06.12.2026",
+      "timestamp": 1796529122
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Taxisjåfør pågrepet etter slagsmål og bruk av skrutrekker",
+      "url": "https://www.nrk.no/nyheter/taxisjafor-pagrepet-etter-slagsmal-og-bruk-av-skrutrekker-1.18093777",
+      "summary": "På torget i Sarpsborg oppstod det slagsmål mellom to taxisjåfører. En taxisjåfør fikk mindre stikkskader i hode og overkropp, som er forenlig med bruk av en skrutrekker. – En skrutrekker er tatt i beslag, og den andre taxisjåføren er pågrepet, melder oppdragsl",
+      "date_label": "06.12.2026",
+      "timestamp": 1796528802
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "To hardt skadd etter utforkjøring i Telemark",
+      "url": "https://www.nrk.no/nyheter/-to-hardt-skadd-etter-utforkjoring-i-telemark-1.18093776",
+      "summary": "To personer fremstår hardt skadd etter en utforkjøring ved Kviteseid i Telemark natt til søndag. Begge er fraktet til Ullevål sykehus med luftambulanse, melder operasjonsleder Roger Aaser i Sør-Øst politidistrikt. Tre andre som var i bilen er lettere skadet og",
+      "date_label": "06.12.2026",
+      "timestamp": 1796528080
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796527281
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796526285
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "date_label": "06.12.2026",
+      "timestamp": 1796524756
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -23,6 +173,16 @@
       "timestamp": 1796522400
     },
     {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "date_label": "06.12.2026",
+      "timestamp": 1796519076
+    },
+    {
       "source": "BBC Business",
       "category": "okonomi",
       "topic": "okonomi",
@@ -36,21 +196,11 @@
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
-      "title": "Surfer angrepet av Hai i Australia",
+      "title": "Surfer angrepet av hai i Australia",
       "url": "https://www.nrk.no/nyheter/surfer-angrepet-av-hai-i-australia-1.18093773",
       "summary": "Søndag angrep en hai en surfer i 20-årene ved Handkerchief Beach i Narooma i Australia. Det ble satt i gang en lete- og redningsaksjon etter 20-åringen. Under søket ble det gjort funn av levninger og en del av surfebrettet som myndighetene antar tilhørte den s",
       "date_label": "06.12.2026",
       "timestamp": 1796517805
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "date_label": "06.12.2026",
-      "timestamp": 1796517466
     },
     {
       "source": "BBC Business",
@@ -66,11 +216,11 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
       "date_label": "06.12.2026",
-      "timestamp": 1796512191
+      "timestamp": 1796511769
     },
     {
       "source": "BBC World",
@@ -176,7 +326,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "date_label": "05.12.2026",
@@ -603,9 +753,9 @@
       "timestamp": 1796442488
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
       "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
@@ -683,9 +833,9 @@
       "timestamp": 1796434941
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
       "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
       "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
@@ -3851,156 +4001,6 @@
       "summary": "Henrik Christiansen ble nummer 15 på 1500 meter fri under VM i kortbanesvømming i Beijing i Kina tirsdag. Tiden 14.38,81 minutter gjorde at romerikingen ble nummer sju i sitt heat og nummer 15 totalt i den ikoniske kuben som ble brukt som arena under OL i 2008",
       "date_label": "01.12.2026",
       "timestamp": 1796133777
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796133249
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "date_label": "01.12.2026",
-      "timestamp": 1796132787
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Tvungen lønnsnemnd i BPA-konflikten",
-      "url": "https://www.nrk.no/nyheter/tvungen-lonnsnemnd-i-bpa-konflikten--1.18091599",
-      "summary": "Statens helsetilsyn mener det er fare for liv og helse for én konkret bruker i arbeidskonflikten mellom Fagforbundet og NHO Geneo. Dermed blir det tvungen lønnsnemnd. Det melder Arbeids- og inkluderingsdepartementet i en pressemelding. (NTB)",
-      "date_label": "01.12.2026",
-      "timestamp": 1796132673
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Regjeringen vil doble drivstofflagrene",
-      "url": "https://www.nrk.no/nyheter/regjeringen-vil-doble-drivstofflagrene-1.18091598",
-      "summary": "Regjeringen foreslår å doble dagens beredskapslagre for å styrke Norges drivstoffberedskap. Forslaget ble sendt på høring tirsdag. Forslaget følger opp regjeringens varslede satsing på økt drivstoffberedskap og innebærer at beredskapslagerkravet økes fra dagen",
-      "date_label": "01.12.2026",
-      "timestamp": 1796131970
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Knicks langer ut mot New York Times etter Trump-melding",
-      "url": "https://www.nrk.no/sport/knicks-langer-ut-mot-new-york-times-etter-trump-melding-1.18091508",
-      "summary": "NBA-mesterne New York Knicks går hardt ut mot New York Times og nettstedet The Athletic som avisen eier. Etter at NBA-tittelen var i boks, kunngjorde klubbeier James Dolan at Knicks skulle dra til Det hvite hus for å feire. Det besøket er en tradisjon for alle",
-      "date_label": "01.12.2026",
-      "timestamp": 1796130047
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "KrF-politikere boikotter Nobel-utdelingen",
-      "url": "https://www.nrk.no/nyheter/krf-politikere-boikotter-nobel-utdelingen-1.18091518",
-      "summary": "Tre av Kristelig folkepartis stortingspolitikere samt lederen av KrFU vil ikke være til stede under utdelingen av Nobels fredspris, skriver VG. Den sørafrikanske juristen og dommeren Navi Pillay kommer til Oslo for å motta fredsprisen 10. desember. Hans Edvard",
-      "date_label": "01.12.2026",
-      "timestamp": 1796129559
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Koalisjonsavtale i Israel",
-      "url": "https://www.nrk.no/nyheter/koalisjonsavtale-i-israel-1.18091462",
-      "summary": "Opposisjonsleder Gadi Eisenkot og partiet Yashar har inngått en avtale med to andre opposisjonspartier. Den ene er HaYamin HeHadash (Nye Høyre) ledet av tidligere statsminister Naftali Bennett og partiet Yesh Atid ledet av Yair Lapid. Eisenkots parti ble størs",
-      "date_label": "01.12.2026",
-      "timestamp": 1796127640
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Bekreftet: Manchester United-topp ferdig",
-      "url": "https://www.nrk.no/sport/bekreftet_-manchester-united-topp-ferdig-1.18091279",
-      "summary": "Jason Wilcox ferdig i Manchester United. Han har hatt rollen som fotballdirektør i klubben. Manchester United har ikke bekreftet avgangen. The Athletic meldte det allerede tidligere tirsdag formiddag. Avisa skriver at presset rundt Wilcox har økt de siste måne",
-      "date_label": "01.12.2026",
-      "timestamp": 1796127064
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796125799
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
-      "summary": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796124589
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "VG: Østigård må gjennom inngrep",
-      "url": "https://www.nrk.no/sport/vg_-ostigard-ma-gjennom-inngrep-1.18091390",
-      "summary": "Tirsdag melder VG at landslagsstopper Leo Skiri Østigård må gjennom et inngrep. Genoa-spilleren ble lagt inn på sykehus med feber forrige uke ifølge flere italienske medier. Østigård fikk etter hvert reise hjem og skulle tilbake i trening, men så kom symptomen",
-      "date_label": "01.12.2026",
-      "timestamp": 1796124477
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Ford avslutter bilproduksjonen i Tyskland",
-      "url": "https://www.nrk.no/nyheter/ford-avslutter-bilproduksjonen-i-tyskland-1.18091376",
-      "summary": "Den amerikanske bilprodusenten Ford Motor Company bekrefter at de vil avslutte produksjonen av biler i Tyskland i midten av 2028. Det betyr at 2300 arbeidsplasser vil forsvinne med nedleggelsen av fabrikken i Köln. Lederen for den store fagforeningen IG Metall",
-      "date_label": "01.12.2026",
-      "timestamp": 1796124400
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796123950
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "French mother sentenced to 16 years for role as IS propagandist",
-      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-      "date_label": "01.12.2026",
-      "timestamp": 1796123795
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Hvorfor jeg står 100 prosent bak MDG i budsjettforhandlingene",
-      "url": "https://www.jarlsbergavis.no/hvorfor-jeg-star-100-prosent-bak-mdg-i-budsjettforhandlingene/o/80-26-16727",
-      "summary": "«Alle veit at MDG er et miljøparti. Likevel lar politikerne og vanlige folk seg sjokkere over at partiet ikke vil sette sitt navn på et budsjett som øker klimagassutslippene!»",
-      "date_label": "01.12.2026",
-      "timestamp": 1796123790
     }
   ]
 }
