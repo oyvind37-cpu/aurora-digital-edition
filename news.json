@@ -1,7 +1,227 @@
 {
-  "updated": "2026-12-07T01:16:49Z",
+  "updated": "2026-12-07T09:55:21Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Reuters: NSA vurderer streng regulering av KI-bruk til å bryte kryptering",
+      "url": "https://www.nrk.no/nyheter/reuters_-nsa-vurderer-streng-regulering-av-ki-bruk-til-a-bryte-kryptering-1.18094144",
+      "summary": "Den amerikanske etterretningsorganisasjonen NSA vurderer strenge restriksjoner på teknologiselskapenes bruk av KI til å forske på svakheter i kryptering. Det opplyser kilder som er kjent med saken til nyhetsbyrået Reuters. Det har den siste tiden vokst fram en",
+      "date_label": "07.12.2026",
+      "timestamp": 1796636854
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796636092
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Tax rises force distilleries to change how they work",
+      "url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796635842
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796635658
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kraftige reaksjoner fra LO på statsbudsjettet",
+      "url": "https://www.nrk.no/nyheter/kraftige-reaksjoner-fra-lo-pa-statsbudsjettet-1.18094143",
+      "summary": "LO-forbundet Styrke reagerer sterkt på budsjettforliket. Frode Alfheim, leder i Styrke sier dette svekker Norges omdømme som sikkert og forutsigbart land å investere i olje og gass.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796635107
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+      "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796634947
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Three ways to spend less this December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796634699
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Warning ticket prices will rise if more budget airlines collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796634560
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796632630
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Travel politihelg: Råkjøring, ruskjøring og biltyveri",
+      "url": "https://www.jarlsbergavis.no/travel-politihelg-rakjoring-ruskjoring-og-biltyveri/s/80-26-18982",
+      "summary": "Politiet fikk en travel helg i Holmestrand og Våle, med flere trafikkrelaterte hendelser.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796630742
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "– Her var det virkelig julestemning fra første stund",
+      "url": "https://www.jarlsbergavis.no/her-var-det-virkelig-julestemning-fra-forste-stund/v/80-26-18988",
+      "summary": "Bli med når Rebecca Hvam Eriksen sjekker ut julemarkedet på Reidvintunet.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796630209
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796629317
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796629155
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "date_label": "07.12.2026",
+      "timestamp": 1796628436
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796627473
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Tidligere sykkelproff Eiking påkjørt på Askøy",
+      "url": "https://www.nrk.no/sport/tidligere-sykkelproff-eiking-pakjort-pa-askoy-1.18094093",
+      "summary": "Tidligere proffsyklist Odd Christian Eiking brakk kragebeinet og må opereres etter at han ble påkjørt av en bil på Askøy i forrige uke, melder Askøyværingen og Bergensavisen. – Når jeg går, er det som at hver bevegelse er som et lynnedslag i kroppen, sier Eiki",
+      "date_label": "07.12.2026",
+      "timestamp": 1796626971
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "I save £10k a year in childcare by crossing the border",
+      "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+      "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796624362
+    },
+    {
+      "source": "NRK Sport",
+      "category": "sport",
+      "topic": "sport",
+      "title": "Solberg-assist da Ducks kjempet seg til seier",
+      "url": "https://www.nrk.no/sport/solberg-assist-da-ducks-kjempet-seg-til-seier-1.18094075",
+      "summary": "Med tre mål i siste periode klarte Anaheim Ducks å snu kampen til 4-3 mot Winnipeg Jets i NHL søndag. Stian Solberg hadde målgivende pasning til Ducks' første mål. Ryan Poehling sto for 1-1-målet omtrent midtveis i første periode i kampen i Honda Center i Anah",
+      "date_label": "07.12.2026",
+      "timestamp": 1796619671
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Jørgen kan bli ordfører og fylkespolitiker samtidig: – Jeg har høy arbeidskapasitet",
+      "url": "https://www.jarlsbergavis.no/jorgen-kan-bli-ordforer-og-fylkespolitiker-samtidig-jeg-har-hoy-arbeidskapasitet/s/80-26-18718",
+      "summary": "Jørgen Elstad (FrP) ligger godt an til å bli Holmestrands neste ordfører. Samtidig har han fast fylkestingsplass i sikte – og svarer ikke tydelig på om han vil ta på seg begge vervene.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796617800
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796617500
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Knut-Andreas topper lista blant daglige ledere: – Glad i den jobben jeg har",
+      "url": "https://www.sandeavis.no/knut-andreas-topper-lista-blant-daglige-ledere-glad-i-den-jobben-jeg-har/s/80-72-9061",
+      "summary": "– Det er en lønn for det ansvaret og den stillingen jeg har, sier Kran.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796608800
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "date_label": "07.12.2026",
+      "timestamp": 1796606404
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -43,34 +263,14 @@
       "timestamp": 1796603509
     },
     {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
       "date_label": "07.12.2026",
       "timestamp": 1796603293
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "date_label": "07.12.2026",
-      "timestamp": 1796601938
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-      "date_label": "07.12.2026",
-      "timestamp": 1796601933
     },
     {
       "source": "NRK Siste",
@@ -91,16 +291,6 @@
       "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
       "date_label": "06.12.2026",
       "timestamp": 1796597519
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "date_label": "06.12.2026",
-      "timestamp": 1796597026
     },
     {
       "source": "NRK Sport",
@@ -261,16 +451,6 @@
       "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
       "date_label": "06.12.2026",
       "timestamp": 1796575542
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "date_label": "06.12.2026",
-      "timestamp": 1796575533
     },
     {
       "source": "NRK Siste",
@@ -643,9 +823,9 @@
       "timestamp": 1796522400
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
       "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
@@ -991,6 +1171,16 @@
       "summary": "– Jeg gleder meg til å komme hjem og å reise rundt i byer og bygder.",
       "date_label": "05.12.2026",
       "timestamp": 1796474284
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Money Box",
+      "url": "https://www.bbc.co.uk/sounds/play/m003584k?at_medium=RSS&at_campaign=rss",
+      "summary": "Help for more water customers as consumers get more powers.",
+      "date_label": "05.12.2026",
+      "timestamp": 1796473800
     },
     {
       "source": "BBC Business",
@@ -3811,196 +4001,6 @@
       "summary": "Det ble solgt 3,2 prosent mindre alkoholholdige drikkevarer innenlands i Norge i tredje kvartal, viser tall fra SSB. Salget av alkohol faller for alle de fire varegruppene brennevin, vin, øl og rusbrus sammenlignet med samme periode i fjor, viser kvartalstalle",
       "date_label": "02.12.2026",
       "timestamp": 1796196662
-    },
-    {
-      "source": "NRK Norge",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Han har størst formue i Nordland",
-      "url": "https://www.nrk.no/nordland/han-har-storst-formue-i-nordland-1.18091908",
-      "summary": "Nordlaks-gründeren har klart størst skattbar formue i Nordland. Tre av barna står også oppført med over én milliard hver.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796196655
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The man said he targeted the woman so that he would receive the death penalty.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796195981
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796195718
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Utenrikshandelen betydelig opp i tredje kvartal",
-      "url": "https://www.nrk.no/nyheter/utenrikshandelen-betydelig-opp-i-tredje-kvartal-1.18091918",
-      "summary": "Handelsbalansen endte på 307 milliarder kroner i tredje kvartal, opp 37 prosent mot forrige kvartal, ifølge SSB. Oppgangen utgjør mer enn en dobling av overskuddet sammenlignet med samme kvartal i fjor, skriver SSB. I tredje kvartal eksporterte Norge varer og ",
-      "date_label": "02.12.2026",
-      "timestamp": 1796195354
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "New Citizens Advice hub opens after demand",
-      "url": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
-      "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet café.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796192637
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Christmas toy exchange cancelled over venue woes",
-      "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
-      "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796192045
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "'Soaring cost has forced us to stop selling fuel'",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Garage owners in East Taphouse say they can no longer cover their running costs.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796191893
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "75 av de 100 rikeste i Holmestrand mangler på inntektslista – flere står med null i inntekt",
-      "url": "https://www.jarlsbergavis.no/77-av-de-100-rikeste-i-holmestrand-mangler-pa-inntektslista-flere-star-med-null-i-inntekt/s/5-26-639458",
-      "summary": "Mens inntektstoppen forteller hvem som hevet de største lønningene og utbyttene i 2025, gir formueslista et helt annet bilde av hvor verdiene i Holmestrand kommune ligger. Flere av dem som sitter på over hundre millioner kroner i formue, står oppført med minim",
-      "date_label": "02.12.2026",
-      "timestamp": 1796190501
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Dette tjener «vanlige» folk: – Ikke de beste lønningene, men fornøyd med stabiliteten",
-      "url": "https://www.sandeavis.no/dette-tjener-vanlige-folk-ikke-de-beste-lonningene-men-fornoyd-med-stabiliteten/s/80-72-8565",
-      "summary": "«Rikinger» får mye fokus når skattelistene kommer ut, men folk flest ligger under landsgjennomsnittet.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796190442
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Warren Buffett: Not your average billionaire",
-      "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796190018
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796187842
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Disse hadde høyest inntekt i Holmestrand i fjor",
-      "url": "https://www.jarlsbergavis.no/disse-hadde-hoyest-inntekt-i-holmestrand-i-fjor/s/5-26-639449",
-      "summary": "Skattelistene for 2025 er ute. Her ser du hvem i Holmestrand som hadde høyest inntekt.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796187153
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Watch: How Warren Buffett became a billionaire through investing",
-      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796186966
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796186445
-    },
-    {
-      "source": "NRK Norge",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Inntektsnedgang for Setesdalsbanen",
-      "url": "https://www.nrk.no/sorlandet/inntektsnedgang-for-setesdalsbanen-1.18091854",
-      "summary": "Det ble lavere inntekter for museumsbanen i 2026 enn året før.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796185872
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Ask (20) fikk Jarlsbergs juleblomst: – Han har den siste tiden stått på iherdig for å spre glede",
-      "url": "https://www.jarlsbergavis.no/ask-20-fikk-jarlsbergs-juleblomst-han-har-den-siste-tiden-statt-pa-iherdig-for-a-spre-glede/s/80-26-17579",
-      "summary": "Ask Grønli (20) bruker mye av sin fritiden til å spre glede blant mennesker i Holmestrand. Nå har han fått Jarlsbergs juleblomst for innsatsen med «Prosjekt Glede».",
-      "date_label": "02.12.2026",
-      "timestamp": 1796185800
-    },
-    {
-      "source": "NRK Norge",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Vil ikke gi strømstøtte til skisentre",
-      "url": "https://www.nrk.no/sorlandet/vil-ikke-gi-stromstotte-til-skisentre-1.18091848",
-      "summary": "Politikerne skal behandle saken i formannskapet og kommunestyret i midten av desember.",
-      "date_label": "02.12.2026",
-      "timestamp": 1796185568
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Kunsten å strekke en by",
-      "url": "https://www.jarlsbergavis.no/kunsten-a-strekke-en-by/o/80-26-17981",
-      "summary": "Med heiskonserten strekker vi byen i høyden. Hvorfor ikke også strekke den i lengden?",
-      "date_label": "02.12.2026",
-      "timestamp": 1796185500
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Disse tjente mest i Sande",
-      "url": "https://www.sandeavis.no/disse-tjente-mest-i-sande/s/80-72-9013",
-      "summary": "Skattelistene for 2025 er ute. Her er topplista i Sande",
-      "date_label": "02.12.2026",
-      "timestamp": 1796185326
     }
   ]
 }
