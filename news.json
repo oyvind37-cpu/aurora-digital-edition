@@ -1,7 +1,187 @@
 {
-  "updated": "2026-12-16T18:51:10Z",
+  "updated": "2026-12-17T00:39:14Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797466693
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Zelenskyj anklager Trump for å ta Russlands parti",
+      "url": "https://www.nrk.no/nyheter/zelenskyj-anklager-trump-for-a-ta-russlands-parti-1.18097294",
+      "summary": "Ukrainas president Volodymyr Zelenskyj anklager Donald Trump for å ta Russlands parti og mener USAs president sender farlige signaler som fredsmekler. Trump sa etter tirsdagens G20-toppmøte at han tror Zelenskyj ikke ønsker å inngå en fredsavtale med Russland.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797466566
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797466230
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797466049
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "USAs senat vil forby kinesiske biler til 2042",
+      "url": "https://www.nrk.no/nyheter/usas-senat-vil-forby-kinesiske-biler-til-2042-1.18097293",
+      "summary": "Det amerikanske senatet har vedtatt et forbud mot kinesiske kjøretøy som skal gjelde minst fram til 2042, skriver Reuters. Representantenes hus kan stemme over lovforslaget allerede senere onsdag, før det sendes til president Donald Trump for signering, ifølge",
+      "date_label": "17.12.2026",
+      "timestamp": 1797463981
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "date_label": "16.12.2026",
+      "timestamp": 1797460272
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Ungarn godtar EU-forhandlinger for Ukraina og Moldova",
+      "url": "https://www.nrk.no/nyheter/ungarn-godtar-eu-forhandlinger-for-ukraina-og-moldova-1.18097291",
+      "summary": "Ungarns statsminister Péter Magyar har sluttet seg til EU-ledernes politiske konklusjoner om å åpne de to gjenværende forhandlingsområdene for Ukraina og Moldova innen utgangen av året, ifølge Euronews. Tirsdag blokkerte Ungarn åpningen av de to siste forhandl",
+      "date_label": "16.12.2026",
+      "timestamp": 1797459916
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797459330
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Spansk økonom blir ny europeisk sentralbanksjef",
+      "url": "https://www.nrk.no/nyheter/spansk-okonom-blir-ny-europeisk-sentralbanksjef-1.18097290",
+      "summary": "Den spanske økonomen Pablo Hernández de Cos blir ny sjef i Den europeiske sentralbanken (ESB) etter Christine Lagarde. Det har EU-lederne avgjort, ifølge en uttalelse som ble offentliggjort i sammenheng med EU-toppmøtet onsdag. Franske Lagarde har tidligere va",
+      "date_label": "16.12.2026",
+      "timestamp": 1797458539
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797457842
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797456621
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797456462
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797455983
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797455758
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797453994
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Fire drept i israelsk feilangrep mot FN-post",
+      "url": "https://www.nrk.no/nyheter/fire-drept-i-israelsk-feilangrep-mot-fn-post-1.18097274",
+      "summary": "Dødstallet har steget til fire etter at en israelsk artillerigranat ved en feil traff en FN-post på Golan-høydene i grenseområdet mot Syria onsdag. De to som først ble bekreftet drept, var FN-soldater fra Nepal. Det israelske forsvaret (IDF) beklager det utils",
+      "date_label": "16.12.2026",
+      "timestamp": 1797451358
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Foreldrene har god kontroll – men vet lite om ungdommenes digitale liv",
+      "url": "https://www.jarlsbergavis.no/foreldrene-har-god-kontroll-men-vet-lite-om-ungdommenes-digitale-liv/s/80-26-20938",
+      "summary": "Foreldre vet hvor ungdommene er og hvem de er sammen med, men har langt mindre oversikt over hva de gjør på skjerm og hvilke utfordringer de sliter med.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797451200
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797449176
+    },
     {
       "source": "BBC Technology",
       "category": "teknologi",
@@ -10,17 +190,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
       "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "date_label": "16.12.2026",
-      "timestamp": 1797445515
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "New BBC licence fee plan for every household set out by Nandy",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797445226
+      "timestamp": 1797447916
     },
     {
       "source": "BBC World",
@@ -28,19 +198,9 @@
       "topic": "verden",
       "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
       "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady - he denies any wrongdoing.",
+      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
       "date_label": "16.12.2026",
       "timestamp": 1797444629
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797444501
     },
     {
       "source": "Jarlsberg Avis",
@@ -91,16 +251,6 @@
       "summary": "Politikerne var tause da saken om overtakelse av dammer i Selvikvassdraget ble behandlet.",
       "date_label": "16.12.2026",
       "timestamp": 1797440400
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797440090
     },
     {
       "source": "BBC Business",
@@ -3851,156 +4001,6 @@
       "summary": "Mens det i hele fjor var 9 bygningsbranner i Holmestrand kommune, er tallet i år kommet opp i 15.",
       "date_label": "11.12.2026",
       "timestamp": 1796995959
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Viking-kaptein Zlatko Tripic forlenget kontrakten",
-      "url": "https://www.nrk.no/sport/viking-kaptein-zlatko-tripic-forlenget-kontrakten-1.18095929",
-      "summary": "Zlatko Tripic (34) har vært i superform for Viking denne sesongen. Nå har han signert for to nye år. Det opplyser Vikings sportssjef Erik Nevland til NTB. – Prestasjonene hans taler vel for seg selv. Vi er veldig glade for å ha forlenget kontrakten. Tripic var",
-      "date_label": "11.12.2026",
-      "timestamp": 1796995508
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Varsler opptrapping av barnehagestreiken",
-      "url": "https://www.nrk.no/nyheter/varsler-opptrapping-av-barnehagestreiken-1.18096049",
-      "summary": "Fra mandag 14. desember vil fagforeningene ta ut ytterligere 337 organiserte, fordelt utover 29 barnehager i streik, opplyser NHO. Streiken startet 8. desember da Fagforbundet, Utdanningsforbundet, Delta og NHO Geneo, ikke kom til enighet i mekling om Barnehag",
-      "date_label": "11.12.2026",
-      "timestamp": 1796995188
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-      "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796995133
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Fryser statsttøtten til Det Islamske Kultursenter",
-      "url": "https://www.nrk.no/nyheter/fryser-statsttotten-til-det-islamske-kultursenter-1.18096079",
-      "summary": "Statsforvalteren fryster tilskuddet til Det Islamske Kultursenter. Trossamfunnet har blitt kritisert for etterskoletilbudet med overnattingstilbud det driver. Flere kvinnelige varslere har fortalt om bruk av tvang og kontroll. Avdelingsdirektør Hege Skaanes Ny",
-      "date_label": "11.12.2026",
-      "timestamp": 1796995085
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796992345
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "We are championing 'overlooked' independent businesses",
-      "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
-      "summary": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796992152
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Kraftig fall i oljeprisen",
-      "url": "https://www.nrk.no/nyheter/kraftig-fall-i-oljeprisen--1.18096016",
-      "summary": "Prisen på et fat nordsjøolje faller over 5 prosent til 84,75 kroner i 13-tiden fredag. Det er det laveste nivået siden august. Ifølge analysesjef Bjarne Schieldrop i SEB skyldes det kraftige fallet to hovedårsaker, skriver DN. Schieldrop peker på maktskiftet i",
-      "date_label": "11.12.2026",
-      "timestamp": 1796991665
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Milepæl for norsk idrett – får én milliard i tilskudd",
-      "url": "https://www.nrk.no/sport/milepael-for-norsk-idrett-_-far-en-milliard-i-tilskudd-1.18096028",
-      "summary": "Norges idrettsforbund får 1000 millioner kroner fra Norsk Tippings overskudd. Det er rekord. Regjeringen bekreftet størrelsen på tilskuddet etter fredagens statsråd. Beløpet er 35 millioner kroner høyere enn i fjor. – For første gang gir vi Norges idrettsforbu",
-      "date_label": "11.12.2026",
-      "timestamp": 1796989754
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Syk Grøtting reiser hjem fra Davos",
-      "url": "https://www.nrk.no/sport/syk-grotting-reiser-hjem-fra-davos-1.18096013",
-      "summary": "Langrennsløperen Karoline Grøtting måtte isoleres fra laget etter sykdom. Hun reiser hjem uten å konkurrere i helgens verdenscuprenn i Davos. Det bekreftet landslagslege Ove Feragen til TV 2 fredag ettermiddag. Løperen fra Strandbygda var aktuell til å stille ",
-      "date_label": "11.12.2026",
-      "timestamp": 1796989371
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796989239
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796987753
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Nytt lovforslag kan åpne for mer kino på søndager",
-      "url": "https://www.nrk.no/nyheter/nytt-lovforslag-kan-apne-for-mer-kino-pa-sondager-1.18096010",
-      "summary": "Med dagens regler må kinoene søke om dispensasjon fra politiet om de vil vise film før klokken 13 på søndager. Nå vil regjeringen gi kinoer unntak fra loven om helligdagsfred. – Arbeiderparti-regjeringen ønsker å bidra til at folk i Norge kan se og oppleve mer",
-      "date_label": "11.12.2026",
-      "timestamp": 1796987395
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Etter rekordåret: Bo Hegland forlenger med Djurgården",
-      "url": "https://www.nrk.no/sport/etter-rekordaret_-bo-hegland-forlenger-med-djurgarden-1.18096011",
-      "summary": "Bo Hegland (22) ble Allsvenskans beste spiller og ryktet til storklubber. Nå har han inngått en ny avtale med Djurgården. – Jeg har signert en ny kontrakt med Djurgården, sier Hegland i en video klubben har lagt ut i sosiale medier. Han satte i år assistrekord",
-      "date_label": "11.12.2026",
-      "timestamp": 1796987366
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Storbrannen i Trondheim rammer barn og unge hardt: – Drastiske tall",
-      "url": "https://www.nrk.no/sport/storbrannen-i-trondheim-rammer-barn-og-unge-hardt_-_-drastiske-tall-1.18095984",
-      "summary": "Brannen i Trondheim Spektrum berører nesten 20.000 halltimer for breddeidretten. Trondheim kommune har allerede tatt grep. – Vi er allerede i dialog med andre aktører om hvordan vi skal løse dette. Her må alle mulige ting sees på, sier Trondheims byrådsleder K",
-      "date_label": "11.12.2026",
-      "timestamp": 1796987313
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Pågripe etter skyting på Ila",
-      "url": "https://www.nrk.no/nyheter/pagripe-etter-skyting-pa-ila-1.18096006",
-      "summary": "Ein person blei i går kveld pågripen og sikta for drapsforsøk etter skytinga natt til sundag 6. desember. Det kjem fram i ei pressemelding frå Oslo politidistrikt. Politiet krev sikta varetektsfengsla i dag, og fengslingsmøtet går som kontorforretning. Etterfo",
-      "date_label": "11.12.2026",
-      "timestamp": 1796987308
     }
   ]
 }
