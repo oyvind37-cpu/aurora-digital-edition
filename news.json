@@ -1,7 +1,237 @@
 {
-  "updated": "2026-12-17T00:39:14Z",
+  "updated": "2026-12-17T06:41:45Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "'Life saver' soft play centres close as costs rise",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
+      "summary": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797489094
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797488525
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Rising food prices deepen pressure on families",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797488152
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797487850
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "'The moment I realised I couldn't feed my family'",
+      "url": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&at_campaign=rss",
+      "summary": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797487768
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Trump legger ned veto mot ny Epstein-lov",
+      "url": "https://www.nrk.no/nyheter/trump-legger-ned-veto-mot-ny-epstein-lov-1.18097301",
+      "summary": "USAs president Donald Trump legger ned veto mot et tverrpolitisk lovforslag som skulle tvinge justisdepartementet til å offentliggjøre flere dokumenter fra etterforskningen av Jeffrey Epstein, melder CNN. Presidentens vetomelding ble lest opp i Representantene",
+      "date_label": "17.12.2026",
+      "timestamp": 1797482774
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797482582
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Sterke buss-reaksjoner blant Hof-foreldre: – Hvorfor ikke sette inn alternative transporttilbud?",
+      "url": "https://www.jarlsbergavis.no/sterke-buss-reaksjoner-blant-hof-foreldre-hvorfor-ikke-sette-inn-alternative-transporttilbud/s/80-26-20700",
+      "summary": "Skoleskyssen fra Eidsfoss kjørte seg fast mandag. I tillegg har ruter blitt kansellert på grunn av sykdom. Nå har foreldre til elever ved Hof skole fått mer enn nok.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797481800
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "CNN: Trump vurderer sterkt veto mot Epstein-lov",
+      "url": "https://www.nrk.no/nyheter/cnn_-trump-vurderer-sterkt-veto-mot-epstein-lov-1.18097298",
+      "summary": "USAs president Donald Trump vurderer sterkt å legge ned veto mot en ny lov som skal tvinge justisdepartementet til å offentliggjøre flere dokumenter om Jeffrey Epstein. Det opplyser to anonyme kilder med kjennskap til saken til CNN. Lovforslaget ble vedtatt me",
+      "date_label": "17.12.2026",
+      "timestamp": 1797478728
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "date_label": "17.12.2026",
+      "timestamp": 1797478081
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Over 20 såret i russisk angrep mot Ukraina",
+      "url": "https://www.nrk.no/nyheter/over-20-saret-i-russisk-angrep-mot-ukraina-1.18097299",
+      "summary": "En person er drept og over 20 er såret i russiske angrep mot byen Zaporizjzja i det sørøstlige Ukraina natt til torsdag. Det opplyser guvernør Mykhajlo Semikin på Telegram, melder Reuters. Nyhetsbyråets videoer fra stedet viser redningsarbeidere i innsats ved ",
+      "date_label": "17.12.2026",
+      "timestamp": 1797475708
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797474189
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Google må betale milliardbot og la foreldre slå av KI",
+      "url": "https://www.nrk.no/nyheter/google-ma-betale-milliardbot-og-la-foreldre-sla-av-ki-1.18097297",
+      "summary": "Google har inngått et forlik med amerikanske myndigheter og må betale 1 milliard dollar i bot og la skoler og foreldre slå av KI-funksjoner i søkemotoren, skriver NTB. Det amerikanske konkurranse- og forbrukertilsynet (FTC) anklaget Google for å ha innført fun",
+      "date_label": "17.12.2026",
+      "timestamp": 1797473104
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797472849
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Julekonsert med Guro og Jørgen på Sliperiet – stappfullt hus",
+      "url": "https://www.sandeavis.no/julekonsert-med-guro-og-jorgen-pa-sliperiet-stappfullt-hus/g/80-72-10594",
+      "summary": "Onsdag kveld var det julekonsert på Sliperiet Bistro i Sande. Konserten var med Guro Larønningen Søvik og Jørgen Stykket, begge opprinnelig fra Skien. Guro bor nå i Sande, mens Jørgen bor i Oslo. – Vi gikk sammen på musikklinjen i Skien. Vi spiller veldig mye ",
+      "date_label": "17.12.2026",
+      "timestamp": 1797472800
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797472267
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Fortsatt ingen enighet om ny FN-sjef",
+      "url": "https://www.nrk.no/nyheter/fortsatt-ingen-enighet-om-ny-fn-sjef-1.18097296",
+      "summary": "To uker før António Guterres går av som FNs generalsekretær, har Sikkerhetsrådet for ellevte gang mislyktes i å samle seg om en etterfølger, skriver NTB. – Ingen av kandidatene fikk nok stemmer, sa Panamas FN-ambassadør Eloy Alfaro de Alba etter onsdagens prøv",
+      "date_label": "17.12.2026",
+      "timestamp": 1797471958
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797471763
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797470916
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797470372
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797469149
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "EU-lederne slår ring om Zelenskyj etter Trumps kritikk",
+      "url": "https://www.nrk.no/nyheter/eu-lederne-slar-ring-om-zelenskyj-etter-trumps-kritikk-1.18097295",
+      "summary": "Ingen ønsker fred mer enn det ukrainske folk, sier EU-president António Costa etter at Donald Trump sådde tvil om Volodymyr Zelenskyjs fredsvilje. – Russlands fortsatte krigføring er den eneste grunnen til at det ennå ikke er fred i Ukraina, sa Costa etter EU-",
+      "date_label": "17.12.2026",
+      "timestamp": 1797469104
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797467457
+    },
     {
       "source": "BBC Technology",
       "category": "teknologi",
@@ -143,16 +373,6 @@
       "timestamp": 1797455758
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797453994
-    },
-    {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
@@ -181,16 +401,6 @@
       "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "date_label": "16.12.2026",
       "timestamp": 1797449176
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797447916
     },
     {
       "source": "BBC World",
@@ -331,16 +541,6 @@
       "summary": "Kokende vann sto ut fra et fjernvarmevannrør i Oslo sentrum like før klokken 15 onsdag. En person ble truffet, og ble sendt til sykehus med alvorlige brannskader. Da politiet kom til stedet, sprutet det asfalt, ifølge innsatsleder i politiet, Mikael Dellemyr. ",
       "date_label": "16.12.2026",
       "timestamp": 1797432464
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797431412
     },
     {
       "source": "BBC World",
@@ -1713,9 +1913,9 @@
       "timestamp": 1797294712
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "Will the Nvidia scandal help rival chip makers?",
       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
@@ -3801,206 +4001,6 @@
       "summary": "Donald Trump har i ettermiddag hatt en samtale med Russlands president Vladimir Putin. I denne samtalen skal Putin ha gått med på to korte våpenhviler på nyåret, hevder Trump. Ifølge Trump skal våpenhvilen vare fra 31. desember til 2. januar og under den ortod",
       "date_label": "11.12.2026",
       "timestamp": 1797008960
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "UD bekrefter Russland-samtale",
-      "url": "https://www.nrk.no/nyheter/ud-bekrefter-russland-samtale-1.18096168",
-      "summary": "– Det stemmer at utenriksminister Espen Barth Eide hadde en telefonsamtale med Russlands utenriksminister Sergej Lavrov i ettermiddag. Samtalen handlet om neste års formannskap i Organisasjonen for sikkerhet og samarbeid i Europa (OSSE), der Russland er medlem",
-      "date_label": "11.12.2026",
-      "timestamp": 1797008713
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797008606
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Hopp: Norsk pallplass i lagkonkurransen",
-      "url": "https://www.nrk.no/sport/hopp_-norsk-pallplass-i-lagkonkurransen-1.18096179",
-      "summary": "De norske hopperne fortsetter å markere seg blant de beste i verdenscupen, og fredag sikret herrene en tredjeplass i lagkonkurransen i Titisee-Neustadt. Det var Johann Andre Forfang, Isak Andreas Langmo, Kristoffer Eriksen Sundal og Marius Lindvik som represen",
-      "date_label": "11.12.2026",
-      "timestamp": 1797008425
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "What to know about the new US ban on popular hemp products",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797008057
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Kombinert: Norsk dobbeltseier i Val di Fiemme",
-      "url": "https://www.nrk.no/sport/kombinert_-norsk-dobbeltseier-i-val-di-fiemme-1.18096144",
-      "summary": "Ingen kunne stoppe Ida Marie Hagen fra å ta sin tredje seier av tre mulige i verdenscupen. Hagen tettet luken i langrennet på 5 kilometer og var først i mål i Val di Fiemme i Italia. Alexa Brabec gikk først ut, men etter fem minutter i OL-løypa dro Hagen fra o",
-      "date_label": "11.12.2026",
-      "timestamp": 1797008009
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797007428
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Rykket ut etter melding om brann",
-      "url": "https://www.sandeavis.no/rykket-ut-etter-melding-om-brann/s/30-57-27761",
-      "summary": "Det skal ha vært varmgang i et sikringsskap.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797007238
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797006104
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Navi Pillay åpnet utstilling på Fredssenteret",
-      "url": "https://www.nrk.no/nyheter/navi-pillay-apnet-utstilling-pa-fredssenteret-1.18096138",
-      "summary": "Fredsprisvinner Navanethem «Navi» Pillay er med på åpningen av Fredsprisutstíllingen på Fredssenteret i Oslo. Her sammen med den sørafrikanske fotografen Lindokuhle Sobekwa.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797005295
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797004955
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Norge videre til lagsprint-finalene – kvinnene vant sin kvalifisering",
-      "url": "https://www.nrk.no/sport/norge-videre-til-lagsprint-finalene-_-kvinnene-vant-sin-kvalifisering--1.18096142",
-      "summary": "Norges to lag leverte en strålende prolog i fredagens lagsprint i lagsprinten i verdenscupen. I snøværet i Davos gikk de norske løperne videre til finalen i både på herre- og kvinnesiden. Først var kvinnene i gang, der Norge vant med Kristin Ausgulen Fosnæs og",
-      "date_label": "11.12.2026",
-      "timestamp": 1797002784
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797001881
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-      "date_label": "11.12.2026",
-      "timestamp": 1797000906
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Ukrainsk guvernør: 25 drept i angrep mot busser i Zaporizjzja",
-      "url": "https://www.nrk.no/nyheter/ukrainsk-guvernor_-25-drept-i-angrep-mot-busser-i-zaporizjzja-1.18096137",
-      "summary": "25 personer ble drept og mange såret i to russiske angrep mot busser i Zaporizjzja fredag, opplyser guvernøren i den sørøstlige regionen i Ukraina. – Dette er et brutalt, direkte terrorangrep på sivilbefolkningen på høylys dag, skriver guvernør Mykhajlo Semiki",
-      "date_label": "11.12.2026",
-      "timestamp": 1797000031
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796998967
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796997216
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796996825
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "NHS contract with Palantir to cost three times original estimate",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796996693
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Nobelprisvinneren hos høyesterett",
-      "url": "https://www.nrk.no/nyheter/nobelprisvinneren-hos-hoyesterett-1.18095930",
-      "summary": "For første gang var en fredsprisvinner på besøk hos Norges høyesterett. Høyesterettsjustitiarius Toril Marie Øie og de andre dommerne i landets øverste domstol tok i formiddag imot årets vinner Navi Pillay. Pillay har et langt virke innen lov og rett. Hun var ",
-      "date_label": "11.12.2026",
-      "timestamp": 1796996646
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "9 i fjor, 15 bygningsbranner i Holmestrand hittil i år",
-      "url": "https://www.jarlsbergavis.no/9-i-fjor-15-bygningsbranner-i-holmestrand-hittil-i-ar/s/80-26-20028",
-      "summary": "Mens det i hele fjor var 9 bygningsbranner i Holmestrand kommune, er tallet i år kommet opp i 15.",
-      "date_label": "11.12.2026",
-      "timestamp": 1796995959
     }
   ]
 }
