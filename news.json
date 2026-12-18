@@ -1,7 +1,277 @@
 {
-  "updated": "2026-12-18T07:19:29Z",
+  "updated": "2026-12-18T14:04:23Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kraftig jordskjelv i Japan",
+      "url": "https://www.nrk.no/nyheter/kraftig-jordskjelv-i-japan-1.18097687",
+      "summary": "Et kraftig jordskjelv med styrke 7,2 er utløst utenfor østkysten av Japan, ifølge det meteorologiske instituttet i landet. Episenteret lå nær kysten av øya Hokkaido, men det skal ikke være fare for en tsunami. Skjelvet ble utløst fredag kveld lokal tid.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797602549
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "German states back commission to assess possible AfD ban",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797602505
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Eisenkot: Ingen planer om å trekke Israel ut av Gaza",
+      "url": "https://www.nrk.no/nyheter/eisenkot_-ingen-planer-om-a-trekke-israel-ut-av-gaza-1.18097686",
+      "summary": "Eisenkot har lovet å avvæpne Hamas i løpet av sine første 18 måneder som statsminister, noe han gjentok fredag, ifølge Haaretz. – Dette er en utplassering som kommer til å vare i svært lang tid, sa Eisenkot da han besøkte et område ikke langt fra grensen mello",
+      "date_label": "18.12.2026",
+      "timestamp": 1797602477
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "date_label": "18.12.2026",
+      "timestamp": 1797602456
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Carlsberg selger virksomheten i Canada",
+      "url": "https://www.nrk.no/nyheter/carlsberg-selger-virksomheten-i-canada-1.18097682",
+      "summary": "Carlsberg selger den canadiske delen av selskapet for 100 millioner dollar, melder MarketWire. Virksomheten blir kjøpt opp av amerikanske Tilray Brands, som får rett til å produsere og selge Carlsbergs merker i Canada.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797602323
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Vær obs: Allerede lørdag starter endrede hentedager for søpla",
+      "url": "https://www.jarlsbergavis.no/var-obs-allerede-lordag-starter-endrede-hentedager-for-sopla/s/80-26-21564",
+      "summary": "På grunn av jul og nyttår blir søppelet hentet tidligere enn du er vant med.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797601213
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Free activities for families over Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797600641
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Tsunamivarsel etter jordskjelv",
+      "url": "https://www.nrk.no/nyheter/tsunamivarsel-etter-jordskjelv-1.18097678",
+      "summary": "Det er sendt ut et tsunamivarsel etter et jordskjelv på 7,2 utenfor kysten av Hokkaido, Japan og Russland. Det melder det amerikanske varslingssystemet og Japans meteorologiske institutt, ifølge Reuters.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797599846
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Woman struggles to raise cash to keep elderly warm",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797599833
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797599549
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797599279
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "De vedtok å legge ned SMI-skolen – men har de forstått hva de faktisk tar fra oss?",
+      "url": "https://www.jarlsbergavis.no/de-vedtok-a-legge-ned-smi-skolen-men-har-de-forstatt-hva-de-faktisk-tar-fra-oss/o/80-26-21160",
+      "summary": "«SMI og VeiVis kan ikke sammenlignes.»",
+      "date_label": "18.12.2026",
+      "timestamp": 1797599195
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797597290
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "date_label": "18.12.2026",
+      "timestamp": 1797596765
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797596442
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797595020
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797594973
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Susanne ble rørt til tårer",
+      "url": "https://www.jarlsbergavis.no/susanne-ble-rort-til-tarer/v/80-26-21438",
+      "summary": "",
+      "date_label": "18.12.2026",
+      "timestamp": 1797594617
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Kjenner du deg igjen på bildene våre?",
+      "url": "https://www.jarlsbergavis.no/kjenner-du-deg-igjen-pa-bildene-vare/s/80-26-21109",
+      "summary": "Test dine lokalkunnskaper i Jarlsbergs bilde-quiz! Hvor mange rette klarer du denne uka?",
+      "date_label": "18.12.2026",
+      "timestamp": 1797591251
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "date_label": "18.12.2026",
+      "timestamp": 1797590665
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Console demand for GTA 6 drives up UK shop sales",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797589736
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Skapte vintereventyr på Reidvin-tunet: – Tida kommer, den går ikke",
+      "url": "https://www.jarlsbergavis.no/skapte-vintereventyr-pa-reidvin-tunet-tida-kommer-den-gar-ikke/s/80-26-20223",
+      "summary": "Andre søndag i advent myldret Reidvin-tunet av stort og smått - ute og inne. Her kom folk med stokk og rullator, i vogn og i bæremeis - og alle de som ikke hadde behov for noen av delene.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797588378
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797582147
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797581532
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Foreslo tømmerterminal ved Felleskjøpet",
+      "url": "https://www.jarlsbergavis.no/foreslo-tommerterminal-ved-felleskjopet/s/80-26-21309",
+      "summary": "INP fremmet forslag som fikk stor motbør.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797581112
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797580101
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Busser sliter på glatta – vær obs på mulige innstillinger",
+      "url": "https://www.jarlsbergavis.no/busser-sliter-pa-glatta-var-obs-pa-mulige-innstillinger/s/80-26-21291",
+      "summary": "Vanskelige kjøreforhold, samt sjåførmangel og tekniske problemer, fører til forsinkelser og innstillinger fredag morgen. Flere ruter i Holmestrand berørt.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797579068
+    },
     {
       "source": "BBC World",
       "category": "verden",
@@ -16,11 +286,21 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
       "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
       "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
       "date_label": "18.12.2026",
       "timestamp": 1797577536
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Angrep mot Kertsjbroen til Krym",
+      "url": "https://www.nrk.no/nyheter/angrep-mot-kertsjbroen-til-krym-1.18097568",
+      "summary": "Kertsjbroen som forbinder den okkuperte Krymhalvøya til Russland ble angrepet natt til fredag. Det bekrefter den Moskva-innsatte guvernøren på Krym Sergej Aksyonov. Det er uklart hvor stort skadeomfanget er, men ifølge guvernøren er trafikken over broen stanse",
+      "date_label": "18.12.2026",
+      "timestamp": 1797576150
     },
     {
       "source": "NRK Siste",
@@ -51,26 +331,6 @@
       "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
       "date_label": "18.12.2026",
       "timestamp": 1797573623
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "date_label": "18.12.2026",
-      "timestamp": 1797572679
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797571093
     },
     {
       "source": "NRK Siste",
@@ -133,16 +393,6 @@
       "timestamp": 1797564074
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797563639
-    },
-    {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
@@ -156,7 +406,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
       "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
       "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "date_label": "18.12.2026",
@@ -223,6 +473,16 @@
       "timestamp": 1797557409
     },
     {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797554567
+    },
+    {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
@@ -241,16 +501,6 @@
       "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
       "date_label": "18.12.2026",
       "timestamp": 1797554088
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797553968
     },
     {
       "source": "BBC World",
@@ -283,10 +533,10 @@
       "timestamp": 1797552115
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "date_label": "18.12.2026",
@@ -456,7 +706,7 @@
       "source": "Jarlsberg Avis",
       "category": "holmestrand",
       "topic": "lokalt",
-      "title": "Høyre byttet budsjettpartnere – fant sammen med Ap, Sp og SV",
+      "title": "Høyres nye budsjettpartnere – fant sammen med Ap, Sp og SV",
       "url": "https://www.jarlsbergavis.no/hoyre-byttet-budsjettpartnere-fant-sammen-med-ap-sp-og-sv/s/80-26-21091",
       "summary": "Ingen økning i eiendomsskatten på boliger, ingen innføring av eiendomsskatt på næring i 2027 og 14,2 millioner kroner til vedlikehold av skolebygg, der Hof skole skal prioriteres særskilt. Det er blant hovedpunktene i det felles budsjettforslaget fra Ap, Sp, S",
       "date_label": "17.12.2026",
@@ -1143,9 +1393,9 @@
       "timestamp": 1797467457
     },
     {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
       "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
@@ -1263,9 +1513,9 @@
       "timestamp": 1797455983
     },
     {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
       "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
       "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
@@ -1603,21 +1853,21 @@
       "timestamp": 1797415356
     },
     {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Truet med lovlighetskontroll – blir ingen privat skole på Galleberg",
-      "url": "https://www.jarlsbergavis.no/truet-med-lovlighetskontroll-blir-ingen-privat-skole-pa-galleberg/s/80-72-10269",
-      "summary": "Flertallet av de folkevalgte stemte imot etablering av en privatskole på Galleberg.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797415030
-    },
-    {
       "source": "Sande Avis",
       "category": "holmestrand",
       "topic": "lokalt",
       "title": "Truet med lovlighetskontroll – blir ingen privat skole på Galleberg",
       "url": "https://www.sandeavis.no/truet-med-lovlighetskontroll-blir-ingen-privat-skole-pa-galleberg/s/80-72-10269",
+      "summary": "Flertallet av de folkevalgte stemte imot etablering av en privatskole på Galleberg.",
+      "date_label": "16.12.2026",
+      "timestamp": 1797415030
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Truet med lovlighetskontroll – blir ingen privat skole på Galleberg",
+      "url": "https://www.jarlsbergavis.no/truet-med-lovlighetskontroll-blir-ingen-privat-skole-pa-galleberg/s/80-72-10269",
       "summary": "Flertallet av de folkevalgte stemte imot etablering av en privatskole på Galleberg.",
       "date_label": "16.12.2026",
       "timestamp": 1797415030
@@ -3751,256 +4001,6 @@
       "summary": "DumDum Boys spilte i spektrum forrige helg, Sissel Kyrkjebø er booka til neste desember, og verdens største messe for havbruksteknologi skulle holdes i august.",
       "date_label": "13.12.2026",
       "timestamp": 1797172982
-    },
-    {
-      "source": "NRK Norge",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Martin Uldal vant i Frankrike",
-      "url": "https://www.nrk.no/sorlandet/martin-uldal-vant-i-frankrike-1.18096504",
-      "summary": "Martin Uldal fra Birkenes spurtslo Johan-Olav Botn og vant en uhyre spennende fellesstart i verdenscupen i franske Le Grand-Bornand.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797172838
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Bård Finne ferdig i Brann – takkes av før serieavslutningen",
-      "url": "https://www.nrk.no/sport/bard-finne-ferdig-i-brann-_-takkes-av-for-serieavslutningen-1.18096474",
-      "summary": "Kontrakten til Bård Finne i Brann går ut til nyttår. Nå er det bekreftet at den ikke forlenges. Det melder Brann på sine nettsider søndag. Søndag får han sin siste kamp for de rødkledde i Bergen. Med 97 mål er han nummer fem på klubbens toppscorerliste gjennom",
-      "date_label": "13.12.2026",
-      "timestamp": 1797172515
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Norsk dobbeltseier på fellesstarten – knekte stavene i feiringen",
-      "url": "https://www.nrk.no/sport/norsk-dobbeltseier-pa-fellesstarten-_-knekte-stavene-i-feiringen-1.18096469",
-      "summary": "Det ble en tøff sisterunde på fellesstart i Le Grand-Bornand, og Johan-Olav Smørdal Botn og Martin Uldal kjempet hardt om seieren. Til slutt var det Martin Uldal som tok spurten og vant i Frankrike. – Det er imponerende. Det er et veldig bra løp, sier trener P",
-      "date_label": "13.12.2026",
-      "timestamp": 1797171611
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Soldater drept i droneangrep i Colombia",
-      "url": "https://www.nrk.no/nyheter/soldater-drept-i-droneangrep-i-colombia-1.18096484",
-      "summary": "Seks soldater ble drept og fire såret da droner ladet med eksplosiver angrep en tropp i Catatumbo-regionen nær grensa til Venezuela. – Et angrep fant sted med eksplosive droner, noe som førte til at seks av våre soldater døde, heter det i en uttalelse fra det ",
-      "date_label": "13.12.2026",
-      "timestamp": 1797169298
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Lucas Pinheiro Braathen vant slalåmen i Val d'Isère – andre seier for helgen",
-      "url": "https://www.nrk.no/sport/lucas-pinheiro-braathen-vant-slalamen-i-val-d_isere-_-andre-seier-for-helgen-1.18096452",
-      "summary": "Lucas Pinheiro Braathen var nest sist ut fra start og kjørte seg opp til seieren i slalåmen i Val d'Isère. Lørdag sikret han sin tredje storslalåmseier for sesongen samme sted, og søndag ble det mer jubel, denne gangen i slalåm. Bare sveitsiske Loic Meillard h",
-      "date_label": "13.12.2026",
-      "timestamp": 1797166311
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Zelenskyj: Norge blir Ukrainas talerør på G20-toppmøtet",
-      "url": "https://www.nrk.no/nyheter/zelenskyj_-norge-blir-ukrainas-taleror-pa-g20-toppmotet-1.18096461",
-      "summary": "Ukraina er ikke invitert på G20-toppmøtet i Florida, men president Volodymyr Zelenskyj setter sin lit til at Norge snakker på vegne av ukrainerne, skriver han på X. Zelenskyj skriver i et innlegg søndag at han har snakket med statsminister Jonas Gahr Støre (Ap",
-      "date_label": "13.12.2026",
-      "timestamp": 1797164919
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Kirkeeide sekunder unna kjempetabbe: – Vet ikke hva som hadde skjedd om jeg hadde skutt",
-      "url": "https://www.nrk.no/sport/kirkeeide-sekunder-unna-kjempetabbe_-_-vet-ikke-hva-som-hadde-skjedd-om-jeg-hadde-skutt-1.18096467",
-      "summary": "Maren Kirkeeide fulgte opp lørdagens seier men en andreplass på fellesstarten i Le Grand-Bornand. Men løpet kunne tatt en drastisk vending på siste skyting. – På siste stående så begynte jeg å sikte på grafikken, og jeg var veldig, veldig klar til å skyte. Lik",
-      "date_label": "13.12.2026",
-      "timestamp": 1797162462
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797161620
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Israels utanriksminister: – Kvar person som angrip palestinarar på Vestbreidda er kriminelle",
-      "url": "https://www.nrk.no/nyheter/israels-utanriksminister_-_-kvar-person-som-angrip-palestinarar-pa-vestbreidda-er-kriminelle-1.18096457",
-      "summary": "Alle som angrip palestinarar på Vestbreidda er kriminelle og terroristar, seier Israels nye utanriksminister Yair Lapid. Det seier han i ei uttale på X. – Kvar einskild som angrip palestinarar i Judea og Samaria, brenn ned heimar og skjendar moskear og kyrkjer",
-      "date_label": "13.12.2026",
-      "timestamp": 1797160774
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Har åpnet dørene på Galleberg: – Vært kaotisk, spennende og morsomt",
-      "url": "https://www.jarlsbergavis.no/har-apnet-dorene-pa-galleberg-vart-kaotisk-spennende-og-morsomt/s/80-26-19989",
-      "summary": "Brettet ermene opp for å komme raskt på plass. Nå har dametrioen tatt imot de første Sande-kundene.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797159600
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "13 personar døde etter eksplosjon i Serbia",
-      "url": "https://www.nrk.no/nyheter/13-personar-dode-etter-eksplosjon-i-serbia-1.18096455",
-      "summary": "Talet på omkomne etter eksplosjonen i Serbia har auka til 13 søndag formiddag. Meir enn 1700 personar er skadde etter eksplosjonen ved ein sprengstoffabrikk utanfor hovudstaden Beograd.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797158529
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797158288
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Israels nye statsminister vil granske 7. oktober-angrepet",
-      "url": "https://www.nrk.no/nyheter/israels-nye-statsminister-vil-granske-7.-oktober-angrepet-1.18096451",
-      "summary": "Israels nye statsminister Gadi Eisenkot seier at regjeringa hans vil setje i gang med å granske sikkerheitssvikten bak Hamas-angrepa 7. oktober 2023. Ei slik gransking har lenge vore motarbeidd av tidlegare statsminister Benjamin Netanyahu. I ein telefonsamtal",
-      "date_label": "13.12.2026",
-      "timestamp": 1797157757
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Sunnhordland: Person sikta for drap etter funn av død person",
-      "url": "https://www.nrk.no/nyheter/sunnhordland_-person-sikta-for-drap-etter-funn-av-dod-person-1.18096434",
-      "summary": "Ein person vart funnen død på ei adresse i Sveio i Sunnhordland laurdag. Søndag er ein person sikta for drap, seier politiet. Ifølgje politiet er personen sikta, men ikkje pågripen. Dei søkjer no etter gjerningspersonen. Det er ikkje ein kjent relasjon mellom ",
-      "date_label": "13.12.2026",
-      "timestamp": 1797155584
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Bil kjørte på rådyr i Hanekleiva",
-      "url": "https://www.jarlsbergavis.no/bil-kjorte-pa-radyr-i-hanekleiva/s/80-26-20088",
-      "summary": "",
-      "date_label": "13.12.2026",
-      "timestamp": 1797153021
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Lynrask scoring av Brandsegg-Nygård da Red Wings tapte på straffer",
-      "url": "https://www.nrk.no/sport/lynrask-scoring-av-brandsegg-nygard-da-red-wings-tapte-pa-straffer-1.18096436",
-      "summary": "Michael Brandsegg-Nygård trengte bare 32 sekunder for å sende Detroit Red Wings i ledelsen mot Florida Panthers, men laget hans tapte på straffeslag. Også Stian Solberg havnet i målprotokollen i denne NHL-runden.Han kunne notere seg en assist da Cutter Gauthie",
-      "date_label": "13.12.2026",
-      "timestamp": 1797149136
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Regjeringa gjev 25 millionar kroner til svoltramma i Sudan",
-      "url": "https://www.nrk.no/nyheter/regjeringa-gjev-25-millionar-kroner-til-svoltramma-i-sudan-1.18096431",
-      "summary": "Regjeringa gjev 25 millionar kroner i akutt humanitær nødhjelp til Sudan. Støtta skal bidra til matproduksjon gjennom utdeling av såkorn, gjødsel og fôr. Etter meir enn tre år med væpna konflikt er over halvparten av befolkninga i Sudan ramma av svolt og matma",
-      "date_label": "13.12.2026",
-      "timestamp": 1797148853
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Fiji har tettet sikkerhetshull i etter at reiseplanene til mektige personer var tilgjengelige",
-      "url": "https://www.nrk.no/nyheter/fiji-har-tettet-sikkerhetshull-i-etter-at-reiseplanene-til-mektige-personer-var-tilgjengelige-1.18096428",
-      "summary": "Øystaten Fiji sier de har tettet sikkerhetshull i datasystemene for grensekontroll, etter en sikkerhetsbrist gjorde at pass og reiseplaner til noen av verdens mektigste var tilgjengelige. Det var en såkalt «etisk hacker» fra USA som avslørte at personopplysnin",
-      "date_label": "13.12.2026",
-      "timestamp": 1797147214
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-      "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797145988
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797145943
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Chemring Nobel om eksplosjonen: – Sannsynligheten for en ulykke som den i Serbia er liten",
-      "url": "https://www.nrk.no/nyheter/chemring-nobel-om-eksplosjonen_-_-sannsynligheten-for-en-ulykke-som-den-i-serbia-er-liten-1.18096427",
-      "summary": "Sannsynligheten for en ulykke som den i Serbia er liten ved sprengstoffabrikken på Sætre ved Oslofjorden, mener kommunikasjonsansvarlig Tor-Martin Kjæreng-Torbergsen i Chemring Nobel. Det norske selskapet, som produserer høyeksplosiver og sprengstoffkjemikalie",
-      "date_label": "13.12.2026",
-      "timestamp": 1797145299
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "What we know about the deadly Serbia factory blast",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797143645
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "11 døde etter eksplosjonen ved sprengstoffabrikk i Serbia",
-      "url": "https://www.nrk.no/nyheter/11-dode-etter-eksplosjonen-ved-sprengstoffabrikk-i-serbia-1.18096426",
-      "summary": "11 personar er døde etter eksplosjonen ved ein sprengstoffabrikk i byen Baric utanfor Beograd i Serbia. Det skriv nyheitsbyrået AFP. Meir enn 1700 er skadde etter eksplosjonen, som skjedde litt over klokka 3, natt til laurdag. Årsaka til brannen er foreløpig u",
-      "date_label": "13.12.2026",
-      "timestamp": 1797143596
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Too few applying for £350 heating subsidy, says MP",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
-      "summary": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797142667
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797141685
     }
   ]
 }
