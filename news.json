@@ -1,7 +1,77 @@
 {
-  "updated": "2026-12-17T22:33:42Z",
+  "updated": "2026-12-18T01:43:05Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797554568
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Zelenskyj takker europeiske ledere etter G20-møtet",
+      "url": "https://www.nrk.no/nyheter/zelenskyj-takker-europeiske-ledere-etter-g20-motet-1.18097545",
+      "summary": "Ukrainas president Volodymyr Zelenskyj takket torsdag europeiske ledere for støtten som Ukraina fikk under ukens G20-toppmøte. – Støtten var veldig sterk under G20-møtet i Miami, og jeg ønsker å takke på vegne av hele Ukraina, sier Zelenskyj til ukrainsk TV. V",
+      "date_label": "18.12.2026",
+      "timestamp": 1797554495
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797554088
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797553968
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797553077
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "date_label": "18.12.2026",
+      "timestamp": 1797552170
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797552115
+    },
     {
       "source": "BBC World",
       "category": "verden",
@@ -9,8 +79,28 @@
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "date_label": "18.12.2026",
+      "timestamp": 1797551839
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "date_label": "18.12.2026",
+      "timestamp": 1797549753
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Medlemmer av Cubas regjering vil ut: – Har bedt USA om hjelp",
+      "url": "https://www.nrk.no/nyheter/medlemmer-av-cubas-regjering-vil-ut_-_-har-bedt-usa-om-hjelp-1.18097516",
+      "summary": "Flere medlemmer av Cubas regjering har henvendt seg til USA for å få hjelp til å forlate landet. Det opplyser en amerikansk tjenesteperson til AFP. – Medlemmer av regimet har henvendt seg til oss for å få hjelp til å komme seg trygt ut, sier tjenestepersonen, ",
       "date_label": "17.12.2026",
-      "timestamp": 1797546097
+      "timestamp": 1797548019
     },
     {
       "source": "BBC World",
@@ -51,16 +141,6 @@
       "summary": "Nødetatene rykket sent fredag kveld ut tetter melding om en mulig lekkasje av gass på en restaurant i Bergen sentrum. – Det er målt et lavt utslag av karbonmonoksid (CO) i en liten del av bygningen, opplyser operasjonsleder Knut Dahl-Michelsen i politiet. Fem ",
       "date_label": "17.12.2026",
       "timestamp": 1797544001
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "date_label": "17.12.2026",
-      "timestamp": 1797542429
     },
     {
       "source": "BBC World",
@@ -133,16 +213,6 @@
       "timestamp": 1797532547
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797531969
-    },
-    {
       "source": "Jarlsberg Avis",
       "category": "holmestrand",
       "topic": "lokalt",
@@ -161,6 +231,16 @@
       "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
       "date_label": "17.12.2026",
       "timestamp": 1797529564
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "date_label": "17.12.2026",
+      "timestamp": 1797528417
     },
     {
       "source": "Jarlsberg Avis",
@@ -633,9 +713,9 @@
       "timestamp": 1797489094
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
@@ -3921,86 +4001,6 @@
       "summary": "– Alle som ser på dette sier nok bare «godkjenn det», for det første er det helt uskarpt. Det er som om vi er tilbake i 1986. Hva har skjedd med bildet? Du kan ikke annullere dette målet basert på det der, det går bare ikke, reagerer Manchester United-legenden",
       "date_label": "12.12.2026",
       "timestamp": 1797104065
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "date_label": "12.12.2026",
-      "timestamp": 1797102184
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-      "date_label": "12.12.2026",
-      "timestamp": 1797100531
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
-      "date_label": "12.12.2026",
-      "timestamp": 1797098361
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Heggen senket Klæbo igjen: – Nesten litt rart å se",
-      "url": "https://www.nrk.no/sport/heggen-senket-klaebo-igjen_-_-nesten-litt-rart-a-se-1.18096363",
-      "summary": "– Det var sykt! utbrøt Lars Heggen (21) til TV 2. For andre helg på rad satte kronprinsen kongen på plass. I fristilsprinten i Davos var Johannes Høsflot Klæbo (30) åtte hundredeler bak 21-åringen i mål. – For en langrennsløper vi er vitne til. Nå begynner han",
-      "date_label": "12.12.2026",
-      "timestamp": 1797097049
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Test av julebrus: Sjokkvinner får terningkast 6",
-      "url": "https://www.jarlsbergavis.no/test-av-julebrus-sjokkvinner-far-terningkast-6/f/80-26-20061",
-      "summary": "Vi har blindtestet 59 ulike julebruser for å kåre årets aller beste julefavoritt. Kun to bruser stikker av med toppkarakter, mens to andre slaktes med terningkast 1.",
-      "date_label": "12.12.2026",
-      "timestamp": 1797095400
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Brentford i kjempeform uten syk Ajer – puster tetlagene i nakken",
-      "url": "https://www.nrk.no/sport/brentford-i-kjempeform-uten-syk-ajer-_-puster-tetlagene-i-nakken-1.18096368",
-      "summary": "Kristoffer Ajer måtte bli hjemme med sykdom i kroppen, men Brentford tok en ny seier i Premier League da Fulham ble slått 2–0 lørdag. Dermed fortsetter klubben til Ajer å fly høyt i inneværende sesong. Lørdagens seier plasserer Brentford på en sterk fjerdeplas",
-      "date_label": "12.12.2026",
-      "timestamp": 1797095005
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Fra rampenissen til ukulele - test deg i helgens quiz",
-      "url": "https://www.sandeavis.no/fra-rampenissen-til-ukulele-test-deg-i-helgens-quiz/s/80-72-9837",
-      "summary": "Vet du hva Rampenissen heter på engelsk?",
-      "date_label": "12.12.2026",
-      "timestamp": 1797094800
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Målløst etter sjansebonanza – Liverpool seiersløse på de siste tre",
-      "url": "https://www.nrk.no/sport/mallost-etter-sjansebonanza-_-liverpool-seierslose-pa-de-siste-tre-1.18096328",
-      "summary": "Det skulle ikke stå på sjansene på Anfield lørdag kveld, men det ble 0–0 mellom Liverpool og Leeds. I førsteomgang var både Florian Wirtz og Victor Munoz nære nettsus, men ble stoppet av et bunnsolid Leeds-forsvar og keeper James Trafford. Leeds var også farli",
-      "date_label": "12.12.2026",
-      "timestamp": 1797094374
     }
   ]
 }
