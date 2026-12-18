@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-18T18:47:21Z",
+  "updated": "2026-12-18T22:29:10Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797630315
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Gas bills to rise by £237 a year from January",
+      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797629185
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797628704
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Chilenske brannfolk dømt til fengsel for å ha startet dødsbranner",
+      "url": "https://www.nrk.no/nyheter/-chilenske-brannfolk-domt-til-fengsel-for-a-ha-startet-dodsbranner-1.18097743",
+      "summary": "De sju brannfolkene ble fredag dømt til mellom 21 og 38 års fengsel. Motivet var ifølge domstolen enten å få overtidsbetalt eller for å få et adrenalinkick. I tillegg til fengselsstraffene ble de også dømt til å betale tilsvarende rundt 2 millioner kroner i er",
+      "date_label": "18.12.2026",
+      "timestamp": 1797628013
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797625434
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Stor blindtest av julekonfekt: En norsk favoritt slår knock-out på klassikerne",
+      "url": "https://www.jarlsbergavis.no/stor-blindtest-av-julekonfekt-en-norsk-favoritt-slar-knock-out-pa-klassikerne/s/80-26-21498",
+      "summary": "Vi har blindtestet over 20 konfektesker for å finne ut hvilke som faktisk fortjener en plass på julebordet.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797624000
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Mann dømt til livstid for terrorrelatert trippeldrap i Nice",
+      "url": "https://www.nrk.no/nyheter/mann-domt-til-livstid-for-terrorrelatert-trippeldrap-i-nice-1.18097741",
+      "summary": "Dommen falt fredag i en ankedomstol i Paris, der mannen fra Tunisia sto tiltalt for terrorrelaterte drap og drapsforsøk. 27-åringen ble i en tidligere rettsrunde i februar i fjor dømt til livsvarig fengsel uten mulighet for prøveløslatelse. I dommen fra ankedo",
+      "date_label": "18.12.2026",
+      "timestamp": 1797623972
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797623855
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "date_label": "18.12.2026",
+      "timestamp": 1797623702
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Minister: To handelsfartøy truffet av droner i rumensk del av Svartehavet",
+      "url": "https://www.nrk.no/nyheter/minister_-to-handelsfartoy-truffet-av-droner-i-rumensk-del-av-svartehavet-1.18097736",
+      "summary": "To handelsfartøy ble rammet i droneangrep i rumensk territorialfarvann i Svartehavet fredag kveld, sier landets viseinnenriksminister, Raed Arafat. Lasteskipet GMA Sultan, som seiler under togolesisk flagg, ble truffet fire nautiske mil sørøst for Sulinakanale",
+      "date_label": "18.12.2026",
+      "timestamp": 1797621110
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "date_label": "18.12.2026",
+      "timestamp": 1797620966
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -23,16 +133,6 @@
       "timestamp": 1797618962
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797618179
-    },
-    {
       "source": "BBC Technology",
       "category": "teknologi",
       "topic": "teknologi",
@@ -41,16 +141,6 @@
       "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
       "date_label": "18.12.2026",
       "timestamp": 1797617337
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797617292
     },
     {
       "source": "Jarlsberg Avis",
@@ -403,9 +493,9 @@
       "timestamp": 1797581112
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
@@ -3911,96 +4001,6 @@
       "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
       "date_label": "14.12.2026",
       "timestamp": 1797211118
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-      "date_label": "14.12.2026",
-      "timestamp": 1797210482
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Brann i enebolig i Larvik",
-      "url": "https://www.nrk.no/nyheter/brann-i-enebolig-i-larvik-1.18096615",
-      "summary": "Det brenner i en enebolig i Larvik. Nødetatene rykket ut til brannen søndag kveld i 23.30-tiden. Huset skal være overtent. Det er ikke fare for at brannen skal spre seg til andre bygninger i nærheten, opplyser politiet.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797209990
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "The Interview",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
-      "summary": "Booking.com CEO Glenn Fogel on how rising costs are reshaping international travel.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797208200
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797206505
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797204851
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Fly evakuert på Flesland",
-      "url": "https://www.nrk.no/nyheter/fly-evakuert-pa-flesland-1.18096614",
-      "summary": "Nødetatene har rykket ut til Flesland etter at det er meldt om røykutvikling i kabinen på et fly, opplyser Vest politidisrtikt. – Flyet landet uten problemer og samtlige ombord ble evakuert. De oppholder seg nå i en buss på flyplassen, skriver operasjonsleder ",
-      "date_label": "13.12.2026",
-      "timestamp": 1797198942
-    },
-    {
-      "source": "NRK Sport",
-      "category": "sport",
-      "topic": "sport",
-      "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
-      "url": "https://www.nrk.no/sport/norsk-profil-tok-sin-forste-verdenscupseier_-_-jeg-er-tom-for-ord-1.18096599",
-      "summary": "Snowboarderen Øyvind Kirkhus (24) gikk til topps i slopestyle-konkurransen i verdenscupen i USA søndag. Kirkhus vant både kvalifiseringen og var best i begge forsøkene i Breckenridge. 24-åringen vant med 89,93 poeng og hadde mer enn 10 poeng ned til italienere",
-      "date_label": "13.12.2026",
-      "timestamp": 1797197620
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797195581
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "date_label": "13.12.2026",
-      "timestamp": 1797192642
     }
   ]
 }
