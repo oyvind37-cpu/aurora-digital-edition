@@ -1,12 +1,112 @@
 {
-  "updated": "2026-12-19T13:05:37Z",
-  "source_count": 5,
+  "updated": "2026-12-19T17:34:16Z",
+  "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Ny redningsaksjon ved Sherpatrappa",
+      "url": "https://www.nrk.no/nyheter/ny-redningsaksjon-ved-sherpatrappa-1.18097774",
+      "summary": "Røde Kors har på nytt lørdag kveld en redningsaksjon ved Sherpatrappa i Tromsø. Det melder VG. Ifølge aksjonsleder er det folk som har skadet seg oppe på samme sted. Tidligere på dagen hadde det vært flere hendelser i trappa.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797701153
+    },
     {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797700960
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Test av julebrus: Sjokkvinner får terningkast 6",
+      "url": "https://www.jarlsbergavis.no/test-av-julebrus-sjokkvinner-far-terningkast-6/f/80-26-21525",
+      "summary": "Vi har blindtestet 59 ulike julebruser for å kåre årets aller beste julefavoritt. Kun to bruser stikker av med toppkarakter, mens to andre slaktes med terningkast 1.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797700200
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Hva kan du om julebrus? - test deg i dagens julequiz",
+      "url": "https://www.sandeavis.no/hva-kan-du-om-julebrus-test-deg-i-dagens-julequiz/s/80-72-9421",
+      "summary": "Vet du hvem som står bak Flåklypa julebrus?",
+      "date_label": "19.12.2026",
+      "timestamp": 1797699600
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Tankskip i brann i Hormuzstredet",
+      "url": "https://www.nrk.no/nyheter/tankskip-i-brann-i-hormuzstredet-1.18097773",
+      "summary": "Den maritime grenen av den iranske revolusjonsgarden opplyser at fire tankskip tok fyr etter eksplosjoner mens de gjennomførte oljeoverføringer med andre skip i Hormuzstredet lørdag. Det melder iranske statsmedier. Reuters kunne ikke umiddelbart bekrefte meldi",
+      "date_label": "19.12.2026",
+      "timestamp": 1797696354
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797695999
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Vurderer å forby elsparkesykler i Danmark",
+      "url": "https://www.nrk.no/nyheter/vurderer-a-forby-elsparkesykler-i-danmark-1.18097772",
+      "summary": "Danmarks samferdselsminister Karina Lorentzen (SF) vurderer å forby elsparkesykler eller å heve aldersgrensen fra dagens 15 år. Det sier hun i en kommende episode av DR-programmet «Kontant», skriver DR. Elsparkesykler har vært tillatt på danske sykkelstier i e",
+      "date_label": "19.12.2026",
+      "timestamp": 1797693949
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Romania skjøt ned drone over Svartehavet",
+      "url": "https://www.nrk.no/nyheter/romania-skjot-ned-drone-over-svartehavet-1.18097771",
+      "summary": "Et rumensk F-16-jagerfly skjøt ned en drone i landets luftrom over Svartehavet lørdag. Det opplyser det rumenske forsvarsdepartementet ifølge Reuters etter at president Nicusor Dan ga Russland skylden for angrep på handelsskip og eskalerende angrep. Tre skip b",
+      "date_label": "19.12.2026",
+      "timestamp": 1797691542
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Israelsk høyreside planlegger ny massedemonstrasjon",
+      "url": "https://www.nrk.no/nyheter/israelsk-hoyreside-planlegger-ny-massedemonstrasjon--1.18097770",
+      "summary": "Den israelske høyreopposisjonen planlegger å holde en ny massedemonstrasjon i Tel Aviv lørdag kveld. Det skjer samtidig som bekymringen øker for politisk vold og angrep på arabiske israelere. Tidligere statsminister Benjamin Netanyahu er ventet å bli hovedtale",
+      "date_label": "19.12.2026",
+      "timestamp": 1797689098
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "date_label": "19.12.2026",
+      "timestamp": 1797685283
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "date_label": "19.12.2026",
@@ -23,6 +123,26 @@
       "timestamp": 1797678000
     },
     {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Fire palestinere drept i Gaza",
+      "url": "https://www.nrk.no/nyheter/fire-palestinere-drept-i-gaza-1.18097759",
+      "summary": "I alt fire palestinere er drept i israelske angrep i Gaza. En mann, hans kone og deres datter på 14 år gammel jente ble drept i et luftangrep mot en flyktningleir sentralt på Gazastripen i morgentimene lørdag. Det israelske militæret sier målet var et Hamas-me",
+      "date_label": "19.12.2026",
+      "timestamp": 1797675351
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Pollestad er positiv til å delta i lederkampen i Sp",
+      "url": "https://www.nrk.no/nyheter/pollestad-er-positiv-til-a-delta-i-lederkampen-i-sp-1.18097765",
+      "summary": "Tidligere landbruksminister Geir Pollestad sier han er positiv til å delta i kampen om å bli Senterpartiets nye partileder. – Jeg er positiv til det. Det har alltid vært min mening å stille opp for Senterpartiet, skriver Pollestad i en SMS til Nationen. Overfo",
+      "date_label": "19.12.2026",
+      "timestamp": 1797675348
+    },
+    {
       "source": "BBC Business",
       "category": "okonomi",
       "topic": "okonomi",
@@ -31,6 +151,26 @@
       "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
       "date_label": "19.12.2026",
       "timestamp": 1797670906
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kjersti Toppe gir seg i Sp-ledelsen",
+      "url": "https://www.nrk.no/nyheter/kjersti-toppe-gir-seg-i-sp-ledelsen-1.18097762",
+      "summary": "Senterpartiet må finne både ny leder og ny nestleder til landsmøtet i april. I likhet med Trygve Slagsvold Vedum takker Kjersti Toppe (59) nei til gjenvalg. – Jeg har gitt valgkomiteen beskjed om at jeg ikke tar gjenvalg som nestleder, og dermed står den plass",
+      "date_label": "19.12.2026",
+      "timestamp": 1797670765
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Israelsk storaksjon på Vestbredden",
+      "url": "https://www.nrk.no/nyheter/israelsk-storaksjon-pa-vestbredden-1.18097758",
+      "summary": "På den Israel-okkuperte Vestbredden er flere byer og veier stengt av og israelere som bor der er bedt om å holde seg innendørs eller i nærheten av israelske bosettinger. Samtidig er store militære styrker rykket inn i blant annet byer som Ramallah og Nablus. Å",
+      "date_label": "19.12.2026",
+      "timestamp": 1797666646
     },
     {
       "source": "BBC World",
@@ -181,6 +321,16 @@
       "summary": "Én person ble drept og minst tre andre såret i russiske angrep mot byen Zaporizjzja i Ukraina tidlig lørdag, opplyser regionens guvernør Mykhajlo Semikin, ifølge NTB. Den drepte er en 44 år gammel mann, og blant de skadede er en fem år gammel jente. Semikin ha",
       "date_label": "19.12.2026",
       "timestamp": 1797645245
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797642838
     },
     {
       "source": "NRK Siste",
@@ -3851,156 +4001,6 @@
       "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
       "date_label": "14.12.2026",
       "timestamp": 1797264182
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797263876
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Trade wars, real wars and the economics of the G20",
-      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797263095
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797260623
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797260219
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "What's happening with BP's sell-off in the North Sea?",
-      "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
-      "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
-      "date_label": "14.12.2026",
-      "timestamp": 1797259115
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Nye EU-sanksjoner nekter Russland deltakelse i ishockey-VM",
-      "url": "https://www.nrk.no/nyheter/nye-eu-sanksjoner-nekter-russland-deltakelse-i-ishockey-vm-1.18096801",
-      "summary": "EU-landene er enige om en ny sanksjonspakke mot Russland som innebærer at russerne ikke får delta i ishockey-VM til våren. Ishockey-VM for menn arrangeres i Tyskland fra 13. til 30. mai. Den nye sanksjonspakken trer i kraft førstkommede torsdag. (NTB)",
-      "date_label": "14.12.2026",
-      "timestamp": 1797258860
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Fra elendig til uholdbart",
-      "url": "https://www.jarlsbergavis.no/fra-elendig-til-uholdbart/o/80-26-20421",
-      "summary": "«Nå har selv trauste bygdefolk fått nok»",
-      "date_label": "14.12.2026",
-      "timestamp": 1797258291
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Stor internasjonal aksjon mot russisk hackergruppe",
-      "url": "https://www.nrk.no/nyheter/stor-internasjonal-aksjon-mot-russisk-hackergruppe-1.18096800",
-      "summary": "Politi i tolv ulike land har slått til mot den russiske hackergruppen Akira, som blant annet skal ha stått bak løsepengevirus-angrepet mot Tietoevry. «Operation Dystopia» ble gjennomført den 9. desember. Akira knyttes til et hundretalls cyberangrep med skadeli",
-      "date_label": "14.12.2026",
-      "timestamp": 1797257904
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Minst 14 mennesker mistet livet i Serbia",
-      "url": "https://www.nrk.no/nyheter/minst-14-mennesker-mistet-livet-i-serbia-1.18096780",
-      "summary": "Rundt 1800 mennesker oppsøkte helsevesenet med skader etter eksplosjonen på sprengstoff-fabrikk i Baric i Serbia. Rundt 240 er søndag fortsatt innlagt på sykehus, blant dem 43 barn, ifølge serbiske myndigheter.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797257880
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Russland: – Erklærer våpenhvile i Ukraina fra 24. til 26. desember",
-      "url": "https://www.nrk.no/nyheter/russland_-_-erklaerer-vapenhvile-i-ukraina-fra-24.-til-26.-desember-1.18096776",
-      "summary": "Det russiske forsvarsdepartementet har erklært våpenhvile i Ukraina fra 24. til 26. desember, melder Reuters. Fredag hevdet USAs president Donald Trump at Russlands president Vladimir Putin har gått med på våpenhvile i Ukraina fra 31. desember til 2. januar og",
-      "date_label": "14.12.2026",
-      "timestamp": 1797253642
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Woman wins a shop rent-free for a year",
-      "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
-      "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. But in towns and cities up and down the land, people are comin",
-      "date_label": "14.12.2026",
-      "timestamp": 1797253151
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Beruset mann bortvist fra sentrum",
-      "url": "https://www.jarlsbergavis.no/beruset-mann-bortvist-fra-sentrum/s/80-26-20316",
-      "summary": "",
-      "date_label": "14.12.2026",
-      "timestamp": 1797252920
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Mistanke om ruskjøring i Hanekleiva",
-      "url": "https://www.jarlsbergavis.no/mistanke-om-ruskjoring-i-hanekleiva/s/80-26-20313",
-      "summary": "",
-      "date_label": "14.12.2026",
-      "timestamp": 1797252904
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797252787
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Forskningsrådet har satt inn krisestab etter sikkerhetshendelse",
-      "url": "https://www.nrk.no/nyheter/forskningsradet-har-satt-inn-krisestab-etter-sikkerhetshendelse-1.18096745",
-      "summary": "– Forskningsrådet har vært utsatt for en sikkerhetshendelse, og har satt krisestab. Av forsiktighetshensyn stenger vi inntil videre det nye søkersystemet. Situasjonen er foreløpig ikke avklart, men vi kommer tilbake med nærmere informasjon, skriver Forskningsr",
-      "date_label": "14.12.2026",
-      "timestamp": 1797252627
     }
   ]
 }
