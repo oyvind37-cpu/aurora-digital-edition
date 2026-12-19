@@ -1,7 +1,67 @@
 {
-  "updated": "2026-12-19T06:55:50Z",
-  "source_count": 11,
+  "updated": "2026-12-19T13:05:37Z",
+  "source_count": 5,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797683878
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "– Jeg ville rettet all fokus mot gamle Hof kommune",
+      "url": "https://www.jarlsbergavis.no/jeg-ville-rettet-all-fokus-mot-gamle-hof-kommune/s/80-26-14453",
+      "summary": "Martin Bratlie Skolem (43) har allerede mange år bak seg i dagligvarebransjen. Han ville brukt penger på gangveier i blant annet Sundbyfoss og Hof. Og skulle gjerne hatt siste uken med sin pappa som frisk om igjen.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797678000
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797670906
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797665243
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Is it still affordable to study in Bristol?",
+      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797664807
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Flat owners complain about 'unfair' service charges",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+      "date_label": "19.12.2026",
+      "timestamp": 1797664359
+    },
     {
       "source": "BBC Business",
       "category": "okonomi",
@@ -76,7 +136,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "date_label": "19.12.2026",
@@ -196,7 +256,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "date_label": "19.12.2026",
@@ -236,21 +296,11 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "date_label": "19.12.2026",
       "timestamp": 1797634919
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797634902
     },
     {
       "source": "NRK Siste",
@@ -3951,56 +4001,6 @@
       "summary": "– Forskningsrådet har vært utsatt for en sikkerhetshendelse, og har satt krisestab. Av forsiktighetshensyn stenger vi inntil videre det nye søkersystemet. Situasjonen er foreløpig ikke avklart, men vi kommer tilbake med nærmere informasjon, skriver Forskningsr",
       "date_label": "14.12.2026",
       "timestamp": 1797252627
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797251482
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "– Onanerte åpenlyst i bilen",
-      "url": "https://www.jarlsbergavis.no/onanerte-apenlyst-i-bilen/s/80-26-20301",
-      "summary": "",
-      "date_label": "14.12.2026",
-      "timestamp": 1797248291
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Regjeringen utsetter beslutningen om tilleggsbeite for rein fra Fosen",
-      "url": "https://www.nrk.no/nyheter/regjeringen-utsetter-beslutningen-om-tilleggsbeite-for-rein-fra-fosen-1.18096682",
-      "summary": "Mandag opplyser energiminister Terje Aasland (Ap) til NRK at de utsetter beslutningen om tilleggsbeite for rein fra Fosen. – Vi ser at regjeringen fortsatt vil trenge noe mer tid på å ta stilling til alle sider av saken. Vi legger opp til å ta beslutninger om ",
-      "date_label": "14.12.2026",
-      "timestamp": 1797246231
-    },
-    {
-      "source": "NRK Kultur",
-      "category": "kultur",
-      "topic": "kultur",
-      "title": "Avtalen som endret smaksløkene dine uten at du vet det",
-      "url": "https://www.nrk.no/artikkel/noe-har-forsvunnet-1534936",
-      "summary": "",
-      "date_label": "14.12.2026",
-      "timestamp": 1797242883
-    },
-    {
-      "source": "NRK Kultur",
-      "category": "kultur",
-      "topic": "kultur",
-      "title": "Den flinke storesøstera",
-      "url": "https://www.nrk.no/artikkel/det-er-typisk-eldst-a-vare-best-1534188",
-      "summary": "",
-      "date_label": "14.12.2026",
-      "timestamp": 1797242757
     }
   ]
 }
