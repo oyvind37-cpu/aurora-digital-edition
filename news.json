@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-20T18:54:31Z",
+  "updated": "2026-12-20T22:15:48Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Hundretusenvis demonstrerte i Beirut mot avvæpning av Hizbollah",
+      "url": "https://www.nrk.no/nyheter/hundretusenvis-demonstrerte-i-beirut-mot-avvaepning-av-hizbollah-1.18097840",
+      "summary": "Over 150.000 Hizbollah-tilhengere deltok søndag i en demonstrasjon mot myndighetenes beslutning om å avvæpne den sjiamuslimske islamistbevegelsen, ifølge AFP. Minst én person ble drept i skuddveksling etter markeringen, skriver BBC. Demonstrasjonene kommer ogs",
+      "date_label": "20.12.2026",
+      "timestamp": 1797804308
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Søker etter gjerningsperson etter mulig knivstikking i Sandefjord",
+      "url": "https://www.nrk.no/nyheter/soker-etter-gjerningsperson-etter-mulig-knivstikking-i-sandefjord-1.18097827",
+      "summary": "Politiet har rykket ut til en bolig i Sandefjord etter en mulig knivstikking. En person er skadet. Den skadde blir fraktet til sykehus. Ingen personer er pågrepet, men politiet søker etter mulige gjerningspersoner.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797795798
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -88,7 +108,7 @@
       "topic": "verden",
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
       "date_label": "20.12.2026",
       "timestamp": 1797780553
     },
@@ -3981,26 +4001,6 @@
       "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
       "date_label": "15.12.2026",
       "timestamp": 1797321221
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797321188
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Urfolksleiaren Raoni Metuktire er død",
-      "url": "https://www.nrk.no/nyheter/urfolksleiaren-raoni-metuktire-er-dod-1.18096888",
-      "summary": "Loga sámegillii Den brasilianske urfolksleiaren Raoni Metuktire er død. Han blei 94 år, melder AFP. Han var ein frontfigur i kampen mot avskoging av Amazonas, og blei internasjonalt kjent i 1989 då han reiste på turne saman med rockestjerna Sting for å samle i",
-      "date_label": "15.12.2026",
-      "timestamp": 1797321090
     }
   ]
 }
