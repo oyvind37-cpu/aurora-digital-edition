@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-20T02:16:37Z",
+  "updated": "2026-12-20T08:23:09Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "BBQ was used to heat home, fire service says",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797752458
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "The food banks relieving Christmas anxiety",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "date_label": "20.12.2026",
+      "timestamp": 1797749232
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Meldinger om nye angrep mot Kertsjbroen",
+      "url": "https://www.nrk.no/nyheter/meldinger-om-nye-angrep-mot-kertsjbroen-1.18097797",
+      "summary": "Det har i natt vært nye angrep mot Kertsjbroa som forbinder den Krym med Russland, opplyser den Moskva-innsatte guvernøren på Krym Sergej Aksyonov på Telegram. – Fienden har nok en gang angrepet Krimbroen. Totalt skjøt fienden opp mer enn 200 droner og rakette",
+      "date_label": "20.12.2026",
+      "timestamp": 1797747766
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797745721
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797744403
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Rekordstor etterspørsel etter julehjelp fra lokale familier: Her kom et avgjørende bidrag",
+      "url": "https://www.jarlsbergavis.no/rekordstor-ettersporsel-etter-julehjelp-fra-lokale-familier-her-kom-et-avgjorende-bidrag/s/80-26-21085",
+      "summary": "Mens rekordmange lokale familier trenger julehjelp, er de øvrige innbetalingene til gaveinnsamlingen kraftig redusert fra i fjor. Da kommer kjempebidraget fra sanitetsforeningen ekstra godt med.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797741000
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flere drepte etter israelsk angrep i Gaza",
+      "url": "https://www.nrk.no/nyheter/flere-drepte-etter-israelsk-angrep-i-gaza-1.18097788",
+      "summary": "Dødstallet etter lørdagens israelske angrep mot Gazastripen stiger. Elleve personer ble drept, ifølge palestinske myndigheter. Angrepet traff flyktningleiren Maghazi sentralt på Gazastripen. Det israelske militæret sier at målet var et Hamas-medlem i området, ",
+      "date_label": "20.12.2026",
+      "timestamp": 1797740837
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797740107
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Dataangrep mot offentlige tjenester i Australia",
+      "url": "https://www.nrk.no/nyheter/dataangrep-mot-offentlige-tjenester-i-australia-1.18097791",
+      "summary": "Australia er rammet av et nytt dataangrep mot offentlige tjenester. Det melder Australias innenriksdepartementet, ifølge Reuters. Angrepet har rammet det departementet beskriver som et begrenset antall mindre viktige digitale tjenester. Mer enn 60 australske b",
+      "date_label": "20.12.2026",
+      "timestamp": 1797737702
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "USA drepte fire smuglermistenkte",
+      "url": "https://www.nrk.no/nyheter/usa-drepte-fire-smuglermistenkte-1.18097790",
+      "summary": "USAs militære sørkommando opplyser at de lørdag gjennomførte et dødelig angrep mot en hurtigbåt i Karibia, og at fire personer som de omtaler som «narkoterrorister», ble drept. Det melder Reuters. Ifølge US Southcom opererte fartøyet langs kjente smuglerruter ",
+      "date_label": "20.12.2026",
+      "timestamp": 1797736564
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flere henrettet for kirkeangrep i Jordan",
+      "url": "https://www.nrk.no/nyheter/flere-henrettet-for-kirkeangrep-i-jordan-1.18097789",
+      "summary": "Jordan har tidlig søndag henrettet gjerningsmennene som sto bak det dødelige kirkeangrepet i landet i oktober. Det melder nyhetsbyrået Reuters, som viser til jordansk statlig fjernsyn. Ni personer ble drept og 34 såret i angrepet, som jordanske myndigheter bes",
+      "date_label": "20.12.2026",
+      "timestamp": 1797736188
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797732053
+    },
     {
       "source": "Sande Avis",
       "category": "holmestrand",
@@ -46,11 +166,31 @@
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
+      "title": "Vance møtt med buing: – Kom deg opp på scenen",
+      "url": "https://www.nrk.no/nyheter/vance-mott-med-buing_-_-kom-deg-opp-pa-scenen-1.18097786",
+      "summary": "USAs visepresident J.D. Vance ble møtt med buing da han lørdag talte på Turning Point USAs årlige konferanse i Phoenix. I talen anerkjente han at unge konservative er skuffet. – Og jeg ser at noen av dem står der ute og roper akkurat nå, sa Vance, som på et ti",
+      "date_label": "20.12.2026",
+      "timestamp": 1797727191
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
       "title": "J.D. Vance møtt med buing på Turning Point-konferanse",
       "url": "https://www.nrk.no/nyheter/j.d.-vance-mott-med-buing-pa-turning-point-konferanse-1.18097786",
       "summary": "USAs visepresident J.D. Vance ble møtt med buing da han lørdag talte på Turning Point USAs årlige konferanse i Phoenix. I talen anerkjente han at unge konservative er skuffet. – Og jeg ser at noen av dem står der ute og roper akkurat nå, sa Vance, som på et ti",
       "date_label": "20.12.2026",
       "timestamp": 1797727191
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797725814
     },
     {
       "source": "NRK Siste",
@@ -1423,21 +1563,21 @@
       "timestamp": 1797545582
     },
     {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Brannalarm utløst på Klokkerjordet: – Trolig påtent",
-      "url": "https://www.jarlsbergavis.no/brannalarm-utlost-pa-klokkerjordet-trolig-patent/s/80-72-10990",
-      "summary": "",
-      "date_label": "17.12.2026",
-      "timestamp": 1797544229
-    },
-    {
       "source": "Sande Avis",
       "category": "holmestrand",
       "topic": "lokalt",
       "title": "Brannalarm utløst på Klokkerjordet: – Trolig påtent",
       "url": "https://www.sandeavis.no/brannalarm-utlost-pa-klokkerjordet-trolig-patent/s/80-72-10990",
+      "summary": "",
+      "date_label": "17.12.2026",
+      "timestamp": 1797544229
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Brannalarm utløst på Klokkerjordet: – Trolig påtent",
+      "url": "https://www.jarlsbergavis.no/brannalarm-utlost-pa-klokkerjordet-trolig-patent/s/80-72-10990",
       "summary": "",
       "date_label": "17.12.2026",
       "timestamp": 1797544229
@@ -3861,146 +4001,6 @@
       "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
       "date_label": "15.12.2026",
       "timestamp": 1797301265
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Colombia bryter med Cuba og Nicaragua",
-      "url": "https://www.nrk.no/nyheter/colombia-bryter-med-cuba-og-nicaragua-1.18096855",
-      "summary": "Colombia har brutt de diplomatiske forbindelsene med Cuba og Nicaragua. Diplomater fra begge land har fått 24 timer på seg til å forlate Colombia. President Abelardo de la Espriella kunngjorde beslutningen i en tale mandag. Han sa at Cuba og Nicaragua styres a",
-      "date_label": "15.12.2026",
-      "timestamp": 1797301169
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Cicilie (42) fikk ny jobb: – Ingenting tilsier at kvinner ikke kan",
-      "url": "https://www.sandeavis.no/asko-oslofjord-onsker-flere-kvinnelige-sjaforer/s/80-72-9652",
-      "summary": "Direktør i Asko Oslofjord forteller at de aller fleste kan bli yrkessjåfør, uavhengig av kjønn.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797300000
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "EU-politikere vil ha Norge med i «Made in Europe»",
-      "url": "https://www.nrk.no/nyheter/eu-politikere-vil-ha-norge-med-i-_made-in-europe_-1.18096854",
-      "summary": "Tre komiteer i EU-parlamentet vil likestille norsk industri med industrien i EU i en satsing som skal styrke europeiske bedrifter i konkurransen med Kina, skriver NTB. De såkalte «Made in Europe»-reglene skal begrense ikke-europeiske selskapers tilgang til off",
-      "date_label": "15.12.2026",
-      "timestamp": 1797296721
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Venezuela benåder over 1000 personer",
-      "url": "https://www.nrk.no/nyheter/venezuela-benader-over-1000-personer-1.18096852",
-      "summary": "Venezuelas fungerende president Delcy Rodríguez benåder over 1000 personer som ifølge henne er rettsforfulgt eller dømt for politisk vold og «destabilisering». Over 300 av dem sitter fengslet, mens resten er underlagt andre restriksjoner eller soner utenfor fe",
-      "date_label": "15.12.2026",
-      "timestamp": 1797295529
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "How India became the world's 'protest capital'",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797294712
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "date_label": "15.12.2026",
-      "timestamp": 1797292993
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797289681
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Glatte veier, sjåførmangel og utforkjøring: VKT innstiller flere bussruter tirsdag morgen",
-      "url": "https://www.jarlsbergavis.no/vkt-innstiller-flere-bussruter-tirsdag-morgen/s/80-76-108147",
-      "summary": "Sjåførmangel rammer flere bussruter tirsdag morgen.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797288476
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Mann hentet opp av sjøen i Stavern",
-      "url": "https://www.nrk.no/nyheter/mann-hentet-opp-av-sjoen-i-stavern-1.18096848",
-      "summary": "En mann ble sent mandag kveld hentet opp av sjøen i Stavern i Larvik kommune, opplyser Sør-Øst politidistrikt. – Mannen er sterkt nedkjølt og blir ivaretatt av helsepersonell, skriver operasjonsleder Tom Richard Skuggedal i politiloggen klokken 23.40. Politiet",
-      "date_label": "14.12.2026",
-      "timestamp": 1797288407
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Israel har utført angrep i Libanon",
-      "url": "https://www.nrk.no/nyheter/israel-har-utfort-angrep-i-libanon-1.18096847",
-      "summary": "Det israelske militæret, IDF, melder at de har angrepet underjordisk infrastruktur i Libanon. Målet var onfrastruktur som brukes til å lagre våpen, inkludert et anlegg som tidligere ble benyttet av Hizbollah til produksjon av missiler. Angrepet skjedde i Beqaa",
-      "date_label": "14.12.2026",
-      "timestamp": 1797288285
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797287115
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797286666
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "date_label": "14.12.2026",
-      "timestamp": 1797284298
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Business Daily",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&at_campaign=rss",
-      "summary": "Billions are left unspent on gift cards worldwide. But who profits?",
-      "date_label": "14.12.2026",
-      "timestamp": 1797283800
     }
   ]
 }
