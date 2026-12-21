@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-20T22:15:48Z",
+  "updated": "2026-12-21T01:21:26Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Starship-oppskyting utsatt",
+      "url": "https://www.nrk.no/nyheter/starship-oppskyting-utsatt-1.18097843",
+      "summary": "Nytt oppskytingsforsøk er planlagt mandag etter at en drivstofflekkasje og dårlig vær stanset søndagens planlagte SpaceX-oppskyting av gigantraketten Starship. Verdens største og kraftigste rakett var nesten tanket halvveis opp søndag ettermiddag da det SpaceX",
+      "date_label": "21.12.2026",
+      "timestamp": 1797813255
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Mistenkelig gjenstand funnet i tunnel i Bergen",
+      "url": "https://www.nrk.no/nyheter/mistenkelig-gjenstand-funnet-i-tunnel-i-bergen-1.18097841",
+      "summary": "Politiets bombegruppe skal mandag ta seg av en mistenkelig gjenstand som er funnet i en gangtunnel på Gyldenpris i Bergen, skriver NTB. Politiet meldte klokken 22.11 søndag kveld at de hadde rykket ut til stedet etter funn av en mistenkelig gjenstand. – Ingen ",
+      "date_label": "21.12.2026",
+      "timestamp": 1797809035
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "date_label": "20.12.2026",
+      "timestamp": 1797805155
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -91,16 +121,6 @@
       "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
       "date_label": "20.12.2026",
       "timestamp": 1797783807
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "date_label": "20.12.2026",
-      "timestamp": 1797781830
     },
     {
       "source": "BBC World",
@@ -3981,26 +4001,6 @@
       "summary": "FNs sjøfartsorganisasjon (IMO) heidra måndag redningsmann Adrian Willyson Brask med den høgaste utmerkinga for tapperheit til sjøs, skriv Nærings- og fiskeridepartementet i ei pressemelding. Brask var overstyrmann og redningsmann i Redningsselskapet. Han omkom",
       "date_label": "15.12.2026",
       "timestamp": 1797323577
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Farevarsel om glatte veier",
-      "url": "https://www.jarlsbergavis.no/farevarsel-om-glatte-veier/s/80-26-20496",
-      "summary": "Meteorologisk institutt har sendt ut gult farevarsel for is.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797322430
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797321221
     }
   ]
 }
