@@ -1,16 +1,96 @@
 {
-  "updated": "2026-12-21T17:08:46Z",
+  "updated": "2026-12-21T23:39:05Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Iran hevder å ha angrepet Kuwait",
+      "url": "https://www.nrk.no/nyheter/iran-hevder-a-ha-angrepet-kuwait-1.18098001",
+      "summary": "Iran har angrepet en militærbase og Patriot-batterier i Kuwait som svar på at USA har krenket iransk luftrom, hevder den iranske revelusjonsgarden tirsdag, ifølge Reuters. Militæret i Kuwait sier at det dreier seg om et droneangrep, men har ikke gitt detaljer.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797894842
+    },
     {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797894409
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797894167
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "date_label": "21.12.2026",
-      "timestamp": 1797871655
+      "timestamp": 1797893544
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797893217
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797893075
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kongressen har vedtatt eksportrestriksjoner på databrikker",
+      "url": "https://www.nrk.no/nyheter/kongressen-har-vedtatt-eksportrestriksjoner-pa-databrikker-1.18098000",
+      "summary": "Representantenes hus i den amerikanske Kongressen har vedtatt et lovforslag som skal begrense eksport av avanserte databrikker til Kina, melder AFP. Loven som ble vedtatt med et stort flertall i både Senatet og Huset blir nå sendt videre til president Donald T",
+      "date_label": "21.12.2026",
+      "timestamp": 1797889893
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Sikkerhetsrådet utpeker midlertidig FN-topp",
+      "url": "https://www.nrk.no/nyheter/sikkerhetsradet-utpeker-midlertidig-fn-topp-1.18097988",
+      "summary": "Catherine Pollard er utnevnt av Sikkerhetsrådet til midlertidig generalsekretær for FN når Antonio Guterres går av ved nyttår. Pollard skal fungere i to måneder, mens Sikkerhetsrådet forsøker å enes om en permanent leder. Catherine Pollard kommer fra Guyana og",
+      "date_label": "21.12.2026",
+      "timestamp": 1797887140
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797885983
     },
     {
       "source": "BBC World",
@@ -20,7 +100,77 @@
       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
       "date_label": "21.12.2026",
-      "timestamp": 1797871504
+      "timestamp": 1797880323
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797879517
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797878149
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Barnebarna pushet Bent og kompisen: – Hva i all verden har vi stelt i stand?",
+      "url": "https://www.jarlsbergavis.no/barnebarna-pushet-bent-og-kompisen-hva-i-all-verden-har-vi-stelt-i-stand/f/80-26-21945",
+      "summary": "– Det er fint å kunne formidle kunnskap før man går i pennalet, sier Bent Nilsen.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797876000
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797875967
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Kommunen skifter ut gamle vann- og avløpsledninger etter en rekke lekkasjer",
+      "url": "https://www.jarlsbergavis.no/kommunen-skifter-ut-gamle-vann-og-avlopsledninger-etter-en-rekke-lekkasjer/s/80-26-21810",
+      "summary": "Flere lekkasjer har skapt problemer i Fløykroken. Nå er kommunen i gang med å skifte ut deler av det gamle ledningsnettet for å unngå nye vannlekkasjer.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797873000
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "«Alle» gikk imot ordføreren: – Vil redusere demokratiet",
+      "url": "https://www.sandeavis.no/alle-gikk-imot-ordforeren-vil-redusere-demokratiet/s/80-72-10909",
+      "summary": "Skapte stor misnøye blant flere av partiene.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797872400
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "date_label": "21.12.2026",
+      "timestamp": 1797871655
     },
     {
       "source": "NRK Siste",
@@ -33,9 +183,9 @@
       "timestamp": 1797869215
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
       "title": "China vows measures against US laws to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
@@ -46,7 +196,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
       "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
       "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
       "date_label": "21.12.2026",
@@ -61,16 +211,6 @@
       "summary": "Petter Stordalen og Strawberry fikk i Høyesterett medhold i en skattesak som har pågått siden 2015, skriver E24. Retten har også dømt Skatteetaten til å betale Strawberrys sakskostnader på 460.000 kroner.",
       "date_label": "21.12.2026",
       "timestamp": 1797865740
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797864819
     },
     {
       "source": "NRK Siste",
@@ -528,7 +668,7 @@
       "topic": "verden",
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
       "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
       "date_label": "21.12.2026",
       "timestamp": 1797812902
     },
@@ -3861,146 +4001,6 @@
       "summary": "Mens hun bekymret seg for rådyrene, mistet et av dem livet.",
       "date_label": "16.12.2026",
       "timestamp": 1797386400
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797385467
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Avis: Nvidia-sjefen skal ha innrømmet utroskap med flere kvinner",
-      "url": "https://www.nrk.no/nyheter/avis_-nvidia-sjefen-skal-ha-innrommet-utroskap-med-flere-kvinner-1.18097087",
-      "summary": "Nvidia-sjef Jensen Huang skal ha innrømmet i en lukket høring i Kongressen i forrige uke at han har hatt sex med flere utenlandske kvinner enn tidligere kjent, skriver The New York Times. Ifølge avisens kilder skal Huang ha opplyst til etterretningskomiteen i ",
-      "date_label": "16.12.2026",
-      "timestamp": 1797383251
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Nvidia-sjefen innrømmet utroskap med flere utenlandske kvinner",
-      "url": "https://www.nrk.no/nyheter/nvidia-sjefen-innrommet-utroskap-med-flere-utenlandske-kvinner-1.18097087",
-      "summary": "Nvidia-sjef Jensen Huang innrømmet i en lukket høring i Kongressen i forrige uke at han har hatt sex med flere utenlandske kvinner enn tidligere kjent, skriver The New York Times. Ifølge avisens kilder skal Huang ha opplyst til etterretningskomiteen i Represen",
-      "date_label": "16.12.2026",
-      "timestamp": 1797383251
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Lavrov roser USA",
-      "url": "https://www.nrk.no/nyheter/lavrov-roser-usa-1.18097086",
-      "summary": "Russland og USA har funnet felles grunn i samtalene om Ukraina, ifølge Russlands utenriksminister Sergej Lavrov. Han er mer skeptisk til hva europeerne kan bidra med. – Det viktigste som skiller dem fra de europeiske partnerne, er at de virkelig engasjerer seg",
-      "date_label": "16.12.2026",
-      "timestamp": 1797382979
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797380742
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797380635
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Trump tror Putin vil ha en fredsavtale – men ikke Zelenskyj",
-      "url": "https://www.nrk.no/nyheter/trump-tror-putin-vil-ha-en-fredsavtale-_-men-ikke-zelenskyj-1.18097084",
-      "summary": "USAs president Donald Trump tror Russlands president Vladimir Putin ønsker å inngå en avtale om å få slutt på krigen i Ukraina, men tviler på at Volodymyr Zelenskyj vil det samme. – Jeg tror Putin ønsker å inngå en avtale, sa Trump på en pressekonferanse etter",
-      "date_label": "16.12.2026",
-      "timestamp": 1797379796
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US immigration agent charged with murder over Alex Pretti shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797379621
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797376137
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Zelenskyj er villig til å gå av for å få slutt på krigen",
-      "url": "https://www.nrk.no/nyheter/zelenskyj-er-villig-til-a-ga-av-for-a-fa-slutt-pa-krigen-1.18097083",
-      "summary": "Ukrainas president Volodymyr Zelenskyj er villig til å gå av og avstå fra å stille til gjenvalg dersom det kan bidra til å få slutt på krigen med Russland. – Hvis prisen er at jeg går av, var jeg klar allerede i går, sier Zelenskyj i et intervju med Reuters. –",
-      "date_label": "15.12.2026",
-      "timestamp": 1797374380
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Saudi-Arabia skal arrangere G20-toppmøtet i 2030",
-      "url": "https://www.nrk.no/nyheter/saudi-arabia-skal-arrangere-g20-toppmotet-i-2030-1.18097082",
-      "summary": "Saudi-Arabia blir vertskap for det årlige G20-toppmøtet i 2030, samme år som kronprins Mohammed bin Salmans omfattende reformprogram går inn i sitt siste år. Det opplyste det saudiarabiske utenriksdepartementet tirsdag. Saudi-Arabia var sist vertskap i 2020. D",
-      "date_label": "15.12.2026",
-      "timestamp": 1797373531
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Russland erkjenner at dieselavtale med USA falt igjennom",
-      "url": "https://www.nrk.no/nyheter/russland-erkjenner-at-dieselavtale-med-usa-falt-igjennom-1.18097081",
-      "summary": "Avtalen om at Russland skulle selge diesel til USA har falt igjennom, to måneder etter at den ble kunngjort. – Amerikanerne valgte å avslå å ta imot disse skipene som fraktet diesel, sa Russlands utenriksminister Sergej Lavrov under en pressekonferanse på G20-",
-      "date_label": "15.12.2026",
-      "timestamp": 1797371295
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797370358
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-      "summary": "A music streaming platform is banning fully AI-generated content.",
-      "date_label": "15.12.2026",
-      "timestamp": 1797368400
     }
   ]
 }
