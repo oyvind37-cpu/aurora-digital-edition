@@ -1,16 +1,116 @@
 {
-  "updated": "2026-12-22T18:21:16Z",
+  "updated": "2026-12-22T23:21:55Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kyivs ordfører: Minst én drept i angrep",
+      "url": "https://www.nrk.no/nyheter/kyivs-ordforer_-minst-en-drept-i-angrep-1.18098130",
+      "summary": "Minst én person er drept i et russisk missilangrep mot Kyiv, sier den ukrainske hovedstadens ordfører, ifølge NTB. Personen ble funnet død i bakgården til en boligblokk som hadde fått store skader i angrepet, skriver ordfører Vitalij Klitsjko på meldingstjenes",
+      "date_label": "22.12.2026",
+      "timestamp": 1797979781
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Personopplysningene til 35.000 journalister i Frankrike stjålet",
+      "url": "https://www.nrk.no/nyheter/personopplysningene-til-35.000-journalister-i-frankrike-stjalet-1.18098129",
+      "summary": "Personopplysningene til rundt 35.000 registrerte journalister i Frankrike er stjålet i et dataangrep, opplyser organet som utsteder pressekort (CCIJP), ifølge NTB. Angrepet ble oppdaget mandag og omfatter blant annet navn, bilder, fødselsdato, adresse og konta",
+      "date_label": "22.12.2026",
+      "timestamp": 1797978604
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797978600
+    },
     {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Trump announces deal to sell Red Cross building to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "date_label": "22.12.2026",
-      "timestamp": 1797963032
+      "timestamp": 1797977823
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Share Energy set to increase electricity prices by 21%",
+      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797975456
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797975123
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797973701
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kyiv under angrep",
+      "url": "https://www.nrk.no/nyheter/kyiv-under-angrep-1.18098107",
+      "summary": "Det har vært flere eksplosjoner i den ukrainske hovedstaden etter et russisk angrep med ballistiske missiler, opplyser byens ordfører Vitalij Klitsjko, Ifølge Klitsjko er infrastruktur på østsiden av Dnipro-elva rammet.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797973542
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797970414
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797969843
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Krister overtar stafettpinnen etter Christina",
+      "url": "https://www.jarlsbergavis.no/krister-overtar-stafettpinnen-etter-christina/s/80-26-21978",
+      "summary": "Etter snart fire år som Venstres representant i kommunestyret gir Christina Leverkus stafettpinnen videre. Krister Lundbo topper lista når Holmestrand Venstre går til valg i 2027.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797969600
     },
     {
       "source": "BBC World",
@@ -123,16 +223,6 @@
       "timestamp": 1797953411
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797952707
-    },
-    {
       "source": "BBC Business",
       "category": "okonomi",
       "topic": "okonomi",
@@ -161,16 +251,6 @@
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "date_label": "22.12.2026",
       "timestamp": 1797950308
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797948468
     },
     {
       "source": "NRK Siste",
@@ -3921,86 +4001,6 @@
       "summary": "Dødstallet har steget til fire etter at en israelsk artillerigranat ved en feil traff en FN-post på Golan-høydene i grenseområdet mot Syria onsdag. De to som først ble bekreftet drept, var FN-soldater fra Nepal. Det israelske forsvaret (IDF) beklager det utils",
       "date_label": "16.12.2026",
       "timestamp": 1797451358
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Foreldrene har god kontroll – men vet lite om ungdommenes digitale liv",
-      "url": "https://www.jarlsbergavis.no/foreldrene-har-god-kontroll-men-vet-lite-om-ungdommenes-digitale-liv/s/80-26-20938",
-      "summary": "Foreldre vet hvor ungdommene er og hvem de er sammen med, men har langt mindre oversikt over hva de gjør på skjerm og hvilke utfordringer de sliter med.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797451200
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797449176
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797444629
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Basketklubben samlet inn penger til Kirkens Bymisjon: – Små bidrag kan bli til noe som betyr noe stort for andre",
-      "url": "https://www.jarlsbergavis.no/basketklubben-samlet-inn-penger-til-kirkens-bymisjon-sma-bidrag-kan-bli-til-noe-som-betyr-noe-stort-for-andre/s/80-26-20469",
-      "summary": "Gjennom høsten har Holmestrand Basketballklubb gjennomført loddsalg hvor 40 prosent av inntektene skulle gå direkte til Fritidshuset i Holmestrand, som drives av Kirkens Bymisjon.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797444000
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797443166
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797443134
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Nå har de trua: – Den aller beste medisin",
-      "url": "https://www.jarlsbergavis.no/na-har-de-trua-den-aller-beste-medisin/s/80-26-20935",
-      "summary": "Politikerne så bort fra rådet om å ta ut varmtvannsbasseng fra helsehusplanene. Dermed må det kuttes kostnader andre steder i prosjektet.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797441000
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Her kunne Alf Johan straks slå med klubba - kommunen overtar damanleggene",
-      "url": "https://www.sandeavis.no/her-kunne-alf-johan-straks-sla-med-klubba-kommunen-overtar-damanleggene/s/80-72-10389",
-      "summary": "Politikerne var tause da saken om overtakelse av dammer i Selvikvassdraget ble behandlet.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797440400
     }
   ]
 }
