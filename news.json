@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-21T23:39:05Z",
+  "updated": "2026-12-22T04:21:40Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flyalarm i Nord-Israel",
+      "url": "https://www.nrk.no/nyheter/flyalarm-i-nord-israel-1.18098008",
+      "summary": "Det er meldt om flyalarm i området rundt Arab al-Aramshe i det nordlige Israel, opplyser det israelske militæret, ifølge Reuters. Det er foreløpig ikke kjent hva som utløste varslene, eller om det er meldt om skader.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797912606
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797910565
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Journalist døde i fengsel i Aserbajdsjan",
+      "url": "https://www.nrk.no/nyheter/journalist-dode-i-fengsel-i-aserbajdsjan-1.18098007",
+      "summary": "En journalist som har sittet fengslet to år i Aserbajdsjan, har dødd av hjerteinfarkt. Natig Javadli (55) døde i et fengsel i hovedstaden Baku, opplyser advokaten hans til medier i landet. Dødsfallet bekreftes av justisdepartementet i Aserbajdsjan. Departement",
+      "date_label": "22.12.2026",
+      "timestamp": 1797910281
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797908157
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "– Ribba kan være aldri så god, men det er svoren som får hovedrollen og kokken som får høy puls",
+      "url": "https://www.sandeavis.no/ribba-kan-vare-aldri-sa-god-men-det-er-svoren-som-far-hovedrollen-og-kokken-som-far-hoy-puls/s/80-72-5616",
+      "summary": "Sande Avis har spurt et utvalg sandesokninger om deres juletradisjoner. I dag er det fotterapeut Anine Andreassen Høydahl som svarer.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797904800
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kilder: Militsleder drept i droneangrep i Irak",
+      "url": "https://www.nrk.no/nyheter/kilder_-militsleder-drept-i-droneangrep-i-irak-1.18098006",
+      "summary": "En leder i den proiranske militsgruppen Kataeb Hizbollah er ifølge lokale kilder blant fire drepte i et angrep mot en bil i Irak, ifølge nyhetsbyrået AFP. Angrepet skjedde mandag på en hovedvei i provinsen Dhi Qar. Lokale medier melder at det kan ha vært et am",
+      "date_label": "22.12.2026",
+      "timestamp": 1797903513
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "date_label": "22.12.2026",
+      "timestamp": 1797903315
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Houthiene sier at flere er drept i luftangrep mot sykehus i Jemen",
+      "url": "https://www.nrk.no/nyheter/houthiene-sier-at-flere-er-drept-i-luftangrep-mot-sykehus-i-jemen-1.18098005",
+      "summary": "Syv personer er drept i et luftangrep som rammet et sykehus i Hodeida-provinsen i Jemen, ifølge Houthi-militsen. Ifølge houthiene ble i tillegg ni andre såret i angrepet, som rammet sykehuset Bagel. Det houthi-kontrollerte helsedepartementets talsperson Anees ",
+      "date_label": "22.12.2026",
+      "timestamp": 1797898603
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "date_label": "22.12.2026",
+      "timestamp": 1797897673
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -31,16 +121,6 @@
       "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
       "date_label": "22.12.2026",
       "timestamp": 1797894167
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797893544
     },
     {
       "source": "BBC World",
@@ -88,19 +168,9 @@
       "topic": "teknologi",
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "date_label": "21.12.2026",
       "timestamp": 1797885983
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797880323
     },
     {
       "source": "BBC World",
@@ -2723,9 +2793,9 @@
       "timestamp": 1797516229
     },
     {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
@@ -3931,76 +4001,6 @@
       "summary": "Kina og USA er enige om å samarbeide om databrikker, melder det statlige kinesiske nyhetsbyrået Xinhua etter et møte mellom landenes presidenter. Kinas president Xi Jinping sa i møtet med USAs president Donald Trump at de to landene bør respektere hverandres k",
       "date_label": "16.12.2026",
       "timestamp": 1797396465
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Må hjem til et Ukraina i krig: – Du har vår fulle støtte, Diana!",
-      "url": "https://www.jarlsbergavis.no/ma-hjem-til-et-ukraina-i-krig-du-har-var-fulle-stotte-diana/s/80-26-20406",
-      "summary": "– Dette er så umenneskelig at det ikke kan beskrives, sier Monica Eneroth i Holmestrand Sanitetsforening.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797395400
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Cuba benåder over 700 fanger til jul",
-      "url": "https://www.nrk.no/nyheter/cuba-benader-over-700-fanger-til-jul-1.18097088",
-      "summary": "Cubanske myndigheter kunngjorde tirsdag at 709 fanger skal benådes i forbindelse med julen. Det er tredje runde med løslatelser i år. Det er uklart om det er politiske fanger blant dem som skal benådes. I utvelgelsen av fangene som skal settes fri er det blant",
-      "date_label": "16.12.2026",
-      "timestamp": 1797393549
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Minst 18 døde i gruveulykke i India",
-      "url": "https://www.nrk.no/nyheter/minst-18-dode-i-gruveulykke-i-india-1.18097092",
-      "summary": "Dødstallet etter eksplosjonen i en kullgruve øst i India har onsdag steget til 18, opplyser myndighetene ifølge Reuters. Minst 50 gruvearbeidere ble sperret inne under bakken da eksplosjonen inntraff i byen Asansol søndag",
-      "date_label": "16.12.2026",
-      "timestamp": 1797391940
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Rekordlave utslipp fra branner i år",
-      "url": "https://www.nrk.no/nyheter/rekordlave-utslipp-fra-branner-i-ar-1.18097091",
-      "summary": "Til tross for flere dramatiske branner verden over i år er karbonutslippene fra branner de laveste siden målingene startet i 2003. Fram til 12. desember hadde årets branner ført til utslipp av 1,32 milliarder tonn karbon, ifølge atmosfæretjenesten i EUs jordob",
-      "date_label": "16.12.2026",
-      "timestamp": 1797390955
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797390046
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-      "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797388949
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Erfarer flere viltpåkjørsler på enkelte strekninger – her ønsker Marit seg fareskilt",
-      "url": "https://www.sandeavis.no/erfarer-flere-viltpakjorsler-pa-enkelte-strekninger-her-onsker-marit-seg-fareskilt/s/80-72-10449",
-      "summary": "Mens hun bekymret seg for rådyrene, mistet et av dem livet.",
-      "date_label": "16.12.2026",
-      "timestamp": 1797386400
     }
   ]
 }
