@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-23T17:37:39Z",
+  "updated": "2026-12-23T22:16:57Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "date_label": "23.12.2026",
+      "timestamp": 1798062513
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
+      "url": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
+      "summary": "Et barn er alvorlig skadet etter en trafikkulykke i Hallingdal like etter klokken 20. Barnet satt på akebrett da det ble påkjørt av en bil og fraktet til legevakten. Operasjonsleder Ståle Fuglaas sier til NRK at ulykken skjedde i et boligområde ved en trafikke",
+      "date_label": "23.12.2026",
+      "timestamp": 1798060311
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Coop rammet av dataangrep",
+      "url": "https://www.nrk.no/nyheter/coop-rammet-av-dataangrep-1.18098226",
+      "summary": "Coop har i kveld informert kundene sine om at opplysningene deres kan ha havnet i hendene på hackere. Et innbrudd hos underleverandøren Yotpo har gitt hackerne tilgang til kundesystemene. Navn, epost-adresser, ordrenummer og kjøpsinformasjon skal være lekket. ",
+      "date_label": "23.12.2026",
+      "timestamp": 1798058348
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Mehl sier hun har behov for betenkningstid",
+      "url": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
+      "summary": "Emilie Enger Mehl har landet i Norge og ble møtt av pressen med spørsmål om hun er kandidat til å ta over som leder i Senterpartiet etter Trygve Slagsvold Vedum. Mehl har sagt at hun stiller seg til disposisjon for valgkomiteen, men har ikke lansert sitt kandi",
+      "date_label": "23.12.2026",
+      "timestamp": 1798057940
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Catherine Pollard er godkjent som FNs midlertidige generalsekretær",
+      "url": "https://www.nrk.no/nyheter/catherine-pollard-er-godkjent-som-fns-midlertidige-generalsekretaer-1.18098221",
+      "summary": "Catherine Pollard er godkjent som FNs midlertidige generalsekretær av FNs generalforsamling. Planen er at Pollard skal være midlertidig FN-leder fra årsskiftet og ut februar inntil en permanent etterfølger er på plass.",
+      "date_label": "23.12.2026",
+      "timestamp": 1798057540
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Fly måtte avbryte takeoff på Oslo lufthavn",
+      "url": "https://www.nrk.no/nyheter/fly-matte-avbryte-takeoff-pa-oslo-lufthavn-1.18098216",
+      "summary": "Et fly med over 180 passasjerer har avbrutt take off og foretatt en kraftig oppbremsing, melder politiet. Det er satt full beredskap. Nødetatene er fremme ved flyet. Flyet blir ført videre for evakuering på egnet sted.",
+      "date_label": "23.12.2026",
+      "timestamp": 1798055045
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "date_label": "23.12.2026",
+      "timestamp": 1798051395
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Serbia: Dejan Šoškić får oppdrag om å danne regjering",
+      "url": "https://www.nrk.no/nyheter/serbia_-dejan-_o_ki_-far-oppdrag-om-a-danne-regjering-1.18098215",
+      "summary": "Serbias parlamentspresident gir Dejan Šoškić i oppdrag å danne regjering. Šoškić som er økonomiprofessor og tidligere sentralbanksjef i Serbia, ble onsdag valgt som statsministerkandidat av Studentlisten.",
+      "date_label": "23.12.2026",
+      "timestamp": 1798051147
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Prinsesse Märtha Louise kommer ikke i julegudstjeneste",
+      "url": "https://www.nrk.no/nyheter/prinsesse-martha-louise-kommer-ikke-i-julegudstjeneste-1.18098213",
+      "summary": "Märtha Louise og Durek Verrett skal ikke delta i julegudstjenesten i Asker kirke på julaften sammen med familien, opplyser prinsessens manager. – Durek Verrett er fortsatt innlagt på sykehus etter et langt sykehusopphold, og prinsesse Märtha Louise vil tilbrin",
+      "date_label": "23.12.2026",
+      "timestamp": 1798049276
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Hevder Russland traff Røde kors-bygning i Kyiv",
+      "url": "https://www.nrk.no/nyheter/hevder-russland-traff-rode-kors-bygning-i-kyiv-1.18098212",
+      "summary": "Ukrainas utenriksminister Andrij Sybiha sier Russland har angrepet kontorene til Den internasjonale Røde Kors-komiteen (ICRC) i Kyiv. Ifølge en AFP-journalist står bygningen i flammer, men det er foreløpig ikke kommet melødinger om skadde. ICRC sier i en uttal",
+      "date_label": "23.12.2026",
+      "timestamp": 1798048073
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "USA: Dommer stanser deportering av somaliere",
+      "url": "https://www.nrk.no/nyheter/usa_-dommer-stanser-deportering-av-somaliere-1.18098210",
+      "summary": "En amerikansk domstol har midlertidig stanset Trump-administrasjonens forsøk på å massedeportere somaliske flyktninger fra USA.",
+      "date_label": "23.12.2026",
+      "timestamp": 1798047443
+    },
     {
       "source": "BBC Business",
       "category": "okonomi",
@@ -126,7 +236,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
       "date_label": "23.12.2026",
@@ -151,16 +261,6 @@
       "summary": "Dronning Mette Marit deltar likevel ikke under julegudstjenesten i Asker kirke julaften. I dronningens kalender stod det inntil nylig oppført at hun skulle delta på gudstjenesten sammen med resten av kongefamilien. Slottet vil ikke kommentere saken overfor NRK",
       "date_label": "23.12.2026",
       "timestamp": 1798033989
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "date_label": "23.12.2026",
-      "timestamp": 1798033046
     },
     {
       "source": "NRK Siste",
@@ -2923,9 +3023,9 @@
       "timestamp": 1797613200
     },
     {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -3901,106 +4001,6 @@
       "summary": "Styringsrenten i eurosonen økes med et kvart prosentpoeng til 2,75 prosent.",
       "date_label": "17.12.2026",
       "timestamp": 1797513364
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "England's esports team crowned champions of Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797512717
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Elevene dypt skuffet etter skolenedleggelse: – Du føler deg gitt opp",
-      "url": "https://www.jarlsbergavis.no/elevene-dypt-skuffet-etter-skolenedleggelse-du-foler-deg-gitt-opp/s/80-26-21034",
-      "summary": "– Politikerne kommer fortsatt med poenger som bare styrker deres eget kaos. De ser ikke ned i problemet og hva saken egentlig handler om, mener elevrådsleder Malin Helene Fjeld.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797512362
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797512151
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Spesialenheten henlegger fire saker etter påstander om at politiet ikke grep inn overfor Høiby",
-      "url": "https://www.nrk.no/nyheter/spesialenheten-henlegger-fire-saker-etter-pastander-om-at-politiet-ikke-grep-inn-overfor-hoiby-1.18097400",
-      "summary": "Spesialenheten har vurdert flere påstander fra vitneavhør i forbindelse med rettssaken mot Marius Borg Høiby om at politiet skal ha unnlatt å gripe inn overfor påståtte lovbrudd. Alle de fire sakene gjaldt mulige straffbare forhold begått av ansatte i politiet",
-      "date_label": "17.12.2026",
-      "timestamp": 1797509840
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797509584
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "FHI: Influensatoppen kan være nådd",
-      "url": "https://www.nrk.no/nyheter/fhi_-influensatoppen-kan-vaere-nadd-1.18097358",
-      "summary": "Etter økning de siste ukene er det tegn til utflating for både influensa og covid-19 den siste uken, melder FHI.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797509071
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797508946
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797506414
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "EU-sanksjoner mot Russland i tre år",
-      "url": "https://www.nrk.no/nyheter/eu-sanksjoner-mot-russland-i-tre-ar-1.18097374",
-      "summary": "EU har vedtatt en 22. sanksjonspakke mot Russland med bakgrunn i Ukraina-krigen. EU forlenger for første gang sanksjonene i tre år. – Nye sanksjoner vil være rettet mot energi, skyggeflåteøkosystemet, militærindustrien, banker og kryptovalutaplattformer, sier ",
-      "date_label": "17.12.2026",
-      "timestamp": 1797505421
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "TikTok ilagt milliardbot av EU",
-      "url": "https://www.nrk.no/nyheter/tiktok-ilagt-milliardbot-av-eu-1.18097376",
-      "summary": "EU-kommisjonen ilegger TikTok en bot på 1,91 milliarder euro, om lag 20 milliarder kroner, for brudd på forordningen om digitale tjenester (Digital Services Act – DSA). TikTok får boten fordi EU mener selskapet ikke har tatt hensyn til de skadelige virkningene",
-      "date_label": "17.12.2026",
-      "timestamp": 1797505260
     }
   ]
 }
