@@ -1,16 +1,46 @@
 {
-  "updated": "2026-12-24T16:47:46Z",
+  "updated": "2026-12-24T21:39:28Z",
   "source_count": 11,
   "items": [
     {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "date_label": "24.12.2026",
-      "timestamp": 1798130454
+      "timestamp": 1798147353
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798145762
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798145683
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Knivstikking på Oslo S",
+      "url": "https://www.nrk.no/nyheter/knivstikking-pa-oslo-s-1.18098300",
+      "summary": "Politiet rykte julaftan ut til Oslo S etter melding om at ein person hadde blitt stukken med kniv. – Vi har undersøkt den fornærma, og berre funne lettare skadar, skriv politiet i loggen. Dei søker no etter ein eller fleire gjerningspersonar. Den skadde mannen",
+      "date_label": "24.12.2026",
+      "timestamp": 1798141428
     },
     {
       "source": "BBC World",
@@ -20,7 +50,97 @@
       "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
       "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
       "date_label": "24.12.2026",
-      "timestamp": 1798127715
+      "timestamp": 1798140636
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798139787
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Vil ikke legge ned veto",
+      "url": "https://www.nrk.no/nyheter/vil-ikke-legge-ned-veto-1.18098299",
+      "summary": "USAs president Donald Trump sier han ikke vil forsøke å stanse eksportrestriksjonene på avanserte databrikker som Kongressen har vedtatt. Til TV-stasjonen NBC News sier presidenten at han vil signere Kongressens lovvedtak. – Jeg mener det er et lovvedtak som v",
+      "date_label": "24.12.2026",
+      "timestamp": 1798137063
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798135732
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798133586
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flere drept i eksplosjon",
+      "url": "https://www.nrk.no/nyheter/flere-drept-i-eksplosjon-1.18098298",
+      "summary": "Tre mennesker ble drept i en eksplosjon i en bil i Syrias hovedstad Damaskus torsdag, ifølge det statlige nyhetsbyrået i landet. I tillegg ble sju personer såret, skriver nyhetsbyrået Sana. En syrisk sikkerhetskilde sier til nyhetsbyrået AFP at det var en bomb",
+      "date_label": "24.12.2026",
+      "timestamp": 1798133239
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "date_label": "24.12.2026",
+      "timestamp": 1798132475
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798131488
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Stoppa «julenisse» på E6",
+      "url": "https://www.nrk.no/nyheter/stoppa-__julenisse_-pa-e6-1.18098296",
+      "summary": "Klokka 17.10 julaftan fekk politiet fleire meldingar om ein mann som køyrde med elektrisk rullestol på E6 i Trøndelag. – Ein patrulje stoppar etter kort tid ein mann i 40-åra på ein elektrisk rullestol. Mannen var iført nisselue, skriv politiet. Dei meiner at ",
+      "date_label": "24.12.2026",
+      "timestamp": 1798131046
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798130454
     },
     {
       "source": "BBC Business",
@@ -101,16 +221,6 @@
       "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
       "date_label": "24.12.2026",
       "timestamp": 1798119268
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798118820
     },
     {
       "source": "BBC World",
@@ -3891,116 +4001,6 @@
       "summary": "En mann er alvorlig skadet etter en arbeidsulykke i et lagerlokale i Vestby, opplyser politiet fredag morgen. – Mannen skal ha blitt frigjort etter å ha kommet i klem, og det kan være snakk om at han har fått en stor kran over seg, opplyser operasjonsleder Gis",
       "date_label": "18.12.2026",
       "timestamp": 1797569348
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Fylkeskommunen har ingen planer om trafikksikkerhetstiltak på Hvitstein – videre oppfølging i 2027",
-      "url": "https://www.jarlsbergavis.no/fylkeskommunen-har-ingen-planer-om-trafikksikkerhetstiltak-pa-hvitstein-videre-oppfolging-i-2027/s/80-26-21040",
-      "summary": "Heidi Skreen (MDG) tok trafikksikkerheten på Hvitstein opp i kommunestyret. Fylkeskommunen har ingen planer om å gjennomføre tiltak, men kommunen varsler videre oppfølging i 2027.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797568200
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Minst 19 mistet livet i jordskred i Peru",
-      "url": "https://www.nrk.no/nyheter/minst-19-mistet-livet-i-jordskred-i-peru-1.18097554",
-      "summary": "Minst 19 personer, blant dem åtte mindreårige, omkom i et jordskred i Andes-regionen i Peru onsdag, opplyser myndighetene i landet. I tillegg er 12 personer skadet, mens fire fortsatt er savnet, ifølge regionale myndigheter. Skredet gikk etter kraftig regn i d",
-      "date_label": "18.12.2026",
-      "timestamp": 1797567742
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Styringsrenten i Japan hevet til det høyeste nivået på 31 år",
-      "url": "https://www.nrk.no/nyheter/styringsrenten-i-japan-hevet-til-det-hoyeste-nivaet-pa-31-ar-1.18097549",
-      "summary": "Japans sentralbank hevet fredag som ventet styringsrenten fra 1,25 til rundt 1,5 prosent. Renten har ikke vært høyere på 31 år, ifølge NTB. Sentralbanken viser blant annet til sterk etterspørsel som følge av investeringer i kunstig intelligens og myndighetenes",
-      "date_label": "18.12.2026",
-      "timestamp": 1797567402
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "USA angrep båt i det karibiske hav",
-      "url": "https://www.nrk.no/nyheter/usa-angrep-bat-i-det-karibiske-hav-1.18097552",
-      "summary": "Det amerikanske forsvaret har gjennomført et dødelig angrep mot en hurtigbåt i Det karibiske hav, og har drept tre personer som de omtaler som «narkoterrorister». Ifølge den amerikanske militære sørkommandoen, Southcom, viste etterretning at fartøyet var aktiv",
-      "date_label": "18.12.2026",
-      "timestamp": 1797564678
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Fire tankskip gikk på sjøminer i Hormuzstredet",
-      "url": "https://www.nrk.no/nyheter/fire-tankskip-gikk-pa-sjominer-i-hormuzstredet-1.18097551",
-      "summary": "Fire oljetankskip traff sjøminer og tok fyr i Hormuzstredet torsdag. Det melder den iranske Revolusjonsgarden via det statlige nyhetsbyrået Irna. Ifølge Revolusjonsgarden forsøkte skipene å seile gjennom ruter som ikke var godkjent av Iran, skriver NTB. Siden ",
-      "date_label": "18.12.2026",
-      "timestamp": 1797564074
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Støre utelukker Rødt og MDG i regjering fram til neste valg",
-      "url": "https://www.nrk.no/nyheter/store-utelukker-rodt-og-mdg-i-regjering-fram-til-neste-valg-1.18097550",
-      "summary": "Det er helt uaktuelt å gå i regjering med MDG og Rødt nå, sier statsminister Jonas Gahr Støre. Hva som eventuelt skjer etter stortingsvalget i 2029, vil han ikke svare på. – Det går jeg ikke inn i nå. Jeg mener at det, både i 2021 og i 2025, var riktig konklus",
-      "date_label": "18.12.2026",
-      "timestamp": 1797562288
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797561537
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797560008
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Novo Nordisk får grønt lys i USA for nytt slankemiddel",
-      "url": "https://www.nrk.no/nyheter/novo-nordisk-far-gront-lys-i-usa-for-nytt-slankemiddel-1.18097548",
-      "summary": "Novo Nordisk har fått godkjenning fra det amerikanske legemiddeltilsynet FDA til å markedsføre legemiddelet Cagrisema. Det skriver det danske legemiddelselskapet i en børsmelding torsdag, ifølge Ritzau. Legemiddelet, som er en kombinasjon av semaglutid og cagr",
-      "date_label": "18.12.2026",
-      "timestamp": 1797559443
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797559330
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Alle partiene er krystallklare – dette ønsker de ikke til Sande",
-      "url": "https://www.sandeavis.no/alle-partiene-er-krystallklare-dette-onsker-de-ikke-til-sande/s/80-72-10678",
-      "summary": "INP fremmet forslag som fikk stor motbør.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797559200
     }
   ]
 }
