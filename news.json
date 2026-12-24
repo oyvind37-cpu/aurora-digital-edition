@@ -1,7 +1,227 @@
 {
-  "updated": "2026-12-24T09:29:28Z",
+  "updated": "2026-12-24T16:47:46Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798130454
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why talk of US military action against Cuba is growing",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798127715
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Council seeks to reassure people over bank details request",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798127069
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798126272
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798126086
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Hus nedbrent i Telemark",
+      "url": "https://www.nrk.no/nyheter/hus-nedbrent-i-telemark-1.18098290",
+      "summary": "En enebolig i Hjartdal kommune i Telemark er nedbrent. Beboeren kom fra det uten alvorlige fysiske skader. Nødetatene ble varslet om en overtent enebolig i 15.30-tiden julaften. Klokken 16.15 var huset nedbrent. – Huset er brent ned, og brannvesenet jobber med",
+      "date_label": "24.12.2026",
+      "timestamp": 1798123869
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798122311
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798122168
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Lokale artister fylte lokalet til randen",
+      "url": "https://www.jarlsbergavis.no/lokale-artister-fylte-lokalet-til-randen/s/80-26-21921",
+      "summary": "",
+      "date_label": "24.12.2026",
+      "timestamp": 1798120800
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Giant airship company goes into administration",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798119268
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798118820
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798118547
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798117674
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798116732
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798116362
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798115723
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798114975
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Legevakta forbereder seg på hektisk juletid",
+      "url": "https://www.jarlsbergavis.no/legevakta-forbereder-seg-pa-hektisk-juletid/s/80-26-22348",
+      "summary": "– Jula er høysesong for forkjølelse og luftveisinfeksjoner. I tillegg er både influensa- og covidvirus i omløp i landet vårt nå, og trenden er stigende, forteller overlege Per-Kristian Jensen. Han og kollegene ved Tønsbergregionen legevakt forbereder seg på ei",
+      "date_label": "24.12.2026",
+      "timestamp": 1798113600
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798111745
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Minst 27 drept i selvmordsangrep i Pakistan",
+      "url": "https://www.nrk.no/nyheter/minst-27-drept-i-selvmordsangrep-i-pakistan-1.18098281",
+      "summary": "Minst 27 personer er drept og 37 personer er skadet etter et selvmordsangrep i en begravelse i provinsen Khyber Pakhtunkhwa i Pakistan. Det opplyser en talsperson for de regionale myndighetene i området til journalister, ifølge nyhetsbyrået AFP. Det er ikke kj",
+      "date_label": "24.12.2026",
+      "timestamp": 1798110928
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Slovenia deltar ikke i neste års Eurovision",
+      "url": "https://www.nrk.no/nyheter/slovenia-deltar-ikke-i-neste-ars-eurovision-1.18098280",
+      "summary": "Slovenia kommer ikke til å delta i Eurovision i 2027. Grunnen til at landet uteblir er økonomi, ifølge den slovenske kringkasteren RVT Slovenia. I 2026 boikottet Slovenia og flere andre land Eurovision på grunn av Israels deltakelse. Onsdag ble det kjent at Sp",
+      "date_label": "24.12.2026",
+      "timestamp": 1798109940
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798106464
+    },
     {
       "source": "Jarlsberg Avis",
       "category": "holmestrand",
@@ -103,16 +323,6 @@
       "timestamp": 1798088052
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798087847
-    },
-    {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
@@ -146,21 +356,21 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798083498
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
       "date_label": "24.12.2026",
       "timestamp": 1798082417
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Watch: Santa's many faces and festivities around the world",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+      "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798081077
     },
     {
       "source": "NRK Siste",
@@ -236,31 +446,11 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798070042
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
       "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
       "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
       "date_label": "24.12.2026",
       "timestamp": 1798066852
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798066848
     },
     {
       "source": "BBC World",
@@ -793,9 +983,9 @@
       "timestamp": 1797995618
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
       "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
@@ -3811,196 +4001,6 @@
       "summary": "INP fremmet forslag som fikk stor motbør.",
       "date_label": "18.12.2026",
       "timestamp": 1797559200
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Robert mener stedets funksjon opphører ved utbygging",
-      "url": "https://www.sandeavis.no/robert-mener-stedets-funksjon-opphorer-ved-utbygging/s/80-72-10278",
-      "summary": "– Holmestrand kommune er tydelige imot Viken Skog sitt forslag til lokalisering av tømmerterminal på Langdokk.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797558600
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797557409
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797554567
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Zelenskyj takker europeiske ledere etter G20-møtet",
-      "url": "https://www.nrk.no/nyheter/zelenskyj-takker-europeiske-ledere-etter-g20-motet-1.18097545",
-      "summary": "Ukrainas president Volodymyr Zelenskyj takket torsdag europeiske ledere for støtten som Ukraina fikk under ukens G20-toppmøte. – Støtten var veldig sterk under G20-møtet i Miami, og jeg ønsker å takke på vegne av hele Ukraina, sier Zelenskyj til ukrainsk TV. V",
-      "date_label": "18.12.2026",
-      "timestamp": 1797554495
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797554088
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797553077
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "date_label": "18.12.2026",
-      "timestamp": 1797552170
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797552115
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "date_label": "18.12.2026",
-      "timestamp": 1797549753
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Medlemmer av Cubas regjering vil ut: – Har bedt USA om hjelp",
-      "url": "https://www.nrk.no/nyheter/medlemmer-av-cubas-regjering-vil-ut_-_-har-bedt-usa-om-hjelp-1.18097516",
-      "summary": "Flere medlemmer av Cubas regjering har henvendt seg til USA for å få hjelp til å forlate landet. Det opplyser en amerikansk tjenesteperson til AFP. – Medlemmer av regimet har henvendt seg til oss for å få hjelp til å komme seg trygt ut, sier tjenestepersonen, ",
-      "date_label": "17.12.2026",
-      "timestamp": 1797548019
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Watch: Why is the US population growing at its lowest rate in history?",
-      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797547264
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797545582
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Brannalarm utløst på Klokkerjordet: – Trolig påtent",
-      "url": "https://www.sandeavis.no/brannalarm-utlost-pa-klokkerjordet-trolig-patent/s/80-72-10990",
-      "summary": "",
-      "date_label": "17.12.2026",
-      "timestamp": 1797544229
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Brannalarm utløst på Klokkerjordet: – Trolig påtent",
-      "url": "https://www.jarlsbergavis.no/brannalarm-utlost-pa-klokkerjordet-trolig-patent/s/80-72-10990",
-      "summary": "",
-      "date_label": "17.12.2026",
-      "timestamp": 1797544229
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Mulig gasslekkasje på restaurant i Bergen",
-      "url": "https://www.nrk.no/nyheter/mulig-gasslekkasje-pa-restaurant-i-bergen-1.18097511",
-      "summary": "Nødetatene rykket sent fredag kveld ut tetter melding om en mulig lekkasje av gass på en restaurant i Bergen sentrum. – Det er målt et lavt utslag av karbonmonoksid (CO) i en liten del av bygningen, opplyser operasjonsleder Knut Dahl-Michelsen i politiet. Fem ",
-      "date_label": "17.12.2026",
-      "timestamp": 1797544001
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797540667
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797540432
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "400.000 nordmenn har allerede endret skattekortet",
-      "url": "https://www.nrk.no/nyheter/400.000-nordmenn-har-allerede-endret-skattekortet-1.18097506",
-      "summary": "På to dager har 1,2 millioner nordmenn sjekket skattekortet og 400.000 av disse har allerede sendt inn endringer. Det melder Nettavisen. Divisjonsdirektør Odd Woxholt oppfordrer flere til å gjøre det samme. Feil opplysninger kan føre til dyr skattesmell. – Du ",
-      "date_label": "17.12.2026",
-      "timestamp": 1797539731
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Full kirke under skolegudstjenester i Hof",
-      "url": "https://www.jarlsbergavis.no/full-kirke-under-skolegudstjenester-i-hof/s/80-26-20878",
-      "summary": "– Det ville vært et stort tap både kirkelig og kulturelt hvis skolegudstjenesten skulle bli borte, sier sokneprest Knut Skjeldal.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797537600
     }
   ]
 }
