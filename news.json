@@ -1,16 +1,126 @@
 {
-  "updated": "2026-12-23T22:16:57Z",
+  "updated": "2026-12-24T02:44:35Z",
   "source_count": 11,
   "items": [
     {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Houthiene sier de har angrepet raffineri i Saudi-Arabia",
+      "url": "https://www.nrk.no/nyheter/houthiene-sier-de-har-angrepet-raffineri-i-saudi-arabia-1.18098234",
+      "summary": "Meldingene fra Houthi-militsen kom natt til julaften. Ved 03-tiden norsk tid hadde saudiarabiske myndigheter så langt ikke kommentert uttalelsen fra houthiene. Men litt tidligere på natten kunngjorde den saudi-ledede koalisjonen, som kjemper mot Houthi-bevegel",
+      "date_label": "24.12.2026",
+      "timestamp": 1798078210
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Tom Håkon håper på «driving home for christmas» – men været avgjør julefeiringen",
+      "url": "https://www.sandeavis.no/tom-hakon-haper-pa-driving-home-for-christmas-men-varet-avgjor-julefeiringen/s/80-72-5475",
+      "summary": "Sande Avis har spurt et utvalg sandesokninger om deres juletradisjoner. I dag er det Tom Håkon Berger som svarer.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798077600
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798076772
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kina kritiserer amerikansk handelspolitikk",
+      "url": "https://www.nrk.no/nyheter/kina-kritiserer-amerikansk-handelspolitikk-1.18098236",
+      "summary": "I ein ny rapport laga av Kina, peikar dei på at USA har brote forpliktingar til verdas handelsorganisasjon (WTO). Kina seier torsdag at USA har misbrukt handelstiltak og eksportkontrollar, ifølgje nyheitsbyrået Reuters, som har lese rapporten. Den kinesiske ha",
+      "date_label": "24.12.2026",
+      "timestamp": 1798075829
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "En er død og 26 andre reddet fra oversvømt gullgruve i Bolivia",
+      "url": "https://www.nrk.no/nyheter/en-er-dod-og-26-andre-reddet-fra-oversvomt-gullgruve-i-bolivia-1.18098235",
+      "summary": "Oversvømmelsen skjedde da kraftig regnvær førte til at en elv i nærheten gikk over sine bredder og fraktet gjørme og skrot inn i San Lorenzo-gruven, som ligger i Sorata, rundt 150 kilometer fra hovedstaden La Paz. Minst én gruvearbeider ble sendt til sykehus s",
+      "date_label": "24.12.2026",
+      "timestamp": 1798075277
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798072769
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Trump forventer at Russland og Ukraina overholder julevåpenhvilen",
+      "url": "https://www.nrk.no/nyheter/trump-forventer-at-russland-og-ukraina-overholder-julevapenhvilen-1.18098233",
+      "summary": "USAs president Donald Trump forventer at både Russland og Ukraina overholder våpenhvilen som trådte i kraft klokken 22.00 onsdag kveld. –Jeg forventer at begge sider overholder sine forpliktelser, og håper at vi kan bygge videre på dette med kommende våpenhvil",
+      "date_label": "24.12.2026",
+      "timestamp": 1798071398
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "USA og Kina forlenger toll",
+      "url": "https://www.nrk.no/nyheter/usa-og-kina-forlenger-toll-1.18098231",
+      "summary": "USA og Kina har blitt enige om å forlenge våpenhvilen i handelskrigen med seks måneder – frem til 10. juli 2027 – opplyser USAs finansminister Scott Bessent på X. Handelskrigen med Kina ble trappet opp i 2025 da USAs president Trump økte tollsatsene på importe",
+      "date_label": "24.12.2026",
+      "timestamp": 1798070704
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798070042
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "date_label": "24.12.2026",
+      "timestamp": 1798066852
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "date_label": "24.12.2026",
+      "timestamp": 1798066848
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
       "date_label": "23.12.2026",
-      "timestamp": 1798062513
+      "timestamp": 1798066483
     },
     {
       "source": "NRK Siste",
@@ -51,6 +161,16 @@
       "summary": "Catherine Pollard er godkjent som FNs midlertidige generalsekretær av FNs generalforsamling. Planen er at Pollard skal være midlertidig FN-leder fra årsskiftet og ut februar inntil en permanent etterfølger er på plass.",
       "date_label": "23.12.2026",
       "timestamp": 1798057540
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "date_label": "23.12.2026",
+      "timestamp": 1798055703
     },
     {
       "source": "NRK Siste",
@@ -3881,126 +4001,6 @@
       "summary": "Aktor ber om at forfatteren dømmes til to års fengsel, der ett år er betinget. Mannen er tiltalt for å ha gjennomført et samleie med sin ekskjæreste til tross for at hun gjorde motstand. Voldtekten skjedde ifølge tiltalen for flere år siden. Kvinnen skal ha ro",
       "date_label": "17.12.2026",
       "timestamp": 1797521247
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Flere avskiltet og bøtelagt",
-      "url": "https://www.jarlsbergavis.no/flere-avskiltet-og-botelagt-veivesenet-advarer-mot-hoy-fart-og-darlig-lysbruk/s/80-26-21274",
-      "summary": "Veivesenet advarer mot høy fart og dårlig lysbruk.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797519889
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Flertall på Stortinget for å forby ekornjakt",
-      "url": "https://www.nrk.no/nyheter/flertall-pa-stortinget-for-a-forby-ekornjakt-1.18097454",
-      "summary": "Stortingets energi- og miljøkomité kom tirsdag med en tilråding om å forby jakt på ekorn. «Stortinget ber regjeringen i forbindelse med den ordinære revisjonen av forskrift om jakt- og fangsttider innen 1. april 2028 ha som siktemål at ekorn skal tas ut av lis",
-      "date_label": "17.12.2026",
-      "timestamp": 1797519613
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "date_label": "17.12.2026",
-      "timestamp": 1797519305
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797518540
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Staten anker dommen om Norsk vegansamfunn til Høyesterett",
-      "url": "https://www.nrk.no/nyheter/staten-anker-dommen-om-norsk-vegansamfunn-til-hoyesterett-1.18097452",
-      "summary": "I lagmanssretten fikk Norsk vegansamfunn med hold om å bli registrert som livssynssamfunn etter trossamfunnsloven. – Dette var ikke det resultatet vi ønsket. Vi har en annen oppfatning av hva et livssynssamfunn er, enn det som kommer frem av denne dommen. Det ",
-      "date_label": "17.12.2026",
-      "timestamp": 1797516744
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797516299
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Barnehagestreiken trappes opp etter nyttår",
-      "url": "https://www.nrk.no/nyheter/barnehagestreiken-trappes-opp-etter-nyttar-1.18097451",
-      "summary": "Fra mandag 4. januar går ytterligere 216 ansatte i 44 barnehager ut i streik. Fagforbundet, Utdanningsforbundet og Delta varsler nå opptrapping i konflikten med NHO Geneo og Fus. I opptrappingen rammes fem nye kommuner: Arendal, Asker, Moss, Halden og Ringsake",
-      "date_label": "17.12.2026",
-      "timestamp": 1797516229
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797516228
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797515549
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797514988
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Staff and customers relieved budget retailer Poundland saved",
-      "url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797514542
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Den europeiske sentralbanken hever renta",
-      "url": "https://www.nrk.no/nyheter/den-europeiske-sentralbanken-hever-renta-1.18097407",
-      "summary": "Styringsrenten i eurosonen økes med et kvart prosentpoeng til 2,75 prosent.",
-      "date_label": "17.12.2026",
-      "timestamp": 1797513364
     }
   ]
 }
