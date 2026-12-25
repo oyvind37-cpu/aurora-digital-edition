@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-25T08:53:19Z",
+  "updated": "2026-12-25T16:27:53Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Minst 19 omkom under matutdeling i Nigeria 1. juledag, ifølge politiet",
+      "url": "https://www.nrk.no/nyheter/minst-19-omkom-under-matutdeling-i-nigeria-1.-juledag_-ifolge-politiet-1.18098333",
+      "summary": "Minst 19 mennesker mistet livet i trengselen som oppsto da folkemengder samlet seg for å få utdelt mat i Calabar sør i Nigeria 1. juledag, ifølge politiet. Blant de omkomne var 15 kvinner, tre menn og et barn. Det opplyser politiet i Calabar, som er delstatsho",
+      "date_label": "25.12.2026",
+      "timestamp": 1798216016
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798215554
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Historisk flomrekord i Paraguay",
+      "url": "https://www.nrk.no/nyheter/historisk-flomrekord-i-paraguay-1.18098338",
+      "summary": "Río Paraguay nådde 1. juledag det høyeste nivået som noen gang er målt i Paraguays hovedstad Asuncion. Elven har mange steder gått over sine bredder og store deler av hovedstaden er rammet av oversvømmelser. Kraftig regn og flom utløst av værfenomenet El Niño ",
+      "date_label": "25.12.2026",
+      "timestamp": 1798215475
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798214940
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Lasse har startet gratis møteplass i Holmestrand: – Folk vet ikke hva de går glipp av",
+      "url": "https://www.jarlsbergavis.no/lasse-har-startet-gratis-moteplass-i-holmestrand-folk-vet-ikke-hva-de-gar-glipp-av/s/80-26-20538",
+      "summary": "Brettspill er for alle. Holmestrand Brettspillklubb arrangerer månedlige spillekvelder i byens bibliotek. Initiativet samler alt i fra barn til pensjonister.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798210800
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798210553
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "date_label": "25.12.2026",
+      "timestamp": 1798207280
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798203828
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Stubb: Flygande objekt var truleg russisk",
+      "url": "https://www.nrk.no/nyheter/stubb_-flygande-objekt-var-truleg-russisk-1.18098321",
+      "summary": "Det flygande objektet som blei skote ned i Finland lille julaftan, var truleg russisk, seier presidenten Alexander Stubb, ifølge den finske kringkastaren YLE. Så langt er det ingen grunn til å tru at dette var ei bevisst handling retta mot Finland, sa Stubb på",
+      "date_label": "25.12.2026",
+      "timestamp": 1798195846
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Hvor godt kjent er du i Holmestrand?",
+      "url": "https://www.jarlsbergavis.no/hvor-godt-kjent-er-du-i-holmestrand/s/80-26-22411",
+      "summary": "Test lokalkunnskapene dine i Jarlsbergs bildequiz! Hvor mange riktige klarer du denne gangen?",
+      "date_label": "25.12.2026",
+      "timestamp": 1798192800
+    },
     {
       "source": "BBC Business",
       "category": "okonomi",
@@ -41,16 +141,6 @@
       "summary": "Fire menneske såra i luftangrep i Zaporizjzja det siste døgnet, ifølge eit innlegg frå forsvarsråd Ivan Fedorov på meldingstenesta Telegram. Han skriv at det blei registrert 516 angrep mot 47 stader i og rundt byen. Første juledag er den siste dagen av den før",
       "date_label": "25.12.2026",
       "timestamp": 1798178277
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798178200
     },
     {
       "source": "Jarlsberg Avis",
@@ -186,11 +276,31 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798157353
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
       "date_label": "25.12.2026",
       "timestamp": 1798155925
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798154066
     },
     {
       "source": "BBC World",
@@ -1043,9 +1153,9 @@
       "timestamp": 1798030343
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
@@ -3891,116 +4001,6 @@
       "summary": "Minst sju barn og åtte kvinner druknet da en gummibåt forliste utenfor øya Lampedusa i Middelhavet tidlig fredag. Den italienske kystvakten opplyser at 15 mennesker omkom da gummibåten traff klipper eller skjær utenfor Lampedusa i mørket fredag morgen. De har ",
       "date_label": "18.12.2026",
       "timestamp": 1797603967
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797603697
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Kraftig jordskjelv i Japan",
-      "url": "https://www.nrk.no/nyheter/kraftig-jordskjelv-i-japan-1.18097687",
-      "summary": "Et kraftig jordskjelv med styrke 7,2 er utløst utenfor østkysten av Japan, ifølge det meteorologiske instituttet i landet. Episenteret lå nær kysten av øya Hokkaido, men det skal ikke være fare for en tsunami. Skjelvet ble utløst fredag kveld lokal tid.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797602549
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Eisenkot: Ingen planer om å trekke Israel ut av Gaza",
-      "url": "https://www.nrk.no/nyheter/eisenkot_-ingen-planer-om-a-trekke-israel-ut-av-gaza-1.18097686",
-      "summary": "Eisenkot har lovet å avvæpne Hamas i løpet av sine første 18 måneder som statsminister, noe han gjentok fredag, ifølge Haaretz. – Dette er en utplassering som kommer til å vare i svært lang tid, sa Eisenkot da han besøkte et område ikke langt fra grensen mello",
-      "date_label": "18.12.2026",
-      "timestamp": 1797602477
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Carlsberg selger virksomheten i Canada",
-      "url": "https://www.nrk.no/nyheter/carlsberg-selger-virksomheten-i-canada-1.18097682",
-      "summary": "Carlsberg selger den canadiske delen av selskapet for 100 millioner dollar, melder MarketWire. Virksomheten blir kjøpt opp av amerikanske Tilray Brands, som får rett til å produsere og selge Carlsbergs merker i Canada.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797602323
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Vær obs: Allerede lørdag starter endrede hentedager for søpla",
-      "url": "https://www.jarlsbergavis.no/var-obs-allerede-lordag-starter-endrede-hentedager-for-sopla/s/80-26-21564",
-      "summary": "På grunn av jul og nyttår blir søppelet hentet tidligere enn du er vant med.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797601213
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Free activities for families over Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797600641
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Tsunamivarsel etter jordskjelv",
-      "url": "https://www.nrk.no/nyheter/tsunamivarsel-etter-jordskjelv-1.18097678",
-      "summary": "Det er sendt ut et tsunamivarsel etter et jordskjelv på 7,2 utenfor kysten av Hokkaido, Japan og Russland. Det melder det amerikanske varslingssystemet og Japans meteorologiske institutt, ifølge Reuters.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797599846
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Woman struggles to raise cash to keep elderly warm",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797599833
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797599279
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "De vedtok å legge ned SMI-skolen – men har de forstått hva de faktisk tar fra oss?",
-      "url": "https://www.jarlsbergavis.no/de-vedtok-a-legge-ned-smi-skolen-men-har-de-forstatt-hva-de-faktisk-tar-fra-oss/o/80-26-21160",
-      "summary": "«SMI og VeiVis kan ikke sammenlignes.»",
-      "date_label": "18.12.2026",
-      "timestamp": 1797599195
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797598163
     }
   ]
 }
