@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-25T16:27:53Z",
+  "updated": "2026-12-25T21:30:55Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798233305
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798233274
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Rykket ut etter brannmelding",
+      "url": "https://www.jarlsbergavis.no/rykker-ut-etter-brannmelding-det-er-mange-eldre-og-pleietrengende-som-bor-der/s/80-26-22522",
+      "summary": "",
+      "date_label": "25.12.2026",
+      "timestamp": 1798231287
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
+      "url": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
+      "summary": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte territoriale krenke",
+      "date_label": "25.12.2026",
+      "timestamp": 1798230924
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nord-Kypros får regjering som støtter gjenforening",
+      "url": "https://www.nrk.no/nyheter/nord-kypros-far-regjering-som-stotter-gjenforening-1.18098345",
+      "summary": "To partier som støtter en gjenforening av det delte Kypros, er fredag enige om å danne en ny regjering i den tyrkisk-kypriotiske republikken nord på øya. Kypros har vært delt siden 1974, da Tyrkia invaderte og okkuperte den nordlige tredjedelen av øya som svar",
+      "date_label": "25.12.2026",
+      "timestamp": 1798228167
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798226798
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Tenåringsgutt siktet for forsøk på terrorhandling",
+      "url": "https://www.nrk.no/nyheter/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1.18098344",
+      "summary": "- Vi kan bekrefte at vi har pågrepet en gutt i tenårene, siktet for forsøk på terrorhandling, sier politiadvokat Lise Dalhaug i Sør-Øst politidistrikt til NRK. Gutten ble framstilt for tingretten og varetektsfengslet mandag. NRK får opplyst at gutten er 15 år.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798221249
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
+      "url": "https://www.nrk.no/nyheter/dataangrep-hos-helsenorge-leverandor-_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
+      "summary": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder Helsenorge. Opplysninger om pasienter kan være på avveie. Det opplyser alle de fire regionale helseforetakende i likelydende pressemelding",
+      "date_label": "25.12.2026",
+      "timestamp": 1798220147
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Julemusikk og artister - test deg i romjulens memoryspill",
+      "url": "https://www.sandeavis.no/julemusikk-og-artister-test-deg-i-romjulens-memoryspill/s/80-72-8502",
+      "summary": "Hvor mange forsøk trenger du? Lykke til!",
+      "date_label": "25.12.2026",
+      "timestamp": 1798218000
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -11,16 +101,6 @@
       "summary": "Minst 19 mennesker mistet livet i trengselen som oppsto da folkemengder samlet seg for å få utdelt mat i Calabar sør i Nigeria 1. juledag, ifølge politiet. Blant de omkomne var 15 kvinner, tre menn og et barn. Det opplyser politiet i Calabar, som er delstatsho",
       "date_label": "25.12.2026",
       "timestamp": 1798216016
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798215554
     },
     {
       "source": "NRK Siste",
@@ -286,6 +366,16 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798156973
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
@@ -493,9 +583,9 @@
       "timestamp": 1798123869
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -763,9 +853,9 @@
       "timestamp": 1798085199
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
@@ -3911,96 +4001,6 @@
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "date_label": "18.12.2026",
       "timestamp": 1797611148
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797611072
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "UD skjerper reiseadvarselen for Mosambik",
-      "url": "https://www.nrk.no/nyheter/ud-skjerper-reiseadvarselen-for-mosambik-1.18097720",
-      "summary": "Tidligere har Utenriksdepartementet frarådet reiser som ikke er strengt nødvendige til provinsen Cabo Delgado, distriktene Erati og Memba i provinsen Nampula samt distriktene Mecula og Marrupa i provinsen Niassa. Nå blir denne advarselen utvidet med ytterliger",
-      "date_label": "18.12.2026",
-      "timestamp": 1797609562
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Bee Network fares frozen for whole of 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
-      "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797609289
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797609118
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "date_label": "18.12.2026",
-      "timestamp": 1797607254
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Vern av skogområder",
-      "url": "https://www.nrk.no/nyheter/vern-av-skogomrader-1.18097711",
-      "summary": "Regjeringen verner 190 kvadratkilometer med skogområder i ti fylker. Ett av de 41 områdene som blir vernet, er Engerlia naturreservat i Engerdal og Trysil. Her er det registrert rundt 6800 funn av rødlistede arter, og området har et stort innslag av naturskog.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797606863
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US man who faced nine execution dates told by judge he can walk free from court",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797605034
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "T-banen går under Norges storkamp mot England i mars",
-      "url": "https://www.nrk.no/nyheter/t-banen-gar-under-norges-storkamp-mot-england-i-mars-1.18097696",
-      "summary": "Det opplyser Ruter i en pressemelding. Norges kvartfinale i nasjonsligaen mot England spilles 27. mars. Den planlagte stengingen av T-banen i påsken var mellom 26. og 29. mars. Stengingen flyttes til dagene i forkant, altså 23. til 26. mars. T-bane er den tran",
-      "date_label": "18.12.2026",
-      "timestamp": 1797604434
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Sju barn druknet da gummibåt forliste ved italiensk øy",
-      "url": "https://www.nrk.no/nyheter/sju-barn-druknet-da-gummibat-forliste-ved-italiensk-oy-1.18097690",
-      "summary": "Minst sju barn og åtte kvinner druknet da en gummibåt forliste utenfor øya Lampedusa i Middelhavet tidlig fredag. Den italienske kystvakten opplyser at 15 mennesker omkom da gummibåten traff klipper eller skjær utenfor Lampedusa i mørket fredag morgen. De har ",
-      "date_label": "18.12.2026",
-      "timestamp": 1797603967
     }
   ]
 }
