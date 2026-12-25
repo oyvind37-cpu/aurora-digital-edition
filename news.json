@@ -1,7 +1,137 @@
 {
-  "updated": "2026-12-25T01:55:33Z",
+  "updated": "2026-12-25T08:53:19Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798186786
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Rykte ut etter funn av bil sjøen i Nordland",
+      "url": "https://www.nrk.no/nyheter/rykte-ut-etter-funn-av-bil-sjoen-i-nordland-1.18098318",
+      "summary": "Naudetatane rykte fredag morgon ut etter at det blei funne ein bil i sjøen i Herøy kommune i Nordland. Politiet fekk melding om hendinga av forbipasserande fredag morgon. Dykkarar frå brannvesenet gjorde eit søk i bilen, og kunne stadfeste at det ikkje var per",
+      "date_label": "25.12.2026",
+      "timestamp": 1798185628
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798185136
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Ukraina: Fire såra i angrep i Zaporizjzja",
+      "url": "https://www.nrk.no/nyheter/ukraina_-fire-sara-i-angrep-i-zaporizjzja-1.18098316",
+      "summary": "Fire menneske såra i luftangrep i Zaporizjzja det siste døgnet, ifølge eit innlegg frå forsvarsråd Ivan Fedorov på meldingstenesta Telegram. Han skriv at det blei registrert 516 angrep mot 47 stader i og rundt byen. Første juledag er den siste dagen av den før",
+      "date_label": "25.12.2026",
+      "timestamp": 1798178277
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798178200
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Kjørte i motsatt kjøreretning på E18",
+      "url": "https://www.jarlsbergavis.no/kjorte-i-motsatt-kjoreretning-pa-e18/s/80-57-92569",
+      "summary": "",
+      "date_label": "25.12.2026",
+      "timestamp": 1798177133
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Kjørte i motsatt kjøreretning på E18",
+      "url": "https://www.sandeavis.no/kjorte-i-motsatt-kjoreretning-pa-e18/s/80-57-92569",
+      "summary": "",
+      "date_label": "25.12.2026",
+      "timestamp": 1798177133
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Brann i et søppelanlegg i Troms",
+      "url": "https://www.nrk.no/nyheter/brann-i-et-soppelanlegg-i-troms--1.18098314",
+      "summary": "Nødetatene rykket ut til en brann i et søppelanlegg på Skattøra i Troms natt til første juledag. Brannvesenet har kontroll på brannen men vil fortsatt jobbe med slukking utover morgenen, opplyser operasjonsleder Robin Åsheim Lindberg ved Troms politidistrikt.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798174208
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Estimat: Nær 35.000 kan ha mistet livet i dobbeltskjelvet i Venezuela",
+      "url": "https://www.nrk.no/nyheter/estimat_-naer-35.000-kan-ha-mistet-livet-i-dobbeltskjelvet-i-venezuela-1.18098313",
+      "summary": "Dobbeltskjelvet som rystet Venezuela i juni kan ha tatt nesten 35.000 liv, ifølge estimater fra et konsulentfirma. Det offisielle tallet på omkomne står på cirka 6500 personer. Et ukjent antall personer er savnet, men myndighetene har ikke oppgitt noen tall på",
+      "date_label": "25.12.2026",
+      "timestamp": 1798173884
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Minst 115 omkommet i flom i Kongos hovedstad",
+      "url": "https://www.nrk.no/nyheter/minst-115-omkommet-i-flom-i-kongos-hovedstad-1.18098311",
+      "summary": "115 mennesker har omkommet etter styrtregn og flom i hovedstaden Kinshasa i Kongo så langt denne uken, ifølge en rapport fra helsedepartementet. I tillegg er 12 personer savnet. – Hovedårsakene er sammenraste vegger, jordskred og elver som har gått over sine b",
+      "date_label": "25.12.2026",
+      "timestamp": 1798173842
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Besøksrekord for Biorama for femte år på rad: – Det er veldig hyggelig, men faktisk også et problem",
+      "url": "https://www.jarlsbergavis.no/besoksrekord-for-biorama-for-femte-ar-pa-rad-det-er-veldig-hyggelig-men-faktisk-ogsa-et-problem/s/80-26-21250",
+      "summary": "For femte år på rad er det satt besøksrekord i Biorama. Men selv om de ansatte på kulturkontoret gleder seg over veksten, er de tydelige på at kulturhuset i Holmestrand by er for lite til å takle den stadig økende publikumsinteressen.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798173000
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Trinidad og Tobago har brutt med Cuba",
+      "url": "https://www.nrk.no/nyheter/trinidad-og-tobago-har-brutt-med-cuba-1.18098309",
+      "summary": "Trinidad og Tobago har brutt de diplomatiske forbindelsene til Cuba, sier myndighetene i Havanna. Øynasjonens beslutning knyttes ifølge nyhetsbyrået AFP til en amerikanskledet kampanje som skal legge press på det cubanske regimet. Det forelå natt til første ju",
+      "date_label": "25.12.2026",
+      "timestamp": 1798167575
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Derfor setter Eglė alltid fram en ekstra tallerken på julaften",
+      "url": "https://www.sandeavis.no/derfor-setter-egl-alltid-fram-en-ekstra-tallerken-pa-julaften/s/80-72-9178",
+      "summary": "Sande Avis har spurt et utvalg sandesokninger om deres juletradisjoner. I dag er det Eglė Šimulienė som svarer.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798164000
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -26,7 +156,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "date_label": "25.12.2026",
@@ -41,6 +171,16 @@
       "summary": "Tre personer ble drept og sju andre ble skadet etter at en bilbombe eksploderte i hovedstaden Damaskus i Syria torsdag, opplyser myndighetene. Eksplosjonen fant sted i en taxi ved en sikkerhetskontrollpost i et område som huser flere ambassader og FN-kontorer,",
       "date_label": "25.12.2026",
       "timestamp": 1798160468
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798158148
     },
     {
       "source": "BBC World",
@@ -61,16 +201,6 @@
       "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
       "date_label": "24.12.2026",
       "timestamp": 1798152949
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798152843
     },
     {
       "source": "NRK Siste",
@@ -3871,136 +4001,6 @@
       "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
       "date_label": "18.12.2026",
       "timestamp": 1797598163
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797597290
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797596442
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Susanne ble rørt til tårer",
-      "url": "https://www.jarlsbergavis.no/susanne-ble-rort-til-tarer/v/80-26-21438",
-      "summary": "",
-      "date_label": "18.12.2026",
-      "timestamp": 1797594617
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Kjenner du deg igjen på bildene våre?",
-      "url": "https://www.jarlsbergavis.no/kjenner-du-deg-igjen-pa-bildene-vare/s/80-26-21109",
-      "summary": "Test dine lokalkunnskaper i Jarlsbergs bilde-quiz! Hvor mange rette klarer du denne uka?",
-      "date_label": "18.12.2026",
-      "timestamp": 1797591251
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "date_label": "18.12.2026",
-      "timestamp": 1797590665
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797589736
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Skapte vintereventyr på Reidvin-tunet: – Tida kommer, den går ikke",
-      "url": "https://www.jarlsbergavis.no/skapte-vintereventyr-pa-reidvin-tunet-tida-kommer-den-gar-ikke/s/80-26-20223",
-      "summary": "Andre søndag i advent myldret Reidvin-tunet av stort og smått - ute og inne. Her kom folk med stokk og rullator, i vogn og i bæremeis - og alle de som ikke hadde behov for noen av delene.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797588378
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797582147
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797581532
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Foreslo tømmerterminal ved Felleskjøpet",
-      "url": "https://www.jarlsbergavis.no/foreslo-tommerterminal-ved-felleskjopet/s/80-26-21309",
-      "summary": "INP fremmet forslag som fikk stor motbør.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797581112
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797580101
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Busser sliter på glatta – vær obs på mulige innstillinger",
-      "url": "https://www.jarlsbergavis.no/busser-sliter-pa-glatta-var-obs-pa-mulige-innstillinger/s/80-26-21291",
-      "summary": "Vanskelige kjøreforhold, samt sjåførmangel og tekniske problemer, fører til forsinkelser og innstillinger fredag morgen. Flere ruter i Holmestrand berørt.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797579068
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797577564
     }
   ]
 }
