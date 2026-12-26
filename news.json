@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-25T21:30:55Z",
+  "updated": "2026-12-26T01:38:27Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798247747
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798244105
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Politiet kjørte inn i fluktbil som satte andre trafikanter i fare",
+      "url": "https://www.nrk.no/nyheter/politiet-kjorte-inn-i-fluktbil-som-satte-andre-trafikanter-i-fare-1.18098372",
+      "summary": "Politiet rykket ut etter melding om et innbrudd i Spikkestad i Asker sent fredag kveld, og observerte en fluktbil på vei fra stedet. – På grunn av farlig kjøring som utsatte andre trafikanter for stor fare, ble det besluttet at bilen måtte stanses. Den ble for",
+      "date_label": "26.12.2026",
+      "timestamp": 1798243514
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Meldinger om eksplosjoner i Kyiv",
+      "url": "https://www.nrk.no/nyheter/meldinger-om-eksplosjoner-i-kyiv--1.18098371",
+      "summary": "Det blir meldt om eksplosjoner i hovedstaden Kyiv i Ukraina sent fredag kveld, ifølge byens ordfører Vitalij Klitsjko på meldingstjenesten Telegram. Hovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skriver han.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798237356
+    },
     {
       "source": "BBC World",
       "category": "verden",
@@ -11,16 +51,6 @@
       "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "date_label": "25.12.2026",
       "timestamp": 1798233305
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798233274
     },
     {
       "source": "Jarlsberg Avis",
@@ -71,6 +101,16 @@
       "summary": "- Vi kan bekrefte at vi har pågrepet en gutt i tenårene, siktet for forsøk på terrorhandling, sier politiadvokat Lise Dalhaug i Sør-Øst politidistrikt til NRK. Gutten ble framstilt for tingretten og varetektsfengslet mandag. NRK får opplyst at gutten er 15 år.",
       "date_label": "25.12.2026",
       "timestamp": 1798221249
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Dataangrep hos underleverandør til helseforetakene– pasientinfo kan være på avveie",
+      "url": "https://www.nrk.no/nyheter/dataangrep-hos-underleverandor-til-helseforetakene_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
+      "summary": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder de regionale helseforetakene. Opplysninger om pasienter kan være på avveie. Det opplyser alle de fire regionale helseforetakende i likelyd",
+      "date_label": "25.12.2026",
+      "timestamp": 1798220147
     },
     {
       "source": "NRK Siste",
@@ -3961,46 +4001,6 @@
       "summary": "En 31-årig bostedsløs og amfetamin-avhengig mann er litt for glad i elsykler og elsparkesykler. Han har stjålet sykler i blant annet Holmestrand, og har også gjort en rekke tyverier i butikker",
       "date_label": "18.12.2026",
       "timestamp": 1797616800
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Tillitsvalgt slår tilbake: – Har ingenting med busstype å gjøre",
-      "url": "https://www.jarlsbergavis.no/tillitsvalgt-slar-tilbake-har-ingenting-med-busstype-a-gjore/s/80-26-21420",
-      "summary": "Fredagens glatte føre førte til fullt busskaos og sinte passasjerer. Nå tar tillitsvalgt Trond Langaas kollegene i forsvar – og avfeier at elbusser har skylden.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797613800
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Dette er julens åpningstider hos spisestedene",
-      "url": "https://www.sandeavis.no/dette-er-julens-apningstider-hos-spisestedene/s/80-72-10555",
-      "summary": "Noen spisesteder tar en lang juleferie i år.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797613200
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Dette er julens åpningstider hos spisestedene (TIL PAPIR)",
-      "url": "https://www.sandeavis.no/dette-er-julens-apningstider-hos-spisestedene-til-papir/s/80-72-9783",
-      "summary": "Noen serveringssteder tar en lang juleferie i år.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797613200
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "date_label": "18.12.2026",
-      "timestamp": 1797611148
     }
   ]
 }
