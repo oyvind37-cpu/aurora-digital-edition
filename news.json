@@ -1,16 +1,126 @@
 {
-  "updated": "2026-12-26T07:50:41Z",
+  "updated": "2026-12-26T14:29:13Z",
   "source_count": 11,
   "items": [
     {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "date_label": "26.12.2026",
-      "timestamp": 1798270340
+      "timestamp": 1798293026
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "15 omkom i helikopterstyrt i Sør-Sudan",
+      "url": "https://www.nrk.no/nyheter/15-omkom-i-helikopterstyrt-i-sor-sudan-1.18098431",
+      "summary": "Et sørsudansk militærhelikopter som fraktet sårede soldater og sivile, styrtet nordvest i landet 1. juledag. Alle de 15 om bord omkom, ifølge myndighetene. Flyet tok av fra landsbyen Alabek i Tonj, der nylige kamphandlinger har krevd titalls menneskeliv, og va",
+      "date_label": "26.12.2026",
+      "timestamp": 1798292883
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798292748
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798290314
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Hundrevis uten strøm",
+      "url": "https://www.jarlsbergavis.no/hundrevis-uten-strom/s/80-26-22528",
+      "summary": "",
+      "date_label": "26.12.2026",
+      "timestamp": 1798288530
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798287029
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flere drept i israelske angrep på Gazastripen",
+      "url": "https://www.nrk.no/nyheter/flere-drept-i-israelske-angrep-pa-gazastripen-1.18098387",
+      "summary": "Minst fire palestinere er drept i israelske angrep nord på Gazastripen 2. juledag, ifølge helsepersonell. Ei 12 år gammel jente er såret. To unge palestinske menn ble skutt og drept i Beit Lahiya helt nord i Gaza. To andre palestinere ble lørdag drept i et isr",
+      "date_label": "26.12.2026",
+      "timestamp": 1798286659
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Holmestrand kommune ut av samarbeidet: – 300.000 kroner er penger vi kan bruke på andre ting lokalt",
+      "url": "https://www.jarlsbergavis.no/holmestrand-kommune-ut-av-samarbeidet-300-000-kroner-er-penger-vi-kan-bruke-pa-andre-ting-lokalt/s/80-26-22248",
+      "summary": "Få lokale bedrifter innen overnatting, servering, kultur og andre besøksnæringer, er begrunnelsen for at Holmestrand kommune har avsluttet samarbeidet med reiselivsselskapet Visit Vestfold. Kommunen sparer også 300.000 kroner i året på å droppe medlemskapet.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798283100
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798278653
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Over 7000 døde av ebola i Kongo",
+      "url": "https://www.nrk.no/nyheter/over-7000-dode-av-ebola-i-kongo-1.18098384",
+      "summary": "Det nye utbruddet av ebola i Den demokratiske republikken Kongo har tatt livet av over 7000 mennesker, melder landets myndigheter. Den svært smittsomme sykdommen har herjet i landet i flere måneder. Utbruddet vokser eksponentielt, ifølge FN. De sier at det vil",
+      "date_label": "26.12.2026",
+      "timestamp": 1798275135
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Lange køer på Torp: – Det er en veldig hektisk dag",
+      "url": "https://www.jarlsbergavis.no/lange-koer-pa-torp-det-er-en-veldig-hektisk-dag/s/80-76-117013",
+      "summary": "Hektiske dager og smekkfulle fly. Skal du ut og reise, bør du regne med litt kø.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798274379
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798274060
     },
     {
       "source": "BBC Business",
@@ -46,17 +156,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798262619
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "title": "Japan's defence minister admits failures over soldier's death",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "date_label": "26.12.2026",
@@ -173,6 +273,16 @@
       "timestamp": 1798243514
     },
     {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798243340
+    },
+    {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
@@ -191,6 +301,16 @@
       "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "date_label": "25.12.2026",
       "timestamp": 1798233305
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "date_label": "25.12.2026",
+      "timestamp": 1798232464
     },
     {
       "source": "Jarlsberg Avis",
@@ -3023,16 +3143,6 @@
       "timestamp": 1797816703
     },
     {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797813794
-    },
-    {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
@@ -3891,116 +4001,6 @@
       "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
       "date_label": "19.12.2026",
       "timestamp": 1797642838
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Rubio: Somaliske flyktninger uten permanent oppholdstillatelse kan utvises",
-      "url": "https://www.nrk.no/nyheter/rubio_-somaliske-flyktninger-uten-permanent-oppholdstillatelse-kan-utvises-1.18097751",
-      "summary": "USAs utenriksminister Marco Rubio har konkludert med at somaliere som har fått opphold, men ikke permanent oppholdstillatelse i USA, kan utvises, skriver NTB. Rubio mener disse kan utgjøre en trussel mot nasjonal sikkerhet, heter det i en uttalelse fra det ame",
-      "date_label": "19.12.2026",
-      "timestamp": 1797642159
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Tech Now",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797642000
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797640430
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797640139
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Trump sier noe dramatisk kommer til å skje på Cuba",
-      "url": "https://www.nrk.no/nyheter/trump-sier-noe-dramatisk-kommer-til-a-skje-pa-cuba-1.18097749",
-      "summary": "USAs president Donald Trump sier «noe svært dramatisk og positivt» vil skje på Cuba i løpet av de neste to årene. – Det kan gå raskere enn det, sa Trump til pressen i Florida etter å ha fått spørsmål om muligheten for å styrte Cubas ledelse. Trump har i år inn",
-      "date_label": "19.12.2026",
-      "timestamp": 1797640030
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797639382
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Trump truer med å trekke soldater ut av Sør-Korea",
-      "url": "https://www.nrk.no/nyheter/trump-truer-med-a-trekke-soldater-ut-av-sor-korea-1.18097748",
-      "summary": "USAs president Donald Trump truer med å trekke amerikanske styrker ut av Sør-Korea dersom ikke landet inngår en avtale med hans regjering om handel og militærutgifter, skriver NTB. Trump knyttet framtiden til de rundt 28.500 amerikanske soldatene i Sør-Korea d",
-      "date_label": "19.12.2026",
-      "timestamp": 1797639228
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797639159
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797638515
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797638094
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Dødstallet stiger etter jordskredet i Peru",
-      "url": "https://www.nrk.no/nyheter/dodstallet-stiger-etter-jordskredet-i-peru-1.18097747",
-      "summary": "Tallet på omkomne etter jordskredet i Andes-regionen i Peru onsdag har steget til 21. Elleve personer er fortsatt savnet, opplyser myndighetene. – Vi vil fortsette å lete til vi finner alle de omkomne, sier viseforsvarsminister Edwin Zegarra, ifølge NTB. Skred",
-      "date_label": "19.12.2026",
-      "timestamp": 1797637083
     }
   ]
 }
