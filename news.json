@@ -1,7 +1,67 @@
 {
-  "updated": "2026-12-26T14:29:13Z",
+  "updated": "2026-12-26T19:02:58Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798309667
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798309123
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798308484
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798305046
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Stor test av kakao: Én er ren barndomsglede – en annen er nær udrikkelig",
+      "url": "https://www.jarlsbergavis.no/stor-test-av-kakao-n-er-ren-barndomsglede-en-annen-er-nar-udrikkelig/r/80-26-21471",
+      "summary": "Vi har testet fire populære kakaomikser og en klassisk oppskrift for å finne den beste varme sjokoladen. Forskjellene er enorme.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798305000
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Har du hørt om disse juletradisjonene? Test deg i denne julequizen",
+      "url": "https://www.sandeavis.no/har-du-hort-om-disse-juletradisjonene-test-deg-i-denne-julequizen/f/80-72-9427",
+      "summary": "Julenissen og alvene er ikke de enste som kommer med gaver, og hva skjer med barna i ulike land ikke oppfører seg i jula?",
+      "date_label": "26.12.2026",
+      "timestamp": 1798304400
+    },
     {
       "source": "BBC World",
       "category": "verden",
@@ -10,7 +70,97 @@
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "date_label": "26.12.2026",
-      "timestamp": 1798293026
+      "timestamp": 1798303688
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798303535
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798301663
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Båt har kantra i Trøndelag",
+      "url": "https://www.nrk.no/nyheter/bat-har-kantra-i-trondelag-1.18098456",
+      "summary": "Ein båt med fire personar om bord har kantra i Trøndelag. Like etter klokka 1630 melder politiet at berre ein av dei som var om bord framleis er i sjøen. Vedkomande held seg fast i båten. Luftambulanse er på veg. Det var eit familiemedlem som var på land som v",
+      "date_label": "26.12.2026",
+      "timestamp": 1798299453
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "To personar sende til sjukehus etter frontkollisjon",
+      "url": "https://www.nrk.no/nyheter/to-personar-sende-til-sjukehus-etter-frontkollisjon-1.18098446",
+      "summary": "To personar er sende til sjukehus etter ei alvorleg trafikkulykke der to bilar frontkolliderte i Skien laurdag. I tillegg blir det jobba med å få ut ein person som sit fastklemt i den eine bilen. Ulykka skjedde i ei 60-sone.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798298973
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798298398
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Fleire drepne i israelske angrep i Gaza",
+      "url": "https://www.nrk.no/nyheter/fleire-drepne-i-israelske-angrep-i-gaza-1.18098435",
+      "summary": "Minst åtte palestinarar er drepne i israelske angrep på Gazastripa andre juledag, ifølge det palestinske sivilforsvaret. Minst 70 palestinarar er drepne i angrep etter at Gadi Eisenkot tok over som statsminister i Israel 10. desember, ifølge palestinske helses",
+      "date_label": "26.12.2026",
+      "timestamp": 1798298306
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Rådhussaken i Holmestrand kommune. Et drama i to akter",
+      "url": "https://www.jarlsbergavis.no/radhussaken-i-holmestrand-kommune-et-drama-i-to-akter/o/80-26-22561",
+      "summary": "",
+      "date_label": "26.12.2026",
+      "timestamp": 1798298048
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798297928
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Mange utan straum i Ukraina",
+      "url": "https://www.nrk.no/nyheter/mange-utan-straum-i-ukraina-1.18098442",
+      "summary": "Kort tid etter at den første av tre planlagde våpenkviler var over, påførte russiske angrep store skadar på infrastrukturen i hovudstaden i Ukraina, ifølgje president Volodymyr Zelenskyj. – Kraftverk, straumnettet og éin av pumpestasjonane som forsyner Kyiv me",
+      "date_label": "26.12.2026",
+      "timestamp": 1798296793
     },
     {
       "source": "NRK Siste",
@@ -23,22 +173,12 @@
       "timestamp": 1798292883
     },
     {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798292748
-    },
-    {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "date_label": "26.12.2026",
       "timestamp": 1798290314
     },
@@ -111,16 +251,6 @@
       "summary": "Hektiske dager og smekkfulle fly. Skal du ut og reise, bør du regne med litt kø.",
       "date_label": "26.12.2026",
       "timestamp": 1798274379
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798274060
     },
     {
       "source": "BBC Business",
@@ -296,16 +426,6 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798233305
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
       "title": "Bruce Willis' wife calls for US dementia registry",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
       "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
@@ -441,16 +561,6 @@
       "summary": "Brettspill er for alle. Holmestrand Brettspillklubb arrangerer månedlige spillekvelder i byens bibliotek. Initiativet samler alt i fra barn til pensjonister.",
       "date_label": "25.12.2026",
       "timestamp": 1798210800
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798210553
     },
     {
       "source": "BBC World",
@@ -3891,116 +4001,6 @@
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "date_label": "19.12.2026",
       "timestamp": 1797657213
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797655667
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "E39 åpnet igjen etter ulykke i Ålesund",
-      "url": "https://www.nrk.no/nyheter/e39-apnet-igjen-etter-ulykke-i-alesund-1.18097756",
-      "summary": "E39 er åpnet igjen etter en alvorlig trafikkulykke på E39 ved Skodje i Ålesund kommune. Totalt tre personer var involvert i ulykken, som politiet beskriver som alvorlig.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797655619
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Flertall for å sette tunnelen i stand igjen – vil føre med seg årlig utgift",
-      "url": "https://www.jarlsbergavis.no/flertall-for-a-sette-tunnelen-i-stand-igjen-vil-fore-med-seg-arlig-utgift/s/80-26-21354",
-      "summary": "Turgåere langs kyststien kan juble: Kommunestyret setter av én million kroner til å sette Smørsteintunnelen i stand igjen.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797654600
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Flere mistet livet i flom i Ecuador",
-      "url": "https://www.nrk.no/nyheter/flere-mistet-livet-i-flom-i-ecuador-1.18097753",
-      "summary": "Minst ni personer har mistet livet etter kraftig flom i San Vicente i Ecuador fredag, ifølge lokale redningsmannskaper. Ytterligere tolv personer er savnet, opplyser redningstjenesten, ifølge NTB. San Vicente har rundt 10.000 innbyggere.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797652639
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Spurte ChatGPT om råd før angrep mot Rihanna",
-      "url": "https://www.nrk.no/nyheter/spurte-chatgpt-om-rad-for-angrep-mot-rihanna-1.18097754",
-      "summary": "Kvinnen som er tiltalt for drapsforsøk mot artisten Rihanna, brukte ChatGPT til å planlegge skytingen. Det skriver Los Angeles Times, som viser til nye rettsdokumenter. Kvinnen i 30-årene er tiltalt for å ha skutt med rifle mot Rihannas hjem i Los Angeles i ma",
-      "date_label": "19.12.2026",
-      "timestamp": 1797651505
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797651204
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797649823
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Kan bli en variert julefeiring for brannkonstabler på vakt: – Alarmen kan gå midt i ribba",
-      "url": "https://www.sandeavis.no/kan-bli-en-variert-julefeiring-for-brannkonstabler-pa-vakt-alarmen-kan-ga-midt-i-ribba/s/80-72-8711",
-      "summary": "Daniel Weberg og Espen Midtenget har begge lang fartstid som brannkonstabler, og er enige i at levende lys er den største risikoen i julefeiringen.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797645600
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797645490
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Én drept i russiske angrep mot Zaporizjzja",
-      "url": "https://www.nrk.no/nyheter/en-drept-i-russiske-angrep-mot-zaporizjzja-1.18097752",
-      "summary": "Én person ble drept og minst tre andre såret i russiske angrep mot byen Zaporizjzja i Ukraina tidlig lørdag, opplyser regionens guvernør Mykhajlo Semikin, ifølge NTB. Den drepte er en 44 år gammel mann, og blant de skadede er en fem år gammel jente. Semikin ha",
-      "date_label": "19.12.2026",
-      "timestamp": 1797645245
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797642838
     }
   ]
 }
