@@ -1,16 +1,96 @@
 {
-  "updated": "2026-12-26T22:43:29Z",
+  "updated": "2026-12-27T01:58:57Z",
   "source_count": 11,
   "items": [
     {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
+      "title": "13 omkommet i hetebølge i Bolivia",
+      "url": "https://www.nrk.no/nyheter/13-omkommet-i-hetebolge-i-bolivia-1.18098489",
+      "summary": "Presidenten knytter i et innlegg på X hetebølgen til det naturlige klimafenomenet El Niño. Han uttrykker sorg både over de heterelaterte dødsfallene i sør og situasjonen i de flomrammede områdene lenger nord i landet. El Niño oppstår med noen års mellomrom og ",
+      "date_label": "27.12.2026",
+      "timestamp": 1798333650
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798332013
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798331921
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "date_label": "27.12.2026",
+      "timestamp": 1798329783
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798326403
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798326352
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798326193
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
       "title": "Ti personer involvert i trafikkulykke i Surnadal",
       "url": "https://www.nrk.no/nyheter/ti-personer-involvert-i-trafikkulykke-i-surnadal-1.18098486",
-      "summary": "Nødetatene har rykket ut etter melding om trafikkulykke i Surnadal i Møre og Romsdal lørdag kveld. Det er to kjøretøy og ti personer er involvert i ulykken, melder operasjonsleder Tove Susann Brunvold Holst-Dyrnes i Møre og Romsdal politidistrikt. Vegen på ste",
+      "summary": "Nødetatene har rykket ut etter melding om trafikkulykke i Surnadal i Møre og Romsdal lørdag kveld. Det er to kjøretøy og ti personer er involvert i ulykken, melder operasjonsleder Tove Susann Brunvold Holst-Dyrnes i Møre og Romsdal politidistrikt. I en oppdate",
       "date_label": "26.12.2026",
       "timestamp": 1798323727
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kraftig boligbrann i Søndeled",
+      "url": "https://www.nrk.no/nyheter/kraftig-boligbrann-i-sondeled--1.18098485",
+      "summary": "Nødetatene har rykket ut til melding om brann i bolig i Søndeled i Risør kommune lørdag kveld. Boligen skal overtent, melder Agder politidistrikt klokken 23.00. En halv time senere blir det rapportert om at bygget har rast sammen. – Foreløpige opplysninger git",
+      "date_label": "26.12.2026",
+      "timestamp": 1798322558
     },
     {
       "source": "NRK Siste",
@@ -28,19 +108,9 @@
       "topic": "norge",
       "title": "Demonstrasjoner mot Israels nye regjering i Tel Aviv",
       "url": "https://www.nrk.no/nyheter/demonstrasjoner-mot-israels-nye-regjering-i-tel-aviv-1.18098482",
-      "summary": "Flere israelske politibetjenter ble skadet i voldsomme sammenstøt med demonstranter i Tel Aviv lørdag kveld. Det pågår store protester mot Gadi Eisenkots regjering, som politiet hevder er arrangert av tilhengere av tidligere statsminister Benjamin Netanyahu.",
+      "summary": "Flere israelske politibetjenter ble skadet i voldsomme sammenstøt med demonstranter i Tel Aviv lørdag kveld. Det pågår store protester mot Gadi Eisenkots regjering, som politiet hevder er arrangert av tilhengere av tidligere statsminister Benjamin Netanyahu. N",
       "date_label": "26.12.2026",
       "timestamp": 1798321335
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798321090
     },
     {
       "source": "BBC World",
@@ -101,16 +171,6 @@
       "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "date_label": "26.12.2026",
       "timestamp": 1798311839
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798309667
     },
     {
       "source": "BBC Business",
@@ -3941,66 +4001,6 @@
       "summary": "Danmarks samferdselsminister Karina Lorentzen (SF) vurderer å forby elsparkesykler eller å heve aldersgrensen fra dagens 15 år. Det sier hun i en kommende episode av DR-programmet «Kontant», skriver DR. Elsparkesykler har vært tillatt på danske sykkelstier i e",
       "date_label": "19.12.2026",
       "timestamp": 1797693949
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Romania skjøt ned drone over Svartehavet",
-      "url": "https://www.nrk.no/nyheter/romania-skjot-ned-drone-over-svartehavet-1.18097771",
-      "summary": "Et rumensk F-16-jagerfly skjøt ned en drone i landets luftrom over Svartehavet lørdag. Det opplyser det rumenske forsvarsdepartementet ifølge Reuters etter at president Nicusor Dan ga Russland skylden for angrep på handelsskip og eskalerende angrep. Tre skip b",
-      "date_label": "19.12.2026",
-      "timestamp": 1797691542
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Israelsk høyreside planlegger ny massedemonstrasjon",
-      "url": "https://www.nrk.no/nyheter/israelsk-hoyreside-planlegger-ny-massedemonstrasjon--1.18097770",
-      "summary": "Den israelske høyreopposisjonen planlegger å holde en ny massedemonstrasjon i Tel Aviv lørdag kveld. Det skjer samtidig som bekymringen øker for politisk vold og angrep på arabiske israelere. Tidligere statsminister Benjamin Netanyahu er ventet å bli hovedtale",
-      "date_label": "19.12.2026",
-      "timestamp": 1797689098
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "date_label": "19.12.2026",
-      "timestamp": 1797685283
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797683878
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "– Jeg ville rettet all fokus mot gamle Hof kommune",
-      "url": "https://www.jarlsbergavis.no/jeg-ville-rettet-all-fokus-mot-gamle-hof-kommune/s/80-26-14453",
-      "summary": "Martin Bratlie Skolem (43) har allerede mange år bak seg i dagligvarebransjen. Han ville brukt penger på gangveier i blant annet Sundbyfoss og Hof. Og skulle gjerne hatt siste uken med sin pappa som frisk om igjen.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797678000
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Fire palestinere drept i Gaza",
-      "url": "https://www.nrk.no/nyheter/fire-palestinere-drept-i-gaza-1.18097759",
-      "summary": "I alt fire palestinere er drept i israelske angrep i Gaza. En mann, hans kone og deres datter på 14 år gammel jente ble drept i et luftangrep mot en flyktningleir sentralt på Gazastripen i morgentimene lørdag. Det israelske militæret sier målet var et Hamas-me",
-      "date_label": "19.12.2026",
-      "timestamp": 1797675351
     }
   ]
 }
