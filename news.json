@@ -1,16 +1,26 @@
 {
-  "updated": "2026-12-27T01:58:57Z",
+  "updated": "2026-12-27T08:39:10Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798360391
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
-      "title": "13 omkommet i hetebølge i Bolivia",
-      "url": "https://www.nrk.no/nyheter/13-omkommet-i-hetebolge-i-bolivia-1.18098489",
-      "summary": "Presidenten knytter i et innlegg på X hetebølgen til det naturlige klimafenomenet El Niño. Han uttrykker sorg både over de heterelaterte dødsfallene i sør og situasjonen i de flomrammede områdene lenger nord i landet. El Niño oppstår med noen års mellomrom og ",
+      "title": "Antallet Ebola-tilfeller har nådd 14.000 i Kongo.",
+      "url": "https://www.nrk.no/nyheter/antallet-ebola-tilfeller-har-nadd-14.000-i-kongo.--1.18098498",
+      "summary": "Antallet bekreftet smittede av Ebola-viruset har nådd 14.000 i Kongo, viser tall fra myndighetene. Den svært smittsomme sykdommen har herjet i landet i flere måneder. 2. juledag meldte myndighetene at minst 7000 mennesker har dødd av sykdommen. De siste dagene",
       "date_label": "27.12.2026",
-      "timestamp": 1798333650
+      "timestamp": 1798360172
     },
     {
       "source": "BBC World",
@@ -20,17 +30,137 @@
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "date_label": "27.12.2026",
-      "timestamp": 1798332013
+      "timestamp": 1798357552
     },
     {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798356379
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Hetebølge i Brasils storbyer",
+      "url": "https://www.nrk.no/nyheter/hetebolge-i-brasils-storbyer-1.18098499",
+      "summary": "I Brasils og Latin-Amerikas største by São Paulo, har 12 millioner innbyggere nettopp gjennomlevd den varmeste jula i byens historie. 1. juledag var det 36,6 grader. Sivilforsvaret advarer om at rekordene kan slås igjen til uka. I Rio de Janeiro, Brasils nest ",
+      "date_label": "27.12.2026",
+      "timestamp": 1798356270
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "The woman who went from bankruptcy to helping others with money woes",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798356139
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "The parkour coach helping children find their courage",
+      "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+      "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798356053
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Valglokalene åpne i Serbia",
+      "url": "https://www.nrk.no/nyheter/valglokalene-apne-i-serbia-1.18098497",
+      "summary": "Søndag skal serberne velge ny president. Trolig ender valget i en ny seier for Studenlisten, som vant parlamentsvalget i landet i oktober. De overtar makten i landet i januar, etter 14 år med partiet SNS og leder Aleksandar Vucic. Studentlistas presidentkandid",
+      "date_label": "27.12.2026",
+      "timestamp": 1798354738
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "date_label": "27.12.2026",
-      "timestamp": 1798331921
+      "timestamp": 1798354097
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Trodde hun drakk vann – nå er hun dømt for ruskjøring",
+      "url": "https://www.jarlsbergavis.no/trodde-hun-drakk-vann-na-er-hun-domt-for-ruskjoring/s/80-26-22483",
+      "summary": "Hun stilte opp som sjåfør fordi vennene var for ruset til å kjøre. Turen til Holmestrand endte med at hun selv ble dømt for ruskjøring.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798345800
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flere lastebiler i brann i Førde sentrum",
+      "url": "https://www.nrk.no/nyheter/flere-lastebiler-i-brann-i-forde-sentrum--1.18098494",
+      "summary": "Nødetatene har rykket ut etter melding av brann i flere lastebiler i Førde sentrum natt til søndag. Sikkerhetsavstand er satt til 100 meter. Brannvesenet er i gang med slukking ved hjelp av vannkanoner og røykdykkere, melder operasjonsleder Casper Kaland i Ves",
+      "date_label": "27.12.2026",
+      "timestamp": 1798345768
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Minst ni kvinner omkom før konsert i Kamerun",
+      "url": "https://www.nrk.no/nyheter/minst-ni-kvinner-omkom-for-konsert-i-kamerun-1.18098493",
+      "summary": "Minst ni kvinner omkom da det oppsto trengsel ved inngangen til et stadion i Kameruns hovedstad Yaoundé i forkant av en konsert med den franske rapperen Tiakola lørdag. Det melder den statlige kringkasteren, CRTV. Unge mennesker som skulle inn på stadionet, be",
+      "date_label": "27.12.2026",
+      "timestamp": 1798339610
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Brann på oljetankskip i Persiabukta",
+      "url": "https://www.nrk.no/nyheter/brann-pa-oljetankskip-i-persiabukta-1.18098492",
+      "summary": "Hovedredningssentralen har fått melding om brann på en oljetanker som befinner seg i Persiabukta. HRS mottok nødmelding klokken 01.18 natt til søndag fra skipet SPM Colossus om brann og eksplosjon om bord. – Klokken 01.50 får HRS oppdatert om at brann på skipe",
+      "date_label": "27.12.2026",
+      "timestamp": 1798338320
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Bilfører fløyet til sykehus etter utforkjøring i Gildeskål",
+      "url": "https://www.nrk.no/nyheter/bilforer-floyet-til-sykehus-etter-utforkjoring-i-gildeskal-1.18098488",
+      "summary": "En bilfører er sendt til sykehus for undersøkelser med redningshelikopter etter en trafikkulykke i Gildeskål kommune i Nordland natt til søndag. Bilen hadde havnet ut av veien og gått rundt på taket. Et kjørefelt er stengt på stedet og politiet avhører vitner,",
+      "date_label": "27.12.2026",
+      "timestamp": 1798338106
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Satt på Bergensbanen i 16 timer: – Barna kommer til å huske det lenge",
+      "url": "https://www.sandeavis.no/satt-pa-bergensbanen-i-16-timer-barna-kommer-til-a-huske-det-lenge/s/80-72-5451",
+      "summary": "Sande Avis har spurt et utvalg sandesokninger om deres juletradisjoner. I dag er det Nora Supaprang Rakkenes som svarer.",
+      "date_label": "27.12.2026",
+      "timestamp": 1798336800
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "13 omkommet i hetebølge i Bolivia",
+      "url": "https://www.nrk.no/nyheter/13-omkommet-i-hetebolge-i-bolivia-1.18098489",
+      "summary": "Presidenten knytter i et innlegg på X hetebølgen til det naturlige klimafenomenet El Niño. Han uttrykker sorg både over de heterelaterte dødsfallene i sør og situasjonen i de flomrammede områdene lenger nord i landet. El Niño oppstår med noen års mellomrom og ",
+      "date_label": "27.12.2026",
+      "timestamp": 1798333650
     },
     {
       "source": "BBC World",
@@ -66,7 +196,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "date_label": "27.12.2026",
@@ -138,7 +268,7 @@
       "topic": "norge",
       "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
       "url": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479",
-      "summary": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende. Målet for det israelske angrepet var ifølge The Times of Israel Hizbollahs militære stabssjef Bilal Abu Issa. Lørdagens angrep var rettet mot Dohat a",
+      "summary": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende. Lørdagens angrep var rettet mot Dohat al-Hoss, et boligområde sørøst for Beirut. Hizbollah bekreftet angrepet et par timer senere, og at det var Abu ",
       "date_label": "26.12.2026",
       "timestamp": 1798317213
     },
@@ -3871,136 +4001,6 @@
       "summary": "USAs president Donald Trump opplyste lørdag at han har bedt en arbeidsgruppe i Det hvite hus, som undersøker hvorvidt Kina blandet seg inn i valget i 2020, om å fortsette arbeidet frem til 28. januar 2027. Det melder nyhetsbyrået Reuters. «Den fant nylig noen ",
       "date_label": "19.12.2026",
       "timestamp": 1797714721
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Netanyahu: «De jobber for å ødelegge Israel»",
-      "url": "https://www.nrk.no/nyheter/netanyahu_-_de-jobber-for-a-odelegge-israel_-1.18097779",
-      "summary": "Tidligere statsminister Benjamin Netanyahu snakket lørdag kveld til tusenvis av regjeringsfiendtlige demonstranter i Tel Aviv. Netanyahu sa i en videooverført tale at: «Vår eksistens er i fare». Ifølge avisen Haaretz, anklaget Netanyahu en regjering av «venstr",
-      "date_label": "19.12.2026",
-      "timestamp": 1797710239
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797707558
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797707240
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Tusenvis protesterer mot Israels nye regjering",
-      "url": "https://www.nrk.no/nyheter/tusenvis-protesterer-mot-israels-nye-regjering--1.18097778",
-      "summary": "Flere tusen samlet seg lørdag kveld i Tel Aviv for å protestere mot den nye regjeringen til Gadi Eisenkot. Det skriver The Times of Israel. Politiet har frigjort Knessets talsmann Matan Kahana etter at høyreorienterte demonstranter omringet bilen hans i mer en",
-      "date_label": "19.12.2026",
-      "timestamp": 1797706767
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Her er Hortens firbeinte sangstjerne",
-      "url": "https://www.jarlsbergavis.no/her-er-hortens-firbeinte-sangstjerne/v/80-60-39224",
-      "summary": "",
-      "date_label": "19.12.2026",
-      "timestamp": 1797706500
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Nær 400 anholdt i demonstrasjoner i Frankrike",
-      "url": "https://www.nrk.no/nyheter/naer-400-anholdt-i-demonstrasjoner-i-frankrike-1.18097776",
-      "summary": "Minst 370 personer er anholdt i forbindelse med demonstrasjoner i Frankrike lørdag. 44 av dem er anholdt i Paris, opplyser det franske innenriksdepartementet til den franske TV-kanalen BFMTV. Rundt 70.000 politifolk og sikkerhetsstyrker ble satt inn over hele ",
-      "date_label": "19.12.2026",
-      "timestamp": 1797703563
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Ny redningsaksjon ved Sherpatrappa",
-      "url": "https://www.nrk.no/nyheter/ny-redningsaksjon-ved-sherpatrappa-1.18097774",
-      "summary": "Røde Kors har på nytt lørdag kveld en redningsaksjon ved Sherpatrappa i Tromsø. Det melder VG. Ifølge aksjonsleder er det folk som har skadet seg oppe på samme sted. Tidligere på dagen hadde det vært flere hendelser i trappa.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797701153
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797700960
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Test av julebrus: Sjokkvinner får terningkast 6",
-      "url": "https://www.jarlsbergavis.no/test-av-julebrus-sjokkvinner-far-terningkast-6/f/80-26-21525",
-      "summary": "Vi har blindtestet 59 ulike julebruser for å kåre årets aller beste julefavoritt. Kun to bruser stikker av med toppkarakter, mens to andre slaktes med terningkast 1.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797700200
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Hva kan du om julebrus? - test deg i dagens julequiz",
-      "url": "https://www.sandeavis.no/hva-kan-du-om-julebrus-test-deg-i-dagens-julequiz/s/80-72-9421",
-      "summary": "Vet du hvem som står bak Flåklypa julebrus?",
-      "date_label": "19.12.2026",
-      "timestamp": 1797699600
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Tankskip i brann i Hormuzstredet",
-      "url": "https://www.nrk.no/nyheter/tankskip-i-brann-i-hormuzstredet-1.18097773",
-      "summary": "Den maritime grenen av den iranske revolusjonsgarden opplyser at fire tankskip tok fyr etter eksplosjoner mens de gjennomførte oljeoverføringer med andre skip i Hormuzstredet lørdag. Det melder iranske statsmedier. Reuters kunne ikke umiddelbart bekrefte meldi",
-      "date_label": "19.12.2026",
-      "timestamp": 1797696354
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "date_label": "19.12.2026",
-      "timestamp": 1797695999
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Vurderer å forby elsparkesykler i Danmark",
-      "url": "https://www.nrk.no/nyheter/vurderer-a-forby-elsparkesykler-i-danmark-1.18097772",
-      "summary": "Danmarks samferdselsminister Karina Lorentzen (SF) vurderer å forby elsparkesykler eller å heve aldersgrensen fra dagens 15 år. Det sier hun i en kommende episode av DR-programmet «Kontant», skriver DR. Elsparkesykler har vært tillatt på danske sykkelstier i e",
-      "date_label": "19.12.2026",
-      "timestamp": 1797693949
     }
   ]
 }
