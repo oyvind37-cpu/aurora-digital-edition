@@ -1,7 +1,337 @@
 {
-  "updated": "2026-12-28T05:59:02Z",
+  "updated": "2026-12-28T16:17:51Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Rykket ut etter melding om hyling og skriking",
+      "url": "https://www.jarlsbergavis.no/rykket-ut-etter-melding-om-hyling-og-skriking/s/80-26-22954",
+      "summary": "",
+      "date_label": "28.12.2026",
+      "timestamp": 1798474249
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Pave Leo har fått seg hund",
+      "url": "https://www.nrk.no/nyheter/pave-leo-har-fatt-seg-hund-1.18098714",
+      "summary": "Pave Leo har ifølge italienske medium ha fått seg ein liten kvit hund, melder Reuters. Hunden er ein chow-chow som har fått namnet Max, som bor i Vatikanet saman med paven og staben hans. Hunden er ei gåve, og blir passa av nonner, opplyser Vatikanets presseko",
+      "date_label": "28.12.2026",
+      "timestamp": 1798473835
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "EU oppfordrar til nedtrapping på Cuba",
+      "url": "https://www.nrk.no/nyheter/eu-oppfordrar-til-nedtrapping-pa-cuba-1.18098712",
+      "summary": "Presidenten for Det europeiske råd, Antonio Costa, og EU-kommisjonens president Ursula von der Leyen, oppfordra begge til å dempe spenninga på Cuba, og at folkeretten blir respektert, etter at USA gjekk til angrep på cubanske mål natt til måndag. – Vi følger u",
+      "date_label": "28.12.2026",
+      "timestamp": 1798472717
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "SVT: Ein av dei mistenkte etter dobbeltdrap er sett fri",
+      "url": "https://www.nrk.no/nyheter/svt_-ein-av-dei-mistenkte-etter-dobbeltdrap-er-sett-fri-1.18098707",
+      "summary": "Ein av dei som blei gripne etter eit dobbeltdrap i Stockholm natt til søndag, er sett fri. Det opplyser forsvarar Gustaf Linderholm til SVT. – Mistenkte er sjekka heilt ut av saka, seier han til den svenske kringkastaren. To personar blei gripne for drapet nat",
+      "date_label": "28.12.2026",
+      "timestamp": 1798472365
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Avinor rammet av datainnbrudd",
+      "url": "https://www.nrk.no/nyheter/avinor-rammet-av-datainnbrudd-1.18098700",
+      "summary": "En underleverandør hos Avinor er blitt utsatt for dataangrep, melder Bergens Tidende. Det har ført til at personopplysninger er lekket ut. Opplysninger om personer som bruker Avinors droneapp, har kommet på avveier, bekrefter Avinor overfor avisa. Appen brukes",
+      "date_label": "28.12.2026",
+      "timestamp": 1798471714
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Putin seier russisk missil kryssa grensa til Finland ved ein feil",
+      "url": "https://www.nrk.no/nyheter/putin-seier-russisk-missil-kryssa-grensa-til-finland-ved-ein-feil-1.18098694",
+      "summary": "Finlands president Alexander Stubb snakka måndag med Russlands president Vladimir Putin på telefon, melder YLE. Temaet for samtalen var det russiske missilet som krenka finsk luftrom, og blei skote ned vesle julaftan. Putin vedgjekk i samtalen at det var eit r",
+      "date_label": "28.12.2026",
+      "timestamp": 1798470810
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "To døde og fleire sakna etter at bustadblokk raste i Tyskland",
+      "url": "https://www.nrk.no/nyheter/to-dode-og-fleire-sakna-etter-at-bustadblokk-raste-i-tyskland-1.18098693",
+      "summary": "Det blir framleis leita etter sakna i bustadblokka som raste saman i byen Leverkusen i Tyskland. To personar er funne døde i ruinane. Fire andre personar er redda ut av ruinane med skadar, opplyser innanriksminister for Nordrhein-Westfalen, Herbert Reul. Årsak",
+      "date_label": "28.12.2026",
+      "timestamp": 1798470325
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Tar en ekstra runde for kulturprisen",
+      "url": "https://www.jarlsbergavis.no/tar-en-ekstra-runde-for-kulturprisen/s/80-26-22399",
+      "summary": "For 2025 gikk Holmestrand kommunes kulturpris til Sissel Skjørberg Nilsen og Olaf Brastad. Nå tar kommunen en ekstrarunde for å få inn forslag på kandidater til prisen for 2026.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798470000
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Fugleinfluensa: Opphevar vernesone i Rogaland",
+      "url": "https://www.nrk.no/nyheter/fugleinfluensa_-opphevar-vernesone-i-rogaland-1.18098690",
+      "summary": "Mattilsynet opphevar vernesona rundt utbrotet av fugleinfluensa i Rogaland, skriv tilsynet i ei pressemelding. Vernesona blei oppretta 2. desember etter at det blei påvist eit farleg virusutbrot i eit hønseri i Klepp kommune på Jæren. Men sjølv om vernesona er",
+      "date_label": "28.12.2026",
+      "timestamp": 1798469885
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Trump utelukkar ikkje nye angrep mot Cuba",
+      "url": "https://www.nrk.no/nyheter/trump-utelukkar-ikkje-nye-angrep-mot-cuba-1.18098688",
+      "summary": "USAs president Donald Trump seier til NBC News måndag at det kan komme nye angrep mot Cuba. I eit telefonintervju med kanalen seier Trump at «vi får sjå» på spørsmål om nye angrep. USA gjekk natt til måndag til angrep på Cuba med grunngjevinga at landet hadde ",
+      "date_label": "28.12.2026",
+      "timestamp": 1798469277
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798469235
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nedgang på Wall Street etter Cuba-angrep",
+      "url": "https://www.nrk.no/nyheter/nedgang-pa-wall-street-etter-cuba-angrep-1.18098685",
+      "summary": "Hovudindeksane på Wall Street opna ned måndag. Klokka 1535 var Nasdaq ned 0,84 prosent, medan Dow Jones var ned 0,27 prosent og S&P 500 sokk med 0,59 prosent. Nedgangen kjem etter at det blei lagt fram eit amerikansk lovforslag om strangare restriksjonar på ek",
+      "date_label": "28.12.2026",
+      "timestamp": 1798469037
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798467823
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why has the US launched an attack on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798467547
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Cuba bryt diplomatiske band med USA",
+      "url": "https://www.nrk.no/nyheter/cuba-bryt-diplomatiske-band-med-usa-1.18098679",
+      "summary": "Cubas utanriksminister Bruno Rodriguez seier dei har stoppa alle flygingar med migrantar som returnerer frå USA, melder Reuters. Han heldt ein pressekonferanse, kort tid før USAs president Donald Trump skal ha eit pressemøte om dei amerikanske angrepa. – Eg av",
+      "date_label": "28.12.2026",
+      "timestamp": 1798467314
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Trump: Cuba er klare til å snakke",
+      "url": "https://www.nrk.no/nyheter/trump_-cuba-er-klare-til-a-snakke-1.18098678",
+      "summary": "Styresmaktene på Cuba skal vere klare til å snakke etter at USA gjekk til angrep mot landet natt til måndag, seier USAs president Donald Trump i eit intervju med Politico. Trump avviste å kommentere om han ønsker regimeendring på Cuba. Ifølge presidenten blei ",
+      "date_label": "28.12.2026",
+      "timestamp": 1798465627
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Schumer: Kongressen ikkje involvert før angrepet på Cuba",
+      "url": "https://www.nrk.no/nyheter/schumer_-kongressen-ikkje-involvert-for-angrepet-pa-cuba-1.18098673",
+      "summary": "Leiaren for Demokratane i Senatet, Chuck Schumer, seier USAs president Donald Trump gjekk til angrep på Cuba utan å rådføre seg med Kongressen først. – Presidenten har ikkje gjeve noko forklaring til det amerikanske folk før han gjekk til angrep. Presidentembe",
+      "date_label": "28.12.2026",
+      "timestamp": 1798465345
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "UD ber nordmenn på Cuba registrere seg",
+      "url": "https://www.nrk.no/nyheter/ud-ber-nordmenn-pa-cuba-registrere-seg-1.18098672",
+      "summary": "Om lag ti norske statsborgarar på Cuba har registrert seg på reiseregistrering.no eller på UDs app Reiseklar, opplyser Utanriksdepartementet til NRK. Departementet oppfordrar alle nordmenn som er i landet om å registrere seg, slik at ein får betre oversikt ett",
+      "date_label": "28.12.2026",
+      "timestamp": 1798463891
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Eksilcubanerne i Miami jubler over USAs bombing",
+      "url": "https://www.nrk.no/nyheter/eksilcubanerne-i-miami-jubler-over-usas-bombing-1.18098663",
+      "summary": "I Miami-bydelen Little Havana danset eksilcubanere i gatene da de hørte nyheten om USAs angrep på Cuba natt til mandag. Mange viftet med cubanske og amerikanske flagg, noen bar bilder av president Donald Trump, og andre hadde caps med teksten «Gjør Cuba stort ",
+      "date_label": "28.12.2026",
+      "timestamp": 1798462820
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Barth Eide: – Ikke i tråd med folkeretten",
+      "url": "https://www.nrk.no/nyheter/barth-eide_-_-ikke-i-trad-med-folkeretten-1.18098658",
+      "summary": "Utenriksminister Espen Barth Eide sier USAs angrep på Cuba ikke er i tråd med folkeretten. «USAs angrep på Cuba er ikke i tråd med folkeretten og FN-pakten. Nå er det viktig å unngå en ytterligere eskalering av situasjonen. Vi oppfordrer USA og Cuba til å løse",
+      "date_label": "28.12.2026",
+      "timestamp": 1798461209
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Sverige og Tyskland oppfordrer til deeskalering",
+      "url": "https://www.nrk.no/nyheter/sverige-og-tyskland-oppfordrer-til-deeskalering--1.18098656",
+      "summary": "Sveriges utenriksminister Ebba Busch oppfordrer til rask deeskalering i kjølvannet av det amerikanske angrepet på Cuba. Samtidig påpeker hun at det cubanske regimet fortsetter å undertrykke sin befolkning og krenke menneskerettigheter og grunnleggende friheter",
+      "date_label": "28.12.2026",
+      "timestamp": 1798460533
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Brann førte til at bygning kollapset",
+      "url": "https://www.nrk.no/nyheter/brann-forte-til-at-bygning-kollapset--1.18098652",
+      "summary": "En brann brøt ut i de øverste etasjene i en boligbygning i den vesttyske byen Leverkusen før en eksplosjon fikk den til å kollapse. Det meldte lokalavisen Kölner Stadt-Anzeiger mandag, og viste til kilder nær etterforskningen, skriver Reuters. Minst én person ",
+      "date_label": "28.12.2026",
+      "timestamp": 1798459894
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798459620
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flere land ber FN komme på banen etter angrepet på Cuba",
+      "url": "https://www.nrk.no/nyheter/flere-land-ber-fn-komme-pa-banen-etter-angrepet-pa-cuba-1.18098644",
+      "summary": "Frankrikes president Emmanuel Macron sier USAs angrep mot Cuba er et brudd på folkeretten. Samtidig oppfordrer han Cubas regjering til å «anerkjenne det cubanske folkets håp om frihet og velstand». Også Sør-Afrika anklager USA for å bryte folkeretten og ber FN",
+      "date_label": "28.12.2026",
+      "timestamp": 1798458878
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Én skadd på Cuba",
+      "url": "https://www.nrk.no/nyheter/en-skadd-pa-cuba--1.18098643",
+      "summary": "Cubas president Miguel Diaz-Canel beskriver nattens amerikanske angrep som begrenset, og opplyser at én person ble såret. Ifølge Diaz-Canel har Cuba verken offensive våpen som kan angripe USA, ei heller planer om å anskaffe slike våpen. (NTB)",
+      "date_label": "28.12.2026",
+      "timestamp": 1798456753
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Cubas ambassade kaller USAs angrep for brudd på folkeretten",
+      "url": "https://www.nrk.no/nyheter/cubas-ambassade-kaller-usas-angrep-for-brudd-pa-folkeretten-1.18098637",
+      "summary": "Cubas ambassade i Oslo skriver i en uttalelse om angrepet mot anlegget på havnen i Havanna at «Dette feige angrepet utgjør en uberettiget aggresjonshandling og et grovt brudd på folkeretten og FN-pakten. Det er et uakseptabelt angrep på Cubas suverenitet og te",
+      "date_label": "28.12.2026",
+      "timestamp": 1798456609
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798455533
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Lagde rådhuset av pepperkakedeig – ser du den spesielle detaljen?",
+      "url": "https://www.jarlsbergavis.no/lagde-radhuset-av-pepperkakedeig-ser-du-den-spesielle-detaljen/s/80-26-22708",
+      "summary": "Lucas (9) og Andreas (13) tok julebaksten til et nytt nivå i år. Har du et julebilde du vil dele med Jarlsberg-leserne?",
+      "date_label": "28.12.2026",
+      "timestamp": 1798452794
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798450535
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798449952
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798446563
+    },
+    {
+      "source": "NRK Norge",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nå kan du stemme fram Årets trønder 2026",
+      "url": "https://www.nrk.no/artikkel/na-kan-du-stemme-fram-arets-tronder-2026-1535906",
+      "summary": "",
+      "date_label": "28.12.2026",
+      "timestamp": 1798445602
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "date_label": "28.12.2026",
+      "timestamp": 1798442127
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -31,16 +361,6 @@
       "summary": "Minst tre mennesker er drept i russiske angrep mot byen Zaporizjzja sør i Ukraina, opplyser den regionale militæradministrasjonen Det russiske militæret har angrepet transformatorstasjoner i den ukrainske byen Mykolajiv og i regionen rundt, samt i byen Zaporiz",
       "date_label": "28.12.2026",
       "timestamp": 1798435318
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "date_label": "28.12.2026",
-      "timestamp": 1798433561
     },
     {
       "source": "Jarlsberg Avis",
@@ -171,16 +491,6 @@
       "summary": "Radomir Saicic (65) vant presidentvalget i Serbia søndag, det bekrefter valgmyndigheten i landet. – Jeg tror alle som har stemt ønsker å se et bedre Serbia, sa Saicic. Når nesten 98 prosent av stemmene er talt opp, har Saicic fått en oppslutning på 84,7 prosen",
       "date_label": "28.12.2026",
       "timestamp": 1798420265
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "You don't need a receipt - your rights to return Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "date_label": "28.12.2026",
-      "timestamp": 1798418730
     },
     {
       "source": "BBC Technology",
@@ -943,6 +1253,16 @@
       "timestamp": 1798283100
     },
     {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Holmestrand kommune ut av samarbeidet: – 300.000 kroner er penger vi kan bruke på andre ting lokalt",
+      "url": "https://www.sandeavis.no/holmestrand-kommune-ut-av-samarbeidet-300-000-kroner-er-penger-vi-kan-bruke-pa-andre-ting-lokalt/s/80-26-22248",
+      "summary": "Få lokale bedrifter innen overnatting, servering, kultur og andre besøksnæringer, er begrunnelsen for at Holmestrand kommune har avsluttet samarbeidet med reiselivsselskapet Visit Vestfold. Kommunen sparer også 300.000 kroner i året på å droppe medlemskapet.",
+      "date_label": "26.12.2026",
+      "timestamp": 1798283100
+    },
+    {
       "source": "BBC Business",
       "category": "okonomi",
       "topic": "okonomi",
@@ -1363,21 +1683,21 @@
       "timestamp": 1798178277
     },
     {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Kjørte i motsatt kjøreretning på E18",
-      "url": "https://www.jarlsbergavis.no/kjorte-i-motsatt-kjoreretning-pa-e18/s/80-57-92569",
-      "summary": "",
-      "date_label": "25.12.2026",
-      "timestamp": 1798177133
-    },
-    {
       "source": "Sande Avis",
       "category": "holmestrand",
       "topic": "lokalt",
       "title": "Kjørte i motsatt kjøreretning på E18",
       "url": "https://www.sandeavis.no/kjorte-i-motsatt-kjoreretning-pa-e18/s/80-57-92569",
+      "summary": "",
+      "date_label": "25.12.2026",
+      "timestamp": 1798177133
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Kjørte i motsatt kjøreretning på E18",
+      "url": "https://www.jarlsbergavis.no/kjorte-i-motsatt-kjoreretning-pa-e18/s/80-57-92569",
       "summary": "",
       "date_label": "25.12.2026",
       "timestamp": 1798177133
@@ -3681,326 +4001,6 @@
       "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
       "date_label": "21.12.2026",
       "timestamp": 1797849808
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Dømt til 21 års forvaring for drap",
-      "url": "https://www.nrk.no/nyheter/domt-til-21-ars-forvaring-for-drap-1.18097904",
-      "summary": "Frostating lagmannsrett har forkastet anken til Jørn Andersen over dommen for drapet på Marita Løfshus Haugen. Dermed står dommen på 21 års forvaring som han fikk i tingretten. Tobarnsmoren Marita Løfshus Haugen ble drept 13. desember 2025. Andersen er tidlige",
-      "date_label": "21.12.2026",
-      "timestamp": 1797847051
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797846089
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Rune Støstad ny landbruksminister",
-      "url": "https://www.nrk.no/nyheter/rune-stostad-ny-landbruksminister-1.18097871",
-      "summary": "Rune Støstad erstatter Nils Kristen Sandtrøen som landbruksminister. Det opplyser regjeringen. – Det er ingen dramatikk. Det er et veldig planlagt og omforent skifte, sa statsminister Jonas Gahr Støre (Ap) til NRK mandag morgen.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797845922
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797845314
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Nå gjør de endringer – sjekk når de henter søpla di",
-      "url": "https://www.sandeavis.no/na-gjor-de-endringer-sjekk-nar-de-henter-sopla-di/s/80-72-11070",
-      "summary": "Det var nok flere som fikk seg en overraskelse da søpla ble hentet lørdag.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797843709
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Lokale artister fylte kommunelokalet i Sande til randen",
-      "url": "https://www.sandeavis.no/lokale-artister-fylte-kommunelokalet-i-sande-til-randen/s/80-72-11040",
-      "summary": "",
-      "date_label": "21.12.2026",
-      "timestamp": 1797842287
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Statsministeren varsler endringer i regjeringen",
-      "url": "https://www.nrk.no/nyheter/statsministeren-varsler-endringer-i-regjeringen-1.18097870",
-      "summary": "Det varsler Statsministerens kontor. Endringene vil bli gjort i statsråd klokken 11.00. Det er ikke kjent hvilke endringer det er snakk om.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797840732
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Holmestranding vant 1 million: – Det er en veldig god følelse. Det er første gang jeg opplever å vinne noe",
-      "url": "https://www.jarlsbergavis.no/holmestranding-ble-lotto-millionar-det-er-en-veldig-god-folelse-det-er-forste-gang-jeg-opplever-a-vinne-noe/s/80-26-21696",
-      "summary": "En mann i 40-årene fra Holmestrand var blant de heldige som ble millionvinner under Norsk Tippings Supertrekning lørdag kveld.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797839823
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Kritisk skadd etter trafikkulykke i Rogaland",
-      "url": "https://www.nrk.no/nyheter/kritisk-skadd-etter-trafikkulykke-i-rogaland-1.18097866",
-      "summary": "Ein person er kritisk skadd, og tatt med til Stavanger universitetssjukehus med luftambulanse etter en front-mot-front-ulykke på Jærvegen. Det var en personbil og en lastebil som kolliderte i Klepp kommune.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797839539
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797837904
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797834280
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Ikea rammet av datalekkasje",
-      "url": "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865",
-      "summary": "Møbelselskapet Ikea er remmet av et datainnbrudd som berører kunder over hele verden. Norske kunder er blant de som er rammet. Det er Programvareselskapet Yotpo som har fått et datainnbrudd. Selskapet leverer blant annet tjenester til Ikea. – Avhengig av nettb",
-      "date_label": "21.12.2026",
-      "timestamp": 1797833914
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797833407
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Controversial park homes fee could be scrapped",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797832746
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Hundreds given free meals at Christmas event",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
-      "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797832189
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797830951
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "China detains 60 people in diseased pork scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797829606
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797829017
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "The Four Seasons-vokalist Frankie Valli er død",
-      "url": "https://www.nrk.no/nyheter/the-four-seasons-vokalist-frankie-valli-er-dod-1.18097856",
-      "summary": "Vokalisten i The Four Seasons Frankie Valli er død 92 år gammel, melder flere amerikanske medier. Valli var kjent for sin falsettsang på 1960-tallshiter som «Sherry» og «Rag Doll», som senere fikk nytt liv i musikalen og filmen «Jersey Boys», skriver Reuters.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797828409
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Hva blir fremtiden til det gamle rådhuset? Nå skal flere alternativer utredes",
-      "url": "https://www.jarlsbergavis.no/hva-blir-fremtiden-til-det-gamle-radhuset-na-skal-flere-alternativer-utredes/s/80-26-20944",
-      "summary": "Kommunestyret landet ikke hva det gamle rådhuset skal brukes til. Nå skal både kommunens egne behov og andre muligheter, som kulturhus, boliger og næringsvirksomhet, utredes.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797827400
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Vi trenger ikke fjerne tradisjonene våre for å gi plass til mangfold",
-      "url": "https://www.jarlsbergavis.no/vi-trenger-ikke-fjerne-tradisjonene-vare-for-a-gi-plass-til-mangfold/o/80-26-21390",
-      "summary": "Frida B. Borgen svarer på Ann Elisabeth Johansens innlegg nylig om skolegudstjenester.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797827100
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "To isbjørner skutt på Island",
-      "url": "https://www.nrk.no/nyheter/to-isbjorner-skutt-pa-island-1.18097855",
-      "summary": "To isbjørner er felt på halvøya Skagi nordvest på Island, ifølge kringkasteren RÚV. De ble først observert nær gården Tjörn søndag. Den ene isbjørnen, en unge, ble skutt midt på dagen. Letingen etter den andre isbjørnen, som ble beskrevet som større og trolig ",
-      "date_label": "21.12.2026",
-      "timestamp": 1797825523
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Åtte skutt og drept i Colombia",
-      "url": "https://www.nrk.no/nyheter/atte-skutt-og-drept-i-colombia-1.18097849",
-      "summary": "Åtte personer ble skutt og drept, to av dem barn, og syv andre personer såret i Colombia søndag, skriver NTB. Hendelsen skjedde da væpnede menn åpnet ild mot en gruppe mennesker i kommunen Quinchia i departementet Risaralda, som for øvrig er et område som er k",
-      "date_label": "21.12.2026",
-      "timestamp": 1797825160
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797823239
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "E134 stengt etter lastebilvelt i Ullensvang",
-      "url": "https://www.nrk.no/nyheter/e134-stengt-etter-lastebilvelt-i-ullensvang-1.18097850",
-      "summary": "E134 Haukelivegen er stengt ved Austmannalia i Ullensvang etter at en lastebil kjørte delvis utfor veien og veltet tidlig mandag morgen. Vest politidistrikt opplyser at ingen personer er skadet, men at veien vil forbli stengt i lang tid fordi ryddearbeidet er ",
-      "date_label": "21.12.2026",
-      "timestamp": 1797822735
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797821327
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "To personer pågrepet etter mulig knivstikking",
-      "url": "https://www.nrk.no/nyheter/to-personer-pagrepet-etter-mulig-knivstikking-1.18097847",
-      "summary": "To personer er pågrepet etter det politiet beskriver som en mulig knivstikking i Sandefjord søndag kveld. – Politiet jobber med tekniske og taktiske etterforskningsskritt, og det er pågrepet to personer i saken. Det er foreløpig ukjent helsetilstand på fornærm",
-      "date_label": "21.12.2026",
-      "timestamp": 1797818896
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Denne juletradisjonen setter Karina (36) stor pris på: – Bruker timevis",
-      "url": "https://www.sandeavis.no/denne-juletradisjonen-setter-karina-36-stor-pris-pa-bruker-timevis/s/80-72-5214",
-      "summary": "Sande Avis har spurt et utvalg sandesokninger om deres juletradisjoner. I dag er det Nille-butikkleder Karina Lumi Kopsa som svarer.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797818400
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Dødstallet stiger etter flom i Ecuador",
-      "url": "https://www.nrk.no/nyheter/dodstallet-stiger-etter-flom-i-ecuador-1.18097846",
-      "summary": "Antallet døde har steget til 19 etter en kraftig flom i Ecuador før helgen, skriver NTB: I tillegg er en person fortsatt savnet i kystbyen San Vicente. Det opplyser myndighetene i det søramerikanske landet. San Vicente og den nærliggende havnebyen Manta ble ra",
-      "date_label": "21.12.2026",
-      "timestamp": 1797817706
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "To skip i brann i Hormuzstredet",
-      "url": "https://www.nrk.no/nyheter/to-skip-i-brann-i-hormuzstredet-1.18097845",
-      "summary": "To skip i Hormuzstredet er blitt truffet av prosjektiler som utløste brann om bord, opplyser det britiske senteret for maritim sikkerhet (UKMTO) i to ulike meldinger på X natt til mandag. Det er snakk om et bulkskip og et tankskip, og i begge tilfellene førte ",
-      "date_label": "21.12.2026",
-      "timestamp": 1797816703
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Starship-oppskyting utsatt",
-      "url": "https://www.nrk.no/nyheter/starship-oppskyting-utsatt-1.18097843",
-      "summary": "Nytt oppskytingsforsøk er planlagt mandag etter at en drivstofflekkasje og dårlig vær stanset søndagens planlagte SpaceX-oppskyting av gigantraketten Starship. Verdens største og kraftigste rakett var nesten tanket halvveis opp søndag ettermiddag da det SpaceX",
-      "date_label": "21.12.2026",
-      "timestamp": 1797813255
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-      "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
-      "date_label": "21.12.2026",
-      "timestamp": 1797812902
     }
   ]
 }
