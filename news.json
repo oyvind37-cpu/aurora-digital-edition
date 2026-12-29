@@ -1,7 +1,177 @@
 {
-  "updated": "2026-12-29T15:59:03Z",
+  "updated": "2026-12-29T22:07:56Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798582018
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798580072
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "USA forlenger flyforbodet over Cuba",
+      "url": "https://www.nrk.no/nyheter/usa-forlenger-flyforbodet-over-cuba-1.18098940",
+      "summary": "USA utvidar forbodet mot amerikanske kommersielle flygingar over Cuba. Forbodet blei først forlenga til klokka 20 norsk tid tysdag, men blei seinare utvida til same tid onsdag kveld. Grunnen til at forbodet er innført er USAs angrep på Cuba natt til måndag. EU",
+      "date_label": "29.12.2026",
+      "timestamp": 1798577255
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798576858
+    },
+    {
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798576200
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Kontroll på brann i propantank ved hotell",
+      "url": "https://www.nrk.no/nyheter/kontroll-pa-brann-i-propantank-ved-hotell-1.18098938",
+      "summary": "Brannvesenet har flytta propantanken som brann utanfor eit hotell i Øygarden, melder politiet. Det er snakk om ei 10 kilos komposittflaske med propan som sto utandørs. Brannvesenet vil la gassen brenne ut kontrollert i god avstand til bygget. Dei rundt 150 per",
+      "date_label": "29.12.2026",
+      "timestamp": 1798574541
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "FBI etterforskar hacking av Googles KI-modell",
+      "url": "https://www.nrk.no/nyheter/fbi-etterforskar-hacking-av-googles-ki-modell-1.18098937",
+      "summary": "Hackarar kan ha klart å få tak i delar av koden til Googles KI-modell Gemini 4 Carbon, melder Reuters. Google omtalar modellen som deira kraftigaste KI-modell, med eigenskapar innan datasikkerheit, programmering og vitskapleg resonnering. Selskapet trur ikkje ",
+      "date_label": "29.12.2026",
+      "timestamp": 1798573952
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798572398
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Evakuerer hotell etter brann i ein propantank",
+      "url": "https://www.nrk.no/nyheter/evakuerer-hotell-etter-brann-i-ein-propantank-1.18098931",
+      "summary": "Rundt 150 personar er evakuert frå eit hotell i Øygarden etter at det begynte å brenne i ein propantank som står utanfor hotellet, melder politiet. Tanken skal stå i kort avstand frå hovudinngangen. Det er ikkje meldt om personskadar, og det er ikkje fare for ",
+      "date_label": "29.12.2026",
+      "timestamp": 1798571681
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Ein person mistenkt etter byggingskollaps i Tyskland",
+      "url": "https://www.nrk.no/nyheter/ein-person-mistenkt-etter-byggingskollaps-i-tyskland-1.18098907",
+      "summary": "Ein bebuar er mistenkt for å vere ansvarleg for at ei bustadblokk kollapsa i Leverkusen i Tyskland natt til måndag. Årsaka er ikkje stadfesta, men naboar høyrde eit stort smell like før bygningskollapsen. Den mistenkte er innlagd på sjukehus med kritiske skada",
+      "date_label": "29.12.2026",
+      "timestamp": 1798568281
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Vi klager og vil ha alt på stell, men helst uten å måtte fronte det selv",
+      "url": "https://www.jarlsbergavis.no/vi-klager-og-vil-ha-alt-pa-stell-men-helst-uten-a-matte-fronte-det-selv/o/80-26-21393",
+      "summary": "Vi har mye å irritere oss over. Men kanskje har vi det så godt at vi både har fått luksusproblemer og helst overlater kampen til andre?",
+      "date_label": "29.12.2026",
+      "timestamp": 1798567200
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798566840
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798566513
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Kantina blir ikke betjent – her må de fortsatt ta med maten selv",
+      "url": "https://www.jarlsbergavis.no/kantina-blir-ikke-betjent-her-ma-de-fortsatt-ta-med-maten-selv/s/80-26-23092",
+      "summary": "I førsteetasjen i det nye rådhuset i Holmestrand er det laget ei kantine som kommunen hadde ambisjon om at skulle være betjent. Dét blir den ikke – verken i privat eller kommunal regi.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798564200
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Hvem er dette? Test dine jule-kunnskaper her",
+      "url": "https://www.sandeavis.no/hvem-er-dette-test-dine-jule-kunnskaper-her/s/80-72-10933",
+      "summary": "Vet du hvem disse kjendisene er eller hvem som hadde hovedrollen i den omdiskuterte «julefilmen» Die Hard? Test deg selv i denne quizen!",
+      "date_label": "29.12.2026",
+      "timestamp": 1798563600
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798562673
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798561108
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
@@ -13,14 +183,14 @@
       "timestamp": 1798559559
     },
     {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "How the rivalry between the US and Cuba began",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
       "date_label": "29.12.2026",
-      "timestamp": 1798558063
+      "timestamp": 1798556568
     },
     {
       "source": "Jarlsberg Avis",
@@ -81,6 +251,16 @@
       "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "date_label": "29.12.2026",
       "timestamp": 1798552350
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "US strike on Havana in maps and images",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798551292
     },
     {
       "source": "NRK Siste",
@@ -356,6 +536,16 @@
       "source": "NRK Norge",
       "category": "norge",
       "topic": "norge",
+      "title": "Leteaksjon i Bymarka avsluttet",
+      "url": "https://www.nrk.no/trondelag/stor-leteaksjon-i-bymarka-i-trondheim-avsluttet-1.18098775",
+      "summary": "En omfattende leteaksjon har pågått i Bymarka etter at en kvinne i 30-årene ble meldt savnet av nær familie sent mandag kveld.",
+      "date_label": "29.12.2026",
+      "timestamp": 1798521599
+    },
+    {
+      "source": "NRK Norge",
+      "category": "norge",
+      "topic": "norge",
       "title": "Leteaksjon i Bymarka avsluttet – kvinne funnet død",
       "url": "https://www.nrk.no/trondelag/leteaksjon-i-bymarka-avsluttet-_-kvinne-funnet-dod-1.18098775",
       "summary": "En omfattende leteaksjon har pågått i Bymarka etter at en kvinne i 30-årene ble meldt savnet av nær familie sent mandag kveld.",
@@ -371,16 +561,6 @@
       "summary": "Det letes etter en person som ble meldt savna av nær familie sent mandag kveld. Politiet tror vedkommende kan befinne seg i Bymarka i Trondheim.",
       "date_label": "29.12.2026",
       "timestamp": 1798521599
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "date_label": "29.12.2026",
-      "timestamp": 1798521533
     },
     {
       "source": "Jarlsberg Avis",
@@ -3821,186 +4001,6 @@
       "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
       "date_label": "22.12.2026",
       "timestamp": 1797970414
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797969843
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Krister overtar stafettpinnen etter Christina",
-      "url": "https://www.jarlsbergavis.no/krister-overtar-stafettpinnen-etter-christina/s/80-26-21978",
-      "summary": "Etter snart fire år som Venstres representant i kommunestyret gir Christina Leverkus stafettpinnen videre. Krister Lundbo topper lista når Holmestrand Venstre går til valg i 2027.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797969600
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797962719
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Kommunen vil selge denne tomta – prisantydningen er 1,1 million",
-      "url": "https://www.jarlsbergavis.no/kommunen-vil-selge-denne-tomta-prisantydningen-er-1-1-million/s/80-26-21333",
-      "summary": "Holmestrand kommune har lagt ut en tomt på nesten 1,5 mål i Øvre Gausenvei for salg. Naboeiendommen ligger også ute på markedet. Den eies av Holmestrand boligstiftelse.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797962400
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797962286
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797961090
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "date_label": "22.12.2026",
-      "timestamp": 1797960089
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797959511
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Lei av ribbe og julekaker? Her kan du spise og drikke i Holmestrand i jula",
-      "url": "https://www.jarlsbergavis.no/lei-av-ribbe-og-julekaker-her-kan-du-spise-og-drikke-i-holmestrand-i-jula/s/80-26-20400",
-      "summary": "Selv om jula for mange handler om å sitte hjemme i pysjen med rester av julemiddagen, kan det også være utrolig hyggelig å komme seg ut av huset en tur.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797959400
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Hva kan du om juleskurker? - test deg i dagens quiz",
-      "url": "https://www.sandeavis.no/hva-kan-du-om-juleskurker-test-deg-i-dagens-quiz/s/80-72-9391",
-      "summary": "Vet du hva den mislykkede tryllekunstneren i «Frosty the Snowman» heter?",
-      "date_label": "22.12.2026",
-      "timestamp": 1797958800
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Trump-stiftelse sikret seg Røde-kors-bygning",
-      "url": "https://www.nrk.no/nyheter/trump-stiftelse-sikret-seg-rode-kors-bygning-1.18098097",
-      "summary": "Donald Trump sier stiftelsen hans har signert en kontrakt om å kjøpe Røde Kors-hovedkvarteret ved Det hvite hus. Det er presidentens bibliotekstiftelse som har sikret seg bygningen til en fjerdedel av markedsverdien. Røde Kors har holdt til i bygningen siden 1",
-      "date_label": "22.12.2026",
-      "timestamp": 1797958239
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797957668
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Maradonas lege dømt til fengsel",
-      "url": "https://www.nrk.no/nyheter/maradonas-lege-domt-til-fengsel-1.18098077",
-      "summary": "En argentinsk domstol har dømt Diego Maradonas lege til fengsel i 10 år. Leopoldo Luque var sammen med seks andre tiltalt for ulike forhold knyttet til fotballheltens død i 2020. Maradona døde 25. november 2020, 60 år gammel. Han var da under rehabilitering et",
-      "date_label": "22.12.2026",
-      "timestamp": 1797953411
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797951731
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Vi heier på tiltakene – nå må politikerne og fylket sikre skoleveien",
-      "url": "https://www.jarlsbergavis.no/vi-heier-pa-tiltakene-na-ma-politikerne-og-fylket-sikre-skoleveien/o/80-26-22260",
-      "summary": "Høsten har bydd på store utfordringer for skolebarna i Hof. Vestfold fylkeskommune svarer ryddig og erkjenner alvoret – nå forventer vi at både Vestfold fylkeskommune og politikerne følger opp.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797951154
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "date_label": "22.12.2026",
-      "timestamp": 1797950308
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Går til søksmål mot Roblox",
-      "url": "https://www.nrk.no/nyheter/gar-til-soksmal-mot-roblox-1.18098076",
-      "summary": "Det amerikanske forbrukertilsynet (FTC) og flere delstater går til søksmål mot spillplattformen Roblox. De anklager plattformen for å utsette barn for seksuelle overgrep, bryte barns rett til privatliv og for villedende sikkerhetsinnstillinger. Roblox brukes a",
-      "date_label": "22.12.2026",
-      "timestamp": 1797948370
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "date_label": "22.12.2026",
-      "timestamp": 1797944255
     }
   ]
 }
