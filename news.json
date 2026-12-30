@@ -1,14 +1,254 @@
 {
-  "updated": "2026-12-30T02:46:50Z",
+  "updated": "2026-12-30T09:57:12Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798624451
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Zelenskyj: Russland avfyrte 55 raketter og 350 droner",
+      "url": "https://www.nrk.no/nyheter/zelenskyj_-russland-avfyrte-55-raketter-og-350-droner-1.18098978",
+      "summary": "Russland angrep natt til onsdag Ukrainas energiinfrastruktur med 55 raketter og rundt 350 droner, ifølge president Volodymyr Zelenskyj. Presidenten advarer om at faren for nye rakettangrep fortsetter resten av dagen. Angrepet skjedde bare timer før en kort nyt",
+      "date_label": "30.12.2026",
+      "timestamp": 1798623828
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Minst tre drept og elleve såret i ukrainsk angrep i Kursk",
+      "url": "https://www.nrk.no/nyheter/minst-tre-drept-og-elleve-saret-i-ukrainsk-angrep-i-kursk-1.18098976",
+      "summary": "Minst tre personer er drept og elleve såret i et ukrainsk angrep i Kursk-regionen i Russland, opplyser guvernør Aleksandr Khinsjtejn, ifølge Reuters.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798622342
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "For idrettslaget er fyrverkeri-salget gull verdt",
+      "url": "https://www.jarlsbergavis.no/for-idrettslaget-er-fyrverkeri-salget-gull-verdt/s/80-26-23131",
+      "summary": "Brannvesenet gir tommelen opp til Gullhaug Idrettslags fyrverkeriutsalg ved Hvitstein.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798622293
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Norges Bank går fra kronesalg til kronekjøp",
+      "url": "https://www.nrk.no/nyheter/norges-bank-gar-fra-kronesalg-til-kronekjop-1.18098972",
+      "summary": "Etter fire måneder med kronesalg skal Norges Bank kjøpe netto 324 millioner norske kroner hver handledag i januar. Fra september til og med 11. desember solgte sentralbanken netto 176 millioner kroner per handledag. Det innebærer en endring på 500 millioner kr",
+      "date_label": "30.12.2026",
+      "timestamp": 1798622135
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nye EU-regler gir flypassasjerer flere rettigheter",
+      "url": "https://www.nrk.no/nyheter/nye-eu-regler-gir-flypassasjerer-flere-rettigheter-1.18098971",
+      "summary": "Flyselskapene får ikke lenger kansellere returbilletten dersom du ikke benytter utreisebilletten. Det er en av flere endringer EU innfører neste år. Flyselskapene må også oppgi billettprisen med håndbagasje før bestilling. De kan fortsatt tilby billigere bille",
+      "date_label": "30.12.2026",
+      "timestamp": 1798619344
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798619119
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "15 år gammel jente tiltalt for drap i Stockholm",
+      "url": "https://www.nrk.no/nyheter/15-ar-gammel-jente-tiltalt-for-drap-i-stockholm-1.18098969",
+      "summary": "I Sverige er en 15 år gammel jente er tiltalt for drapet på en 17 år gammel gutt i Vårby sør i Stockholm i mars, opplyser svensk påtalemyndighet i en pressemelding. Jenta mistenkes for å ha avfyrt flere skudd mot 17-åringen, som ikke skal ha vært det egentlige",
+      "date_label": "30.12.2026",
+      "timestamp": 1798619094
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Tyrkia: Russiske luftvernsystemer har forlatt landet",
+      "url": "https://www.nrk.no/nyheter/tyrkia_-russiske-luftvernsystemer-har-forlatt-landet-1.18098967",
+      "summary": "Tyrkias russiske S-400-luftvernsystemer har forlatt landet, Tyrkias forsvarsdepartement onsdag, ifølge Reuters. Departementet legger til at den tyrkiske forsvarsministeren har sendt et brev om overføringen til USAs forsvarsminister Pete Hegseth. Tyrkia kjøpte ",
+      "date_label": "30.12.2026",
+      "timestamp": 1798618687
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Stoltenberg åpner for å bruke mer enn 3 prosent i dårlige år",
+      "url": "https://www.nrk.no/nyheter/stoltenberg-apner-for-a-bruke-mer-enn-3-prosent-i-darlige-ar-1.18098965",
+      "summary": "Finansminister Jens Stoltenberg (Ap) åpner for å bruke mer enn 3 prosent av oljefondet i år med børsfall. Det kom frem i et intervju i Nyhetsmorgen onsdag. Hver fjerde krone i statsbudsjettet kommer fra oljefondet. Det gjør oss sårbare for børsfall, mener fina",
+      "date_label": "30.12.2026",
+      "timestamp": 1798617683
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+      "date_label": "30.12.2026",
+      "timestamp": 1798616068
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Køene i sikkerhetskontrollen på Oslo lufthavn har avtatt",
+      "url": "https://www.nrk.no/nyheter/koene-i-sikkerhetskontrollen-pa-oslo-lufthavn-har-avtatt-1.18098964",
+      "summary": "Onsdag morgen meldte VG om lange køer i sikkerhetskontrollen på Oslo lufthavn. Nå meldes det om at køene har avtatt. – Køene har avtatt, og vi har normal flyt i sikkerhetskontrollen på Oslo lufthavn, sier pressevakt Camilla Haugen Valla i Avinor til NTB. Avino",
+      "date_label": "30.12.2026",
+      "timestamp": 1798615744
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Norges nettoeksport av strøm ned nær 80 prosent",
+      "url": "https://www.nrk.no/nyheter/norges-nettoeksport-av-strom-ned-naer-80-prosent-1.18098963",
+      "summary": "Norges nettoeksport av strøm ligger an til å bli den laveste siden 2019. Nedgangen fra i fjor er på nær 80 prosent, skriver Energi og Klima. I fjor eksporterte Norge 22,8 terawattimer (TWh) mer strøm enn vi importerte. I år ligger nettoeksporten an til å ende ",
+      "date_label": "30.12.2026",
+      "timestamp": 1798614676
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798614560
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Young people have 'important part' in politics",
+      "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+      "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798612701
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nå er det mulig å stå på venteliste hos fem fastleger samtidig",
+      "url": "https://www.nrk.no/nyheter/na-er-det-mulig-a-sta-pa-venteliste-hos-fem-fastleger-samtidig-1.18098960",
+      "summary": "Innbyggere som ønsker å bytte fastlege, kan fremover stå på venteliste hos opptil fem leger samtidig, opplyser Helse- og omsorgsdepartementet i en pressemelding. Tidligere har det kun vært mulig å stå på én venteliste av gangen. Helseminister Jan Christian Ves",
+      "date_label": "30.12.2026",
+      "timestamp": 1798612049
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798611002
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798610725
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Én drept i russiske angrep mot Ukraina",
+      "url": "https://www.nrk.no/nyheter/en-drept-i-russiske-angrep-mot-ukraina-1.18098958",
+      "summary": "Én person er drept og fem såret etter russiske angrep med med ballistiske missiler og droner mot Kyiv og flere andre ukrainske byer natt til onsdag. I Kyiv traff en rakett en bygning for sosiale tjenester, mens vrakrester falt ned over et garasjeanlegg, opplys",
+      "date_label": "30.12.2026",
+      "timestamp": 1798610705
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Åtte døde etter boligkollaps i Tyskland",
+      "url": "https://www.nrk.no/nyheter/atte-dode-etter-boligkollaps-i-tyskland-1.18098957",
+      "summary": "Redningsarbeidere hentet natt til onsdag ut tre nye dødsofre etter at en boligblokk kollapset i Leverkusen mandag, melder det tyske nyhetsbyrået DPA. Onsdag morgen ble nok en omkommet person hentet ut. Dermed er totalt åtte personer bekreftet omkommet. Fire pe",
+      "date_label": "30.12.2026",
+      "timestamp": 1798609645
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798606921
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Kraftig konkurshopp i Holmestrand i 2026: Flere profilerte bedrifter forsvant",
+      "url": "https://www.jarlsbergavis.no/kraftig-konkurshopp-i-holmestrand-i-2026-flere-profilerte-bedrifter-forsvant/s/80-26-23041",
+      "summary": "Antall konkursåpninger i kommunen økte med hele 60 prosent fra 2025 til 2026. Bygg og anlegg ble hardest rammet, men også servering og lokale merkevarer merket et tøft år.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798605600
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798602225
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "date_label": "30.12.2026",
+      "timestamp": 1798601511
+    },
     {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
       "title": "Husbrann i Rosendal",
       "url": "https://www.nrk.no/nyheter/husbrann-i-rosendal-1.18098949",
-      "summary": "Brannvesenet jobber med å slukke en brann i et trebygg i Rosendal i Vestland. Det er ikke meldt om noen er skadet, opplyser Vest politidistrikt i politiloggen klokken 02.45 natt til onsdag. Fem personer er evakuert. – Bygget anses som tapt. Jobber med å hindre",
+      "summary": "Brannvesenet jobber med å slukke en brann i et trebygg i Rosendal i Vestland. Det er ikke meldt om at noen er skadet, opplyser Vest politidistrikt i politiloggen klokken 02.45 natt til onsdag. Fem personer er evakuert. – Bygget anses som tapt, opplyser Stian K",
       "date_label": "30.12.2026",
       "timestamp": 1798598308
     },
@@ -21,16 +261,6 @@
       "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
       "date_label": "30.12.2026",
       "timestamp": 1798597716
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "date_label": "30.12.2026",
-      "timestamp": 1798596438
     },
     {
       "source": "BBC World",
@@ -73,22 +303,12 @@
       "timestamp": 1798594391
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "date_label": "30.12.2026",
-      "timestamp": 1798593688
-    },
-    {
       "source": "NRK Siste",
       "category": "norge",
       "topic": "norge",
       "title": "Trump: USAs tålmodighet med Cuba er ikke ubegrenset",
       "url": "https://www.nrk.no/nyheter/trump_-usas-talmodighet-med-cuba-er-ikke-ubegrenset-1.18098948",
-      "summary": "Det sier USAs president Donald Trump, melder Reuters. Uttalelsen kom i forbindelse med et toppmøte med flere latinamerikanske ledere på Mar-a-Lago natt til onsdag. Trump sier utenriksinister Marco Rubio er i kontakt med cubanske embetsfolk.",
+      "summary": "Det sier USAs president Donald Trump, melder Reuters. Uttalelsen kom i forbindelse med et toppmøte med flere latinamerikanske ledere på Mar-a-Lago natt til onsdag. Trump sier utenriksminister Marco Rubio er i kontakt med cubanske embetsfolk.",
       "date_label": "30.12.2026",
       "timestamp": 1798592819
     },
@@ -101,16 +321,6 @@
       "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
       "date_label": "30.12.2026",
       "timestamp": 1798592629
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-      "date_label": "30.12.2026",
-      "timestamp": 1798591622
     },
     {
       "source": "NRK Siste",
@@ -3791,216 +4001,6 @@
       "summary": "Etter snart en måned med streik kjenner Tine (33) at nok er nok.",
       "date_label": "23.12.2026",
       "timestamp": 1798011888
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "280 ansatte får opptil en halv million etter arbeidsrettssak",
-      "url": "https://www.nrk.no/nyheter/280-ansatte-far-opptil-en-halv-million-etter-arbeidsrettssak-1.18098154",
-      "summary": "280 ansatte i velferdsaktøren Humana får til sammen 51 millioner kroner i etterbetaling etter at de vant fram i Arbeidsretten. Saken startet i 2023, da arbeidsgiveren sa opp en særavtale, samtidig som de ansatte fortsatt å jobbe i såkalt medleverturnus, skrive",
-      "date_label": "23.12.2026",
-      "timestamp": 1798011342
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Kenya erklærer at ebolautbrudd er over",
-      "url": "https://www.nrk.no/nyheter/kenya-erklaerer-at-ebolautbrudd-er-over-1.18098153",
-      "summary": "Etter seks uker uten nye smittetilfeller erklærer Kenyas helsemyndigheter at ebolautbruddet i landet er over. Utbruddet av ebola i Kenya startet i oktober, og ni tilfeller er bekreftet. To av pasientene døde. Samtidig er det rapportert inn over 13.000 smitteti",
-      "date_label": "23.12.2026",
-      "timestamp": 1798009698
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Minst ti drept i nye angrep før våpenhvile i Ukraina",
-      "url": "https://www.nrk.no/nyheter/minst-ti-drept-i-nye-angrep-for-vapenhvile-i-ukraina-1.18098151",
-      "summary": "Minst ti mennesker er drept i russiske angrep mot Ukraina, kort tid før julens våpenhvile trer i kraft. Samtidig melder Russland at de har skutt ned 850 ukrainske droner. I Kyiv er to personer funnet døde etter to separate missilangrep, skriver nødetatene på T",
-      "date_label": "23.12.2026",
-      "timestamp": 1798009301
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Cost of living squeeze hitting foodbank donations",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
-      "date_label": "23.12.2026",
-      "timestamp": 1798006148
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Fire kjørte for fort – én hadde ikke lov til å kjøre",
-      "url": "https://www.jarlsbergavis.no/fire-kjorte-for-fort-n-hadde-ikke-lov-til-a-kjore/s/80-26-22297",
-      "summary": "UP grep inn mot bilførere to steder i Holmestrand tirsdag kveld.",
-      "date_label": "23.12.2026",
-      "timestamp": 1798004854
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "To drept i amerikansk angrep mot båt i Karibia",
-      "url": "https://www.nrk.no/nyheter/to-drept-i-amerikansk-angrep-mot-bat-i-karibia-1.18098146",
-      "summary": "To personer er drept i et amerikansk angrep mot en hurtigbåt i Karibia, opplyser det amerikanske militæret. – To narkoterrorister ble drept i operasjonen, står det i en uttalelse på X fra den amerikanske sørkommandoen (Southcom), som har ansvar for USAs militæ",
-      "date_label": "23.12.2026",
-      "timestamp": 1798000363
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Får Jarlsbergs juleblomst: Lars er ildsjelen som sprer varme",
-      "url": "https://www.jarlsbergavis.no/far-jarlsbergs-juleblomst-lars-er-ildsjelen-som-sprer-varme/s/80-26-21867",
-      "summary": "«Alma» og «Eira» har blitt en het suksess der de ligger innbydende ved bølgebryteren. Alt ligger an til at før desember er over, er over 15.000 besøk blitt registrert for de to badstuene i år. Lars Grov er en av ildsjelene som sørger for at stadig flere får sa",
-      "date_label": "23.12.2026",
-      "timestamp": 1798000200
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "50 Cent benådet i New York",
-      "url": "https://www.nrk.no/nyheter/50-cent-benadet-i-new-york-1.18098145",
-      "summary": "Den amerikanske rapperen 50 Cent er benådet av New Yorks guvernør Kathy Hochul for to gamle narkotikadommer, skriver NTB. 51-åringen ble dømt for narkotikabesittelse og forsøk på narkotikahandel da han var 19 år gammel. De to dommene fortsatte å forfølge ham g",
-      "date_label": "23.12.2026",
-      "timestamp": 1797999722
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Taliban: Tolv drept i pakistansk luftangrep",
-      "url": "https://www.nrk.no/nyheter/taliban_-tolv-drept-i-pakistansk-luftangrep-1.18098139",
-      "summary": "Minst tolv personer er drept og 20 andre såret i et pakistansk luftangrep i Afghanistan, ifølge Taliban-regjeringen. – Tolv sivile er blitt martyrer. Flesteparten av dem var kvinner og barn, sier den afghanske Taliban-regjeringens talsmann Hamdullah Fitra i en",
-      "date_label": "23.12.2026",
-      "timestamp": 1797999649
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Tog sporet av i Tokyo",
-      "url": "https://www.nrk.no/nyheter/tog-sporet-av-i-tokyo-1.18098136",
-      "summary": "Fem personer ble skadet da et tog sporet av i Tokyo onsdag. Avsporingen skjedde mellom stasjonene Oshiage og Keisei-Yahiro, øst i Tokyo, onsdag. Redningsarbeidere bisto passasjerer med å klyve ut av vognene. Slike hendelser er sjeldne i Japan, et land kjent fo",
-      "date_label": "23.12.2026",
-      "timestamp": 1797999137
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Hus overtent i Sarpsborg",
-      "url": "https://www.nrk.no/nyheter/hus-overtent-i-sarpsborg-1.18098137",
-      "summary": "En beboer og to hunder ble evakuert da det brøt ut brann i en enebolig i Sarpsborg. Grunnet røyk har politiet oppfordret folk i området til å lukke dører og vinduer, ifølge NTB. Øst politidistrikt meldte om brannen på Borgenhaugen rett før klokka 3 natt til on",
-      "date_label": "23.12.2026",
-      "timestamp": 1797995618
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "date_label": "23.12.2026",
-      "timestamp": 1797994982
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Denne julesangen blir Joakim aldri lei: – Når den sangen starter, kjenner jeg at nå er det jul",
-      "url": "https://www.sandeavis.no/denne-julesangen-blir-joakim-aldri-lei-nar-den-sangen-starter-kjenner-jeg-at-na-er-det-jul/s/80-72-5436",
-      "summary": "Sande Avis har spurt et utvalg sandesokninger om deres juletradisjoner. I dag er det kiropraktor Joakim Hempel som svarer.",
-      "date_label": "23.12.2026",
-      "timestamp": 1797991200
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Clint Eastwood er død",
-      "url": "https://www.nrk.no/nyheter/clint-eastwood-er-dod-1.18098135",
-      "summary": "Den amerikanske Hollywood-stjenen Clint Eastwood er død 96 år gammel, melder The New York Times. Han døde i hjemmet sitt i Carmel i California. Det bekrefter familiens talskvinne overfor avisen. Eastwood markerte seg både foran og bak kamera gjennom flere tiår",
-      "date_label": "23.12.2026",
-      "timestamp": 1797990223
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "date_label": "23.12.2026",
-      "timestamp": 1797988737
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "date_label": "23.12.2026",
-      "timestamp": 1797986186
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "date_label": "23.12.2026",
-      "timestamp": 1797985468
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-      "date_label": "23.12.2026",
-      "timestamp": 1797985436
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "35 sitter fast i boliviansk gullgruve",
-      "url": "https://www.nrk.no/nyheter/35-sitter-fast-i-boliviansk-gullgruve-1.18098134",
-      "summary": "35 gruvearbeidere sitter fast i en gullgruve i Bolivia etter en styrtflom Redningsarbeidere jobber iherdig med å redde livene til de 35 gruvearbeiderne, opplyser visesivilforsvarsminister Roberto Rivero. Gruven ligger i Mapiri, rundt 300 kilometer nord for hov",
-      "date_label": "23.12.2026",
-      "timestamp": 1797984688
-    },
-    {
-      "source": "BBC Technology",
-      "category": "teknologi",
-      "topic": "teknologi",
-      "title": "Why TV prices are beating inflation",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "date_label": "23.12.2026",
-      "timestamp": 1797984097
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Trump: Ingen umiddelbar plan mot Iran",
-      "url": "https://www.nrk.no/nyheter/trump_-ingen-umiddelbar-plan-mot-iran-1.18098132",
-      "summary": "USAs president Donald Trump sier det ikke foreligger noen umiddelbar plan for Iran etter krigshandlingene sammen med Israel tidligere i år. Uttalelsen kom natt til onsdag norsk tid etter at Trump møtte Israels nye statsminister, Gadi Eisenkot, for første gang ",
-      "date_label": "23.12.2026",
-      "timestamp": 1797983457
     }
   ]
 }
