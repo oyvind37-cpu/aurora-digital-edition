@@ -1,16 +1,116 @@
 {
-  "updated": "2027-01-01T15:54:16Z",
+  "updated": "2027-01-01T22:06:58Z",
   "source_count": 11,
   "items": [
     {
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798840127
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798836728
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798835919
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "date_label": "01.01.2027",
-      "timestamp": 1798817991
+      "timestamp": 1798834167
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798833152
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Dødstallet stiger etter snøskred i India",
+      "url": "https://www.nrk.no/nyheter/dodstallet-stiger-etter-snoskred-i-india-1.18099209",
+      "summary": "Minst 72 personer er døde etter flere snøskred i Kashmir i India, skriver nyhetsbyrået Reuters, som siterer indisk politi. De store skredene har begravd flere landsbyer i fjellområdet.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798831236
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798827482
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Ett område sto for boligsalg til 154 millioner",
+      "url": "https://www.jarlsbergavis.no/ett-omrade-sto-for-boligsalg-til-154-millioner/s/80-26-23236",
+      "summary": "Over 700 eiendommer byttet eier for til sammen nærmere 2,9 milliarder kroner i Holmestrand kommune i 2026. Her er nøkkeltallene og eiendommene som toppet prislisten.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798826262
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798825070
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798823558
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Cuba har trolig testet droner i over et år, ifølge amerikansk etterretning",
+      "url": "https://www.nrk.no/nyheter/cuba-har-trolig-testet-droner-i-over-et-ar_-ifolge-amerikansk-etterretning-1.18099208",
+      "summary": "Amerikansk etterretning mener Cuba trolig har testet ubemannede overflatefartøy og undervannsfartøy i over et år. Det kommer frem i en avgradert amerikansk etterretningsvurdering om droner som nå sendes til den amerikanske Kongressen for gjennomgang. Det melde",
+      "date_label": "01.01.2027",
+      "timestamp": 1798818921
     },
     {
       "source": "BBC World",
@@ -61,16 +161,6 @@
       "summary": "Partene blir ikke enige, og fra mandag blir ytterligere barnehager og fagorganiserte barnehagearbeidere tatt ut i streik.",
       "date_label": "01.01.2027",
       "timestamp": 1798810188
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798809009
     },
     {
       "source": "BBC World",
@@ -291,16 +381,6 @@
       "summary": "En mann i 30-årene ble arrestert av politiet i Tromsø natt til 1. januar. – Mannen forsøkte å skjule et sverd i jakkeermet, skriver operasjonsleder Robin Åsheim Lindberg i Troms politidistrikt i politiloggen. Politiet måtte true mannen med våpen for å få kontr",
       "date_label": "01.01.2027",
       "timestamp": 1798772089
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798771931
     },
     {
       "source": "BBC World",
@@ -1093,9 +1173,9 @@
       "timestamp": 1798647132
     },
     {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
+      "source": "BBC Technology",
+      "category": "teknologi",
+      "topic": "teknologi",
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
@@ -3921,86 +4001,6 @@
       "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
       "date_label": "25.12.2026",
       "timestamp": 1798232464
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Rykket ut etter brannmelding",
-      "url": "https://www.jarlsbergavis.no/rykker-ut-etter-brannmelding-det-er-mange-eldre-og-pleietrengende-som-bor-der/s/80-26-22522",
-      "summary": "",
-      "date_label": "25.12.2026",
-      "timestamp": 1798231287
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
-      "url": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
-      "summary": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld. Ifølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen. – Vi tar den mistenkte territoriale krenke",
-      "date_label": "25.12.2026",
-      "timestamp": 1798230924
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Nord-Kypros får regjering som støtter gjenforening",
-      "url": "https://www.nrk.no/nyheter/nord-kypros-far-regjering-som-stotter-gjenforening-1.18098345",
-      "summary": "To partier som støtter en gjenforening av det delte Kypros, er fredag enige om å danne en ny regjering i den tyrkisk-kypriotiske republikken nord på øya. Kypros har vært delt siden 1974, da Tyrkia invaderte og okkuperte den nordlige tredjedelen av øya som svar",
-      "date_label": "25.12.2026",
-      "timestamp": 1798228167
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798226798
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Tenåringsgutt siktet for forsøk på terrorhandling",
-      "url": "https://www.nrk.no/nyheter/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1.18098344",
-      "summary": "- Vi kan bekrefte at vi har pågrepet en gutt i tenårene, siktet for forsøk på terrorhandling, sier politiadvokat Lise Dalhaug i Sør-Øst politidistrikt til NRK. Gutten ble framstilt for tingretten og varetektsfengslet mandag. NRK får opplyst at gutten er 15 år.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798221249
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798220562
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Dataangrep hos underleverandør til helseforetakene– pasientinfo kan være på avveie",
-      "url": "https://www.nrk.no/nyheter/dataangrep-hos-underleverandor-til-helseforetakene_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
-      "summary": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder de regionale helseforetakene. Opplysninger om pasienter kan være på avveie. Det opplyser alle de fire regionale helseforetakende i likelyd",
-      "date_label": "25.12.2026",
-      "timestamp": 1798220147
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
-      "url": "https://www.nrk.no/nyheter/dataangrep-hos-helsenorge-leverandor-_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
-      "summary": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder Helsenorge. Opplysninger om pasienter kan være på avveie. Det opplyser alle de fire regionale helseforetakende i likelydende pressemelding",
-      "date_label": "25.12.2026",
-      "timestamp": 1798220147
     }
   ]
 }
