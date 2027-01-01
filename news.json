@@ -1,7 +1,227 @@
 {
-  "updated": "2027-01-01T00:16:43Z",
+  "updated": "2027-01-01T07:13:27Z",
   "source_count": 11,
   "items": [
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Why it's getting easier to end your subscriptions",
+      "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Why it's getting easier to end your subscriptions",
+      "date_label": "01.01.2027",
+      "timestamp": 1798785707
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Could you be entitled to a £100 energy payment?",
+      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798784288
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Flest omkomne fotgjengere på ti år",
+      "url": "https://www.nrk.no/nyheter/flest-omkomne-fotgjengere-pa-ti-ar-1.18099196",
+      "summary": "109 personer mistet livet på norske veier i 2026, og fotgjengere og syklister er spesielt utsatt, viser oppsummeringen av fjoråret fra Statens vegvesen. 15 fotgjengere omkom langs veiene, det høyeste tallet siden 2016. – Når nesten én av fire som omkommer i tr",
+      "date_label": "01.01.2027",
+      "timestamp": 1798782228
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "California sier nei til massebenåding av dødsdømte",
+      "url": "https://www.nrk.no/nyheter/california-sier-nei-til-massebenading-av-dodsdomte-1.18099194",
+      "summary": "Høyesterett i California har avvist å omgjøre et stort antall dødsdommer i delstaten til fengselsdommer. Det er delstatens guvernør Gavin Newsom fra Demokratene som har ønsket å få disse dommene omgjort til livstid. Avgjørelsen til høyesterett gjelder rundt 70",
+      "date_label": "01.01.2027",
+      "timestamp": 1798779556
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Fikk 5,5 millioner for leiligheten i Havnegaten – se alle desember-salgene her",
+      "url": "https://www.jarlsbergavis.no/fikk-5-5-millioner-for-leiligheten-i-havnegaten-se-alle-desember-salgene-her/s/80-26-23146",
+      "summary": "Årets siste måned bød på om lag 50 eiendomsoverdragelser, inkludert fem til over seks millioner kroner. Sjekk hvem som kjøpte og solgte i nabolaget ditt.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798778400
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+      "url": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
+      "summary": "Donald Trump fikk opplysninger fra israelsk etterretning om at cubanske droner kunne sendes mot Mar-a-Lago. Det sier den amerikanske presidenten i et intervju med NBC News. Mar-a-Lago er Trumps private residens i Palm Beach i Florida. – Det er ikke farlig så l",
+      "date_label": "01.01.2027",
+      "timestamp": 1798778185
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Måtte 2027 bli et år hvor vi velger frem mer av det vi ønsker oss",
+      "url": "https://www.jarlsbergavis.no/matte-2027-bli-et-ar-hvor-vi-velger-frem-mer-av-det-vi-onsker-oss/o/80-26-23212",
+      "summary": "«Vi snakker gjerne om forbrukermakt som muligheten til å velge bort. Men kanskje ligger en minst like stor kraft i muligheten til å velge frem.»",
+      "date_label": "01.01.2027",
+      "timestamp": 1798777500
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798776627
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Politiet: Mann med sverd i Tromsø",
+      "url": "https://www.nrk.no/nyheter/politiet_-mann-med-sverd-i-tromso-1.18099192",
+      "summary": "En mann i 30-årene ble arrestert av politiet i Tromsø natt til 1. januar. – Mannen forsøkte å skjule et sverd i jakkeermet, skriver operasjonsleder Robin Åsheim Lindberg i Troms politidistrikt i politiloggen. Politiet måtte true mannen med våpen for å få kontr",
+      "date_label": "01.01.2027",
+      "timestamp": 1798772089
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798771931
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798771388
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Melding om person i vannet i Sarpsborg",
+      "url": "https://www.nrk.no/nyheter/melding-om-person-i-vannet-i-sarpsborg-1.18099191",
+      "summary": "Nødetatene har satt i gang en redningsaksjon ved Sarpsfossen i Sarpsborg. – Melding om person i vannet ved Sarpsfossen, skriver operasjonsleder Arve Hermansen i Øst politidistrikt i politiloggen. Politiet meldte om hendelsen klokken 3.23 natt til 1. januar.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798771078
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Politiet: Måtte bruke pepperspray i Lillestrøm",
+      "url": "https://www.nrk.no/nyheter/politiet_-matte-bruke-pepperspray-i-lillestrom-1.18099190",
+      "summary": "Politiet måtte bruke pepperspray for å roe ned personer som slåss i Sørumsparken i Lillestrøm natt til 1. januar, der flere hundre ungdommer var samlet. Det opplyser Øst politidistrikt i politiloggen. – I tillegg ble det truet med bruk av elektrosjokkvåpen da ",
+      "date_label": "01.01.2027",
+      "timestamp": 1798770846
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Skal ha blitt slått i hodet med hammer",
+      "url": "https://www.nrk.no/nyheter/skal-ha-blitt-slatt-i-hodet-med-hammer-1.18099189",
+      "summary": "En person ble fraktet til sykehus natt til fredag etter en voldshendelse på Rodeløkka i Oslo. – Politiet mottok klokken 00.42 melding om en person som var slått i hodet med hammer, skriver operasjonsleder Øyvind Hammervold i Oslo politidistrikt i politiloggen.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798768844
+    },
+    {
+      "source": "Sande Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Karianne lager sitt eget angoragarn: – Noe jeg ønsker å satse på",
+      "url": "https://www.sandeavis.no/karianne-lager-sitt-eget-angoragarn-noe-jeg-onsker-a-satse-pa/f/80-72-6566",
+      "summary": "Karianne har lært seg å spinne garn av både saueull og angoraull fra kaniner, og farger også sitt eget garn.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798768800
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Politiet: Person skal ha blitt knivstukket i Vadsø",
+      "url": "https://www.nrk.no/nyheter/politiet_-person-skal-ha-blitt-knivstukket-i-vadso-1.18099167",
+      "summary": "En person skal natt til fredag ha blitt knivstukket i Vadsø, opplyser Finnmark politidistrikt. – Politiet er kommet over en person som skal være utsatt for vold ved knivstikking, skriver operasjonsleder Jan Arne Pettersen i politiloggen. Ifølge politiet skal p",
+      "date_label": "01.01.2027",
+      "timestamp": 1798767876
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798767798
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Here is what you need to know about the payment that millions will receive from January.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798767379
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Four things to consider as energy prices soar",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798767277
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798765735
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "date_label": "01.01.2027",
+      "timestamp": 1798763924
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Fyrverkeri kan ha startet balkongbrann i Oslo",
+      "url": "https://www.nrk.no/nyheter/fyrverkeri-kan-ha-startet-balkongbrann-i-oslo-1.18099166",
+      "summary": "Fyrverkeri var ifølge politiet trolig årsaken til en brann på Furuset i Oslo nyttårsaften. Brannen skal ha oppstått etter at fyrverkeri trolig ble kastet inn på balkongen, ifølge tips til politiet. Det var ikke personer til stede i leiligheten da det brant, op",
+      "date_label": "01.01.2027",
+      "timestamp": 1798762975
+    },
     {
       "source": "BBC Business",
       "category": "okonomi",
@@ -31,16 +251,6 @@
       "summary": "Flere hundre ungdommer skal ha vært samlet i Sørumsparken i Lillestrøm nyttårsaften. Politiet ber foreldrene hente dem. – Det meldes om en del mindreårige som skyter opp fyrverkeri uvørent. Det skaper en del farlige situasjoner, skriver operasjonsleder Shervin",
       "date_label": "01.01.2027",
       "timestamp": 1798761321
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "date_label": "01.01.2027",
-      "timestamp": 1798760955
     },
     {
       "source": "NRK Siste",
@@ -88,7 +298,7 @@
       "topic": "verden",
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
       "date_label": "31.12.2026",
       "timestamp": 1798754494
     },
@@ -141,16 +351,6 @@
       "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "date_label": "31.12.2026",
       "timestamp": 1798748131
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "date_label": "31.12.2026",
-      "timestamp": 1798743567
     },
     {
       "source": "NRK Siste",
@@ -3801,206 +4001,6 @@
       "summary": "Nødetatene rykket ut til en brann i et søppelanlegg på Skattøra i Troms natt til første juledag. Brannvesenet har kontroll på brannen men vil fortsatt jobbe med slukking utover morgenen, opplyser operasjonsleder Robin Åsheim Lindberg ved Troms politidistrikt.",
       "date_label": "25.12.2026",
       "timestamp": 1798174208
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Estimat: Nær 35.000 kan ha mistet livet i dobbeltskjelvet i Venezuela",
-      "url": "https://www.nrk.no/nyheter/estimat_-naer-35.000-kan-ha-mistet-livet-i-dobbeltskjelvet-i-venezuela-1.18098313",
-      "summary": "Dobbeltskjelvet som rystet Venezuela i juni kan ha tatt nesten 35.000 liv, ifølge estimater fra et konsulentfirma. Det offisielle tallet på omkomne står på cirka 6500 personer. Et ukjent antall personer er savnet, men myndighetene har ikke oppgitt noen tall på",
-      "date_label": "25.12.2026",
-      "timestamp": 1798173884
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Minst 115 omkommet i flom i Kongos hovedstad",
-      "url": "https://www.nrk.no/nyheter/minst-115-omkommet-i-flom-i-kongos-hovedstad-1.18098311",
-      "summary": "115 mennesker har omkommet etter styrtregn og flom i hovedstaden Kinshasa i Kongo så langt denne uken, ifølge en rapport fra helsedepartementet. I tillegg er 12 personer savnet. – Hovedårsakene er sammenraste vegger, jordskred og elver som har gått over sine b",
-      "date_label": "25.12.2026",
-      "timestamp": 1798173842
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Besøksrekord for Biorama for femte år på rad: – Det er veldig hyggelig, men faktisk også et problem",
-      "url": "https://www.jarlsbergavis.no/besoksrekord-for-biorama-for-femte-ar-pa-rad-det-er-veldig-hyggelig-men-faktisk-ogsa-et-problem/s/80-26-21250",
-      "summary": "For femte år på rad er det satt besøksrekord i Biorama. Men selv om de ansatte på kulturkontoret gleder seg over veksten, er de tydelige på at kulturhuset i Holmestrand by er for lite til å takle den stadig økende publikumsinteressen.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798173000
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Trinidad og Tobago har brutt med Cuba",
-      "url": "https://www.nrk.no/nyheter/trinidad-og-tobago-har-brutt-med-cuba-1.18098309",
-      "summary": "Trinidad og Tobago har brutt de diplomatiske forbindelsene til Cuba, sier myndighetene i Havanna. Øynasjonens beslutning knyttes ifølge nyhetsbyrået AFP til en amerikanskledet kampanje som skal legge press på det cubanske regimet. Det forelå natt til første ju",
-      "date_label": "25.12.2026",
-      "timestamp": 1798167575
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Derfor setter Eglė alltid fram en ekstra tallerken på julaften",
-      "url": "https://www.sandeavis.no/derfor-setter-egl-alltid-fram-en-ekstra-tallerken-pa-julaften/s/80-72-9178",
-      "summary": "Sande Avis har spurt et utvalg sandesokninger om deres juletradisjoner. I dag er det Eglė Šimulienė som svarer.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798164000
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Bilist kjørte mot kjøreretningen på E18",
-      "url": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308",
-      "summary": "Politiet mottok flere nødtelefoner om en bil som kjørte sørgående i nordgående kjørefelt på E18 ved Sande i Holmestrand natt til første juledag. Politiet kontaktet Veitrafikksentralen, som satte ned hastigheten på strekningen. I tillegg ble en bom stengt ved B",
-      "date_label": "25.12.2026",
-      "timestamp": 1798163087
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Melding om brann i flermannsbolig på Nesodden",
-      "url": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
-      "summary": "Nødetatene har rykket ut til Nesodden i Akershus etter melding om brann i en flermannsbolig natt til første juledag. – Åtte personer er evakuert, fire av disse har fått i seg røyk og undersøkes på stedet av helsepersonell. Det er kraftig røykutvikling på stede",
-      "date_label": "25.12.2026",
-      "timestamp": 1798162102
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798161675
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Tre drept i bilbombe i Damaskus",
-      "url": "https://www.nrk.no/nyheter/tre-drept-i-bilbombe-i-damaskus-1.18098305",
-      "summary": "Tre personer ble drept og sju andre ble skadet etter at en bilbombe eksploderte i hovedstaden Damaskus i Syria torsdag, opplyser myndighetene. Eksplosjonen fant sted i en taxi ved en sikkerhetskontrollpost i et område som huser flere ambassader og FN-kontorer,",
-      "date_label": "25.12.2026",
-      "timestamp": 1798160468
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798158148
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798157353
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798156973
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798155925
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "date_label": "25.12.2026",
-      "timestamp": 1798154066
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798152949
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Paven håper julens fred vil nå ut i hele verden",
-      "url": "https://www.nrk.no/nyheter/paven-haper-julens-fred-vil-na-ut-i-hele-verden-1.18098302",
-      "summary": "Pave Leo XIV håper julens fred vil bre seg over hele verden i sin tale under julemessen i Peterskirken torsdag. – Måtte denne julens fred vokse og nå ut over hele verden i dag, sa han. Flere tusen hadde møtt frem til midnattsjulemessen i Vatikanet julaften. Ha",
-      "date_label": "24.12.2026",
-      "timestamp": 1798150705
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798145762
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798145683
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "date_label": "24.12.2026",
-      "timestamp": 1798142036
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Knivstikking på Oslo S",
-      "url": "https://www.nrk.no/nyheter/knivstikking-pa-oslo-s-1.18098300",
-      "summary": "Politiet rykte julaftan ut til Oslo S etter melding om at ein person hadde blitt stukken med kniv. – Vi har undersøkt den fornærma, og berre funne lettare skadar, skriv politiet i loggen. Dei søker no etter ein eller fleire gjerningspersonar. Den skadde mannen",
-      "date_label": "24.12.2026",
-      "timestamp": 1798141428
     }
   ]
 }
