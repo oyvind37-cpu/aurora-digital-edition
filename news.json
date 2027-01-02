@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:39:02Z",
+  "updated": "2027-01-02T16:39:07Z",
   "source_count": 11,
   "items": [
     {
@@ -10,7 +10,147 @@
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "date_label": "02.01.2027",
-      "timestamp": 1798882412
+      "timestamp": 1798906890
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798903232
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Trump: – Vil fortsette krigen med Iran",
+      "url": "https://www.nrk.no/nyheter/trump_-_-vil-fortsette-krigen-med-iran-1.18099286",
+      "summary": "– Vi vil fortsette til alle våre militære mål er nådd, og til vi kan erklære seier, sier USAs president Donald Trump på en pressekonferanse etter å ha gjenopptatt krigføringen mot Iran sammen med Israel.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798901345
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "Mia (35) «gønnet på» og brant seg ut: – Jeg ville prestere",
+      "url": "https://www.jarlsbergavis.no/mia-35-gonnet-pa-og-brant-seg-ut-jeg-ville-prestere/f/80-26-23443",
+      "summary": "For Mia Lundgreen tok livet aldri pause. Etter diagnosen tok hun grepene som skulle forandre livet.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798900947
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Surge in heating oil prices after strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+      "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798900758
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "UD: Skjerper reiseråd for Midtøsten",
+      "url": "https://www.nrk.no/nyheter/ud_-skjerper-reiserad-for-midtosten-1.18099283",
+      "summary": "Utenriksdepartementet opprettet og skjerpet reiseadvarsler for flere land i Midtøsten. «Utenriksdepartementet fraråder reiser som ikke er strengt nødvendige til De forente arabiske emirater, Jordan, Oman og Qatar. Utenriksdepartementet fraråder alle reiser til",
+      "date_label": "02.01.2027",
+      "timestamp": 1798900006
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "date_label": "02.01.2027",
+      "timestamp": 1798896795
+    },
+    {
+      "source": "Jarlsberg Avis",
+      "category": "holmestrand",
+      "topic": "lokalt",
+      "title": "En fortelling om sivilt mot som utfordrer oss alle",
+      "url": "https://www.jarlsbergavis.no/en-fortelling-om-sivilt-mot-som-utfordrer-oss-alle/o/80-26-22092",
+      "summary": "Hvordan hadde jeg reagert hvis jeg hadde blitt vitne til uprovosert voldsbruk? Per Ørnulf Steen grep inn mot den meningsløse voldsbruken i Holmestrand sentrum.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798891200
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Nær 100 drept og 389 såret i USAs og Israels angrep, ifølge iranske myndigheter",
+      "url": "https://www.nrk.no/nyheter/naer-100-drept-og-389-saret-i-usas-og-israels-angrep_-ifolge-iranske-myndigheter-1.18099274",
+      "summary": "Nærmere 100 mennesker er drept i lørdagens angrep mot Iran, opplyser landets helsemyndigheter. USAs og Israels angrep har også såret 389 mennesker, ifølge meldingen. (NTB)",
+      "date_label": "02.01.2027",
+      "timestamp": 1798889466
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "AFP: Israel sier de gjennomfører omfattende angrep mot iransk atomanlegg",
+      "url": "https://www.nrk.no/nyheter/afp_-israel-sier-de-gjennomforer-omfattende-angrep-mot-iransk-atomanlegg-1.18099251",
+      "summary": "Israelske militærmyndigheter sier de gjennomfører et omfattende angrep mot atomanlegget i Natanz i Iran. Iranske kilder bekrefter at anlegget er under angrep. Statlig iransk TV melder om et angrep mot anlegget. Iran har et underjordisk anrikningsanlegg for ura",
+      "date_label": "02.01.2027",
+      "timestamp": 1798888989
+    },
+    {
+      "source": "BBC World",
+      "category": "verden",
+      "topic": "verden",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798888504
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Ber flyselskap fly utenom Midtøsten",
+      "url": "https://www.nrk.no/nyheter/ber-flyselskap-fly-utenom-midtosten-1.18099271",
+      "summary": "Europeiske luftfartsmyndigheter (EASA) har sendt ut en melding til alle flyselskap i Europa med informasjon om at de bør fly utenom Midtøsten. EASA ber om at de ikke bør fly i luftrommet til landene Iran, Irak, Israel, Bahrain, Jordan, Kuwait, Libanon, Oman, Q",
+      "date_label": "02.01.2027",
+      "timestamp": 1798888044
+    },
+    {
+      "source": "BBC Business",
+      "category": "okonomi",
+      "topic": "okonomi",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+      "date_label": "02.01.2027",
+      "timestamp": 1798887116
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Minst 850 nordmenn oppholder seg i Midtøsten – UD advarer om at situasjonen kan endre seg",
+      "url": "https://www.nrk.no/nyheter/minst-850-nordmenn-oppholder-seg-i-midtosten-_-ud-advarer-om-at-situasjonen-kan-endre-seg-1.18099269",
+      "summary": "Utenriksdepartementet har rundt 850 nordmenn registrert i Midtøsten. UD advarer om at situasjonen kan endre seg og ber folk om å registrere seg i appen reiseklar. – Det er rundt 850 registrerte nordmenn i regionen. Flest registrerte er det i De forente arabisk",
+      "date_label": "02.01.2027",
+      "timestamp": 1798885959
+    },
+    {
+      "source": "NRK Siste",
+      "category": "norge",
+      "topic": "norge",
+      "title": "Barth Eide: Svært bekymret for utviklingen",
+      "url": "https://www.nrk.no/nyheter/barth-eide_-svaert-bekymret-for-utviklingen-1.18099268",
+      "summary": "– Opptrappingen av krigen mellom USA, Israel og Iran vil gjøre situasjonen i regionen enda alvorligere, sier utenriksminister Espen Barth Eide. Han sier problemene knyttet til Hormuzstredet og til Irans atomprogram må løses gjennom forhandlinger. – Jeg oppford",
+      "date_label": "02.01.2027",
+      "timestamp": 1798884445
     },
     {
       "source": "BBC World",
@@ -316,7 +456,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "date_label": "01.01.2027",
@@ -336,7 +476,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "title": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
       "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
       "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
       "date_label": "01.01.2027",
@@ -356,7 +496,7 @@
       "source": "BBC World",
       "category": "verden",
       "topic": "verden",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "date_label": "01.01.2027",
@@ -2027,7 +2167,7 @@
       "category": "teknologi",
       "topic": "teknologi",
       "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
       "date_label": "29.12.2026",
       "timestamp": 1798576200
@@ -2037,7 +2177,7 @@
       "category": "teknologi",
       "topic": "teknologi",
       "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
       "date_label": "29.12.2026",
       "timestamp": 1798576200
@@ -3861,146 +4001,6 @@
       "summary": "Ein russisk drone kom inn i polsk luftrom laurdag, ifølge det polske forsvaret, melder Reuters. – Førebelse funn tyder på at objektet kom inn i polsk luftrom truleg på grunn av ukrainske elektroniske krigføringstiltak, skriv den polske operasjonskommandoen på ",
       "date_label": "26.12.2026",
       "timestamp": 1798313996
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Noreg blir truleg formannskapsland i OSSE",
-      "url": "https://www.nrk.no/nyheter/noreg-blir-truleg-formannskapsland-i-osse-1.18098457",
-      "summary": "Noreg skal vere eitt av landa som skal leie Organisasjonen for sikkerheit og samarbeid i Europa (OSSE) dei neste fire åra, skriv NTB. Striden om kven som skal leie organisasjonen dei komande åra har truga med å lamme verksemda til organisasjonen. Men laurdag s",
-      "date_label": "26.12.2026",
-      "timestamp": 1798313344
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798311839
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798308484
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798305046
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Stor test av kakao: Én er ren barndomsglede – en annen er nær udrikkelig",
-      "url": "https://www.jarlsbergavis.no/stor-test-av-kakao-n-er-ren-barndomsglede-en-annen-er-nar-udrikkelig/r/80-26-21471",
-      "summary": "Vi har testet fire populære kakaomikser og en klassisk oppskrift for å finne den beste varme sjokoladen. Forskjellene er enorme.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798305000
-    },
-    {
-      "source": "Sande Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Har du hørt om disse juletradisjonene? Test deg i denne julequizen",
-      "url": "https://www.sandeavis.no/har-du-hort-om-disse-juletradisjonene-test-deg-i-denne-julequizen/f/80-72-9427",
-      "summary": "Julenissen og alvene er ikke de enste som kommer med gaver, og hva skjer med barna i ulike land ikke oppfører seg i jula?",
-      "date_label": "26.12.2026",
-      "timestamp": 1798304400
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798303688
-    },
-    {
-      "source": "BBC Business",
-      "category": "okonomi",
-      "topic": "okonomi",
-      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798303535
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798301663
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Båt har kantra i Trøndelag",
-      "url": "https://www.nrk.no/nyheter/bat-har-kantra-i-trondelag-1.18098456",
-      "summary": "Ein båt med fire personar om bord har kantra i Trøndelag. Like etter klokka 1630 melder politiet at berre ein av dei som var om bord framleis er i sjøen. Vedkomande held seg fast i båten. Luftambulanse er på veg. Det var eit familiemedlem som var på land som v",
-      "date_label": "26.12.2026",
-      "timestamp": 1798299453
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "To personar sende til sjukehus etter frontkollisjon",
-      "url": "https://www.nrk.no/nyheter/to-personar-sende-til-sjukehus-etter-frontkollisjon-1.18098446",
-      "summary": "To personar er sende til sjukehus etter ei alvorleg trafikkulykke der to bilar frontkolliderte i Skien laurdag. I tillegg blir det jobba med å få ut ein person som sit fastklemt i den eine bilen. Ulykka skjedde i ei 60-sone.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798298973
-    },
-    {
-      "source": "BBC World",
-      "category": "verden",
-      "topic": "verden",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "date_label": "26.12.2026",
-      "timestamp": 1798298398
-    },
-    {
-      "source": "NRK Siste",
-      "category": "norge",
-      "topic": "norge",
-      "title": "Fleire drepne i israelske angrep i Gaza",
-      "url": "https://www.nrk.no/nyheter/fleire-drepne-i-israelske-angrep-i-gaza-1.18098435",
-      "summary": "Minst åtte palestinarar er drepne i israelske angrep på Gazastripa andre juledag, ifølge det palestinske sivilforsvaret. Minst 70 palestinarar er drepne i angrep etter at Gadi Eisenkot tok over som statsminister i Israel 10. desember, ifølge palestinske helses",
-      "date_label": "26.12.2026",
-      "timestamp": 1798298306
-    },
-    {
-      "source": "Jarlsberg Avis",
-      "category": "holmestrand",
-      "topic": "lokalt",
-      "title": "Rådhussaken i Holmestrand kommune. Et drama i to akter",
-      "url": "https://www.jarlsbergavis.no/radhussaken-i-holmestrand-kommune-et-drama-i-to-akter/o/80-26-22561",
-      "summary": "",
-      "date_label": "26.12.2026",
-      "timestamp": 1798298048
     }
   ]
 }
